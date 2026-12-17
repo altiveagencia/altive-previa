@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hero · Opção 2 — A Faixa | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="../fonts/belleza-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<style>
+  .nome{font:400 clamp(4.2rem,17vw,12rem)/1 var(--logo);letter-spacing:-.01em;display:flex;align-items:baseline;justify-content:center}
+  .nome .l{display:inline-block}
+  .pt{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.03em}
+  .sub{margin-top:12px;font:400 clamp(.95rem,1.6vw,1.15rem)/1.4 var(--texto);color:var(--suave)}
+  /* Faixa de texto gigante que atravessa o ecrã com o scroll */
+  .faixa{position:absolute;left:0;top:50%;white-space:nowrap;font:500 clamp(5.5rem,24vw,19rem)/1 var(--serifa);letter-spacing:-.03em;transform:translateY(-58%)}
+  .faixa em{font-style:italic;font-weight:400;color:var(--oliva)}
+  .faixa-2{position:absolute;left:0;top:50%;white-space:nowrap;font:400 clamp(1rem,2.2vw,1.6rem)/1 var(--texto);letter-spacing:.06em;color:var(--suave);transform:translateY(clamp(70px,13vw,190px))}
+  .fim{pointer-events:none}
+  .fim.ativa{pointer-events:auto}
+  .fim .impacto{font-size:clamp(3.4rem,14vw,8.4rem)}
+  .fim .impacto em{color:var(--oliva)}
+  .fim .apoio{color:var(--suave)}
+  .fim .ante{display:block;font:400 clamp(1rem,1.8vw,1.25rem)/1.4 var(--texto);color:var(--suave);margin-bottom:18px}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Hero"><a href="1-ponto.html">1</a><a href="2-faixa.html" aria-current="page">2</a><a href="3-camadas.html">3</a></nav>
+</header>
+
+<main>
+  <section class="hero" id="hero" aria-labelledby="titulo">
+    <div class="centro" id="abertura">
+      <div>
+        <p class="nome" aria-hidden="true"><span class="l">a</span><span class="l">l</span><span class="l">t</span><span class="l">i</span><span class="l">v</span><span class="l">e</span><span class="pt" id="pt"></span></p>
+        <p class="sub">Sites, redes sociais e anúncios.</p>
+      </div>
+    </div>
+    <p class="dica" id="dica">Role para descobrir</p>
+
+    <p class="faixa" id="faixa" aria-hidden="true">A primeira impressão <em>já não acontece à porta.</em></p>
+    <p class="faixa-2" id="faixa2" aria-hidden="true">antes de ligar · antes de marcar · antes de visitar · o cliente procura, compara e decide</p>
+
+    <div class="centro fim" id="fim">
+      <div>
+        <h1 class="impacto" id="titulo"><span class="sr">A primeira impressão já não acontece à porta. </span><span class="ante" aria-hidden="true">Hoje, acontece</span><span class="c1">no seu site.</span></h1>
+        <p class="apoio">Antes de ligarem, já o visitaram. Criamos sites que transmitem confiança à primeira vista e levam o cliente a marcar.</p>
+        <a class="cta" href="#seguinte">Quero causar boa impressão <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seguinte" id="seguinte">
+    <div><p>Aqui começa a secção seguinte.</p><small>Opção 2 — A Faixa · prévia</small></div>
+  </section>
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+document.fonts.ready.then(() => {
+  const faixa = document.getElementById("faixa");
+  const faixa2 = document.getElementById("faixa2");
+  const fim = document.getElementById("fim");
+  const letras = SplitText.create(".c1", { type: "chars", mask: "chars" });
+
+  gsap.set(faixa, { x: () => innerWidth });
+  gsap.set(faixa2, { x: () => -faixa2.offsetWidth });
+  gsap.set(letras.chars, { yPercent: 110, rotate: 8 });
+  gsap.set(".ante", { autoAlpha: 0, y: 16 });
+  gsap.set(fim.querySelectorAll(".apoio, .cta"), { autoAlpha: 0, y: 24 });
+
+  const construir = () => gsap.timeline({ defaults: { ease: "power2.inOut" } })
+    // A marca abre-se: as letras afastam-se para os lados e desaparecem
+    .to(".nome .l, .pt", { x: (i) => (i - 3) * innerWidth * 0.09, autoAlpha: 0, duration: 0.9 }, 0)
+    .to(".sub, #dica", { autoAlpha: 0, y: -20, duration: 0.4 }, 0)
+    // A frase atravessa o ecrã ao ritmo do dedo; a linha fina corre ao contrário
+    .to(faixa, { x: () => -faixa.offsetWidth, duration: 2.6, ease: "none" }, 0.45)
+    .to(faixa2, { x: () => innerWidth, duration: 2.6, ease: "none" }, 0.45)
+    // Remate: letra a letra
+    .to(".ante", { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, 2.95)
+    .to(letras.chars, { yPercent: 0, rotate: 0, stagger: 0.03, duration: 0.55, ease: "power3.out" }, 3.05)
+    .to(fim.querySelectorAll(".apoio, .cta"), { autoAlpha: 1, y: 0, stagger: 0.1, duration: 0.5, ease: "power2.out",
+        onStart: () => fim.classList.add("ativa"), onReverseComplete: () => fim.classList.remove("ativa") }, 3.6)
+    .to({}, { duration: 0.4 });
+
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const tl = construir();
+    ScrollTrigger.create({ animation: tl, trigger: "#hero", start: "top top", end: "+=360%", scrub: 1, pin: true, invalidateOnRefresh: true });
+  });
+  mm.add("(prefers-reduced-motion: reduce)", () => { construir().progress(1); });
+});
+</script>
+</body>
+</html>
