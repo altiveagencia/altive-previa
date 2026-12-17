@@ -29,6 +29,7 @@
     </div>
     <p class="dica">Role para saber mais</p>
   </section>
+  <a class="fixo-cta" href="#contacto">Pedir proposta <span aria-hidden="true">→</span></a>
   <section class="bloco" id="para-quem" aria-labelledby="t-para-quem">
     <h2 class="b-tit" id="t-para-quem">Para quem é</h2>
     <div class="b-corpo"><ul class="lista-pontos"><li>Quem ainda não tem site e perde clientes para a concorrência.</li><li>Quem tem um site antigo, lento ou que não funciona bem no telemóvel.</li><li>Quem faz anúncios e precisa de uma página que converta.</li><li>Quem quer uma presença digital à altura da qualidade do seu trabalho.</li></ul></div>
@@ -64,6 +65,10 @@
 <script>
 document.fonts.ready.then(() => {
   iniciarPagina();
+  // Botão "Pedir proposta" sempre à mão depois da abertura, e escondido quando chega o contacto
+  const fixo = document.querySelector(".fixo-cta");
+  ScrollTrigger.create({ trigger: ".hero-s", start: "bottom 60%", endTrigger: ".cta-s", end: "top bottom",
+    onToggle: (st) => fixo.classList.toggle("visivel", st.isActive) });
   const mm = gsap.matchMedia();
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.utils.toArray(".bloco").forEach((b) => {

@@ -49,3 +49,8 @@
 .proximo i{position:absolute;right:var(--g);bottom:clamp(50px,8vw,90px);font:400 clamp(1.6rem,4vw,3rem)/1 var(--texto);font-style:normal;transition:transform .5s}
 .proximo:hover i{transform:translateX(10px)}
 .chegada{position:fixed;inset:0;z-index:100;background:var(--fundo-s);pointer-events:none}
+.fixo-cta{position:fixed;z-index:40;right:var(--g);bottom:max(18px,env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 8px 0 22px;border-radius:99px;background:var(--cafe);color:var(--linho);text-decoration:none;font:500 .98rem/1 var(--texto);box-shadow:0 18px 40px -16px rgba(67,45,37,.55);opacity:0;visibility:hidden;transform:translateY(16px);transition:opacity .4s,transform .4s,visibility .4s}
+.fixo-cta span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--oliva);color:var(--linho)}
+.fixo-cta.visivel{opacity:1;visibility:visible;transform:none}
+.fixo-cta:focus-visible{outline:2px solid var(--oliva);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.fixo-cta{transition:none}}

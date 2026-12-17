@@ -29,6 +29,7 @@
     </div>
     <p class="dica">Role para saber mais</p>
   </section>
+  <a class="fixo-cta" href="#contacto">Pedir proposta <span aria-hidden="true">→</span></a>
   <section class="bloco" id="para-quem" aria-labelledby="t-para-quem">
     <h2 class="b-tit" id="t-para-quem">Para quem é</h2>
     <div class="b-corpo"><ul class="lista-pontos"><li>Negócios a começar, que ainda não têm uma identidade definida.</li><li>Marcas que cresceram, mas cuja imagem ficou para trás.</li><li>Quem sente que cada rede, cartão e fachada parece de uma empresa diferente.</li><li>Quem quer ser visto como uma opção de qualidade, e não apenas mais uma.</li></ul></div>
@@ -64,6 +65,10 @@
 <script>
 document.fonts.ready.then(() => {
   iniciarPagina();
+  // Botão "Pedir proposta" sempre à mão depois da abertura, e escondido quando chega o contacto
+  const fixo = document.querySelector(".fixo-cta");
+  ScrollTrigger.create({ trigger: ".hero-s", start: "bottom 60%", endTrigger: ".cta-s", end: "top bottom",
+    onToggle: (st) => fixo.classList.toggle("visivel", st.isActive) });
   const mm = gsap.matchMedia();
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.utils.toArray(".bloco").forEach((b) => {
