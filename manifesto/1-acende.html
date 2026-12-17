@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Manifesto · Opção 1 — O texto que se acende | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="manifesto.css">
+<style>
+  .manifesto{position:relative;min-height:100svh;display:grid;align-content:center;padding:96px var(--g) 64px;background:var(--linho)}
+  .manifesto .caixa{max-width:1120px;margin:0 auto;width:100%}
+  .abre{display:flex;align-items:center;gap:12px;font:400 .95rem/1 var(--texto);color:var(--suave);margin-bottom:clamp(22px,4vw,40px)}
+  .abre i{width:10px;height:10px;border-radius:50%;background:var(--oliva)}
+  .texto{font:500 clamp(1.85rem,4.6vw,4.1rem)/1.12 var(--serifa);letter-spacing:-.012em;color:var(--cafe)}
+  .texto em{font-style:italic;font-weight:400;color:var(--oliva)}
+  .texto .word{will-change:opacity}
+  .rodape-m{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:clamp(28px,5vw,56px)}
+  .barra{flex:1 1 160px;max-width:320px;height:2px;background:var(--areia);border-radius:2px;overflow:hidden}
+  .barra span{display:block;height:100%;background:var(--oliva);transform-origin:left;transform:scaleX(0)}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Manifesto"><a href="1-acende.html" aria-current="page">1</a><a href="2-acreditamos.html">2</a><a href="3-pontos.html">3</a></nav>
+</header>
+
+<main>
+  <section class="fim-hero" data-escuro aria-label="Fim da Hero">
+    <div><p>Marca, redes, anúncios e site.<br><em>Pensados juntos, para vender.</em></p><small>fim da Hero · role para o Manifesto</small></div>
+  </section>
+
+  <section class="manifesto" id="manifesto" aria-labelledby="t-manifesto">
+    <div class="caixa">
+      <p class="abre" id="t-manifesto"><i aria-hidden="true"></i>O que nos move</p>
+      <p class="texto" id="texto">Acreditamos que um bom negócio merece ser <em>visto.</em> Que uma marca vive na forma como faz sentir quem chega. Por isso pensamos marca, redes, anúncios e site como <em>uma coisa só,</em> com o cuidado de um estúdio e a proximidade de quem está <em>ao seu lado.</em></p>
+      <div class="rodape-m">
+        <p class="assinatura" id="assin">José e Maíla, Altive Studio</p>
+        <div class="barra" aria-hidden="true"><span id="barra"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="depois"><div><p>Aqui começa a secção Serviços.</p><small>Manifesto · opção 1 · prévia</small></div></section>
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="topo.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+document.fonts.ready.then(() => {
+  topoClaro();
+  const split = SplitText.create("#texto", { type: "words" });
+  const mm = gsap.matchMedia();
+
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Cada palavra "acende" ao ritmo do scroll, como se o texto fosse escrito pela leitura
+    gsap.set(split.words, { opacity: 0.14 });
+    gsap.set("#assin", { autoAlpha: 0, x: -12 });
+    const tl = gsap.timeline({ scrollTrigger: { trigger: "#manifesto", start: "top top", end: "+=220%", scrub: 0.6, pin: true } });
+    tl.to(split.words, { opacity: 1, stagger: 0.1, duration: 0.4, ease: "none" }, 0)
+      .to("#barra", { scaleX: 1, duration: split.words.length * 0.1 + 0.3, ease: "none" }, 0)
+      .to("#assin", { autoAlpha: 1, x: 0, duration: 0.6 }, ">-0.2")
+      .to({}, { duration: 0.6 });
+    // Entrada suave da secção
+    gsap.from(".caixa", { y: 60, ease: "none", scrollTrigger: { trigger: "#manifesto", start: "top bottom", end: "top top", scrub: true } });
+  });
+});
+</script>
+</body>
+</html>

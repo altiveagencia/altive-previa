@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Manifesto · Opção 2 — Acreditamos | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="manifesto.css">
+<style>
+  .manifesto{position:relative;height:100svh;min-height:560px;overflow:hidden;background:var(--areia);display:grid;align-content:center;padding:90px var(--g) 60px}
+  .grelha{max-width:1200px;margin:0 auto;width:100%;display:grid;gap:clamp(6px,1.5vw,18px)}
+  .fixo{font:500 clamp(3.2rem,11vw,9.5rem)/.95 var(--serifa);letter-spacing:-.03em;color:var(--cafe)}
+  .fixo i{display:inline-block;width:.16em;height:.16em;border-radius:50%;background:var(--oliva);margin-left:.04em;vertical-align:baseline}
+  /* A "ranhura" onde as frases passam, uma de cada vez */
+  .ranhura{position:relative;height:calc(2 * 1.08 * clamp(1.9rem,5.6vw,4.8rem));overflow:hidden}
+  .frase{position:absolute;left:0;right:0;top:0;font:400 clamp(1.9rem,5.6vw,4.8rem)/1.08 var(--serifa);font-style:italic;color:var(--oliva-texto, #5F6447)}
+  .frase.ultima{color:var(--cafe);font-style:normal;font-weight:500}
+  .base{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:clamp(18px,4vw,44px)}
+  .contador{display:flex;gap:8px}
+  .contador b{width:26px;height:2px;background:rgba(67,45,37,.18);border-radius:2px;overflow:hidden;position:relative}
+  .contador b::after{content:"";position:absolute;inset:0;background:var(--cafe);transform:scaleX(var(--p,0));transform-origin:left}
+  .fecho{max-width:44ch;font:300 clamp(1rem,1.5vw,1.15rem)/1.6 var(--texto);color:var(--suave)}
+  .fecho strong{font-weight:500;color:var(--cafe)}
+  @media (prefers-reduced-motion:reduce){.manifesto{height:auto}.ranhura{height:auto}.frase{position:static}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Manifesto"><a href="1-acende.html">1</a><a href="2-acreditamos.html" aria-current="page">2</a><a href="3-pontos.html">3</a></nav>
+</header>
+
+<main>
+  <section class="fim-hero" data-escuro aria-label="Fim da Hero">
+    <div><p>Marca, redes, anúncios e site.<br><em>Pensados juntos, para vender.</em></p><small>fim da Hero · role para o Manifesto</small></div>
+  </section>
+
+  <section class="manifesto" id="manifesto" aria-labelledby="t-acreditamos">
+    <div class="grelha">
+      <h2 class="fixo" id="t-acreditamos">Acreditamos<i aria-hidden="true"></i></h2>
+      <div class="ranhura">
+        <p class="frase">em marcas com intenção.</p>
+        <p class="frase">em menos ruído e mais clareza.</p>
+        <p class="frase">no detalhe que ninguém vê, mas todos sentem.</p>
+        <p class="frase">em estar perto, de verdade.</p>
+        <p class="frase ultima">no seu negócio.</p>
+      </div>
+      <div class="base">
+        <div class="contador" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+        <p class="fecho" id="fecho">Por isso a Altive junta <strong>marca, redes sociais, anúncios e site</strong> numa só equipa, para que tudo o que o seu cliente vê conte a mesma história.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="depois"><div><p>Aqui começa a secção Serviços.</p><small>Manifesto · opção 2 · prévia</small></div></section>
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="topo.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+document.fonts.ready.then(() => {
+  topoClaro();
+  const frases = gsap.utils.toArray(".frase");
+  const barras = gsap.utils.toArray(".contador b");
+  const mm = gsap.matchMedia();
+
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Cada frase é partida em palavras com máscara: entram de baixo, saem por cima
+    const splits = frases.map((f) => SplitText.create(f, { type: "words", mask: "words" }));
+    splits.forEach((s) => gsap.set(s.words, { yPercent: 110 }));
+    gsap.set("#fecho", { autoAlpha: 0, y: 20 });
+    const titulo = SplitText.create(".fixo", { type: "chars", mask: "chars" });
+
+    const tl = gsap.timeline({ defaults: { ease: "power3.out" },
+      scrollTrigger: { trigger: "#manifesto", start: "top top", end: "+=" + (frases.length * 70) + "%", scrub: 0.8, pin: true } });
+
+    tl.from(titulo.chars, { yPercent: 110, stagger: 0.03, duration: 0.5 }, 0)
+      .from(".fixo i", { scale: 0, duration: 0.4, ease: "back.out(2)" }, 0.35);
+    splits.forEach((s, i) => {
+      const t = 0.4 + i * 1;
+      tl.to(s.words, { yPercent: 0, stagger: 0.05, duration: 0.45 }, t)
+        .to(barras[i], { "--p": 1, duration: 0.6, ease: "none" }, t);
+      if (i < splits.length - 1) tl.to(s.words, { yPercent: -110, stagger: 0.03, duration: 0.4, ease: "power3.in" }, t + 0.75);
+    });
+    tl.to("#fecho", { autoAlpha: 1, y: 0, duration: 0.5 }, "-=0.1").to({}, { duration: 0.5 });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Manifesto · Opção 3 — Ligamos os pontos | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="manifesto.css">
+<style>
+  .manifesto{background:var(--cafe);color:var(--linho);padding:clamp(90px,14vw,160px) var(--g) clamp(80px,12vw,140px)}
+  .cabeca{max-width:980px;margin:0 auto clamp(60px,10vw,120px);text-align:center}
+  .cabeca h2{font:500 clamp(2.4rem,7vw,6rem)/1 var(--serifa);letter-spacing:-.02em}
+  .cabeca h2 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+  .cabeca p{margin:22px auto 0;max-width:42ch;color:var(--cafe-texto);font-size:clamp(1rem,1.5vw,1.15rem)}
+  /* Linha que se desenha com o scroll e liga os pontos */
+  .percurso{position:relative;max-width:1080px;margin:0 auto}
+  .lista{list-style:none;display:grid;gap:clamp(70px,12vw,140px)}
+  .fio{position:absolute;top:0;bottom:0;left:50%;width:1px;background:rgba(230,220,208,.16)}
+  .fio span{position:absolute;inset:0;background:var(--oliva-claro);transform-origin:top;transform:scaleY(0)}
+  .item{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(48px,8vw,110px);align-items:center}
+  .item .no{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;border:1px solid var(--oliva-claro);background:var(--cafe);transition:background .5s,transform .5s}
+  .item.aceso .no{background:var(--oliva-claro);transform:scale(1.25)}
+  .item h3{font:500 clamp(2rem,4.6vw,3.9rem)/1 var(--serifa);letter-spacing:-.015em}
+  .item p{color:var(--cafe-texto);max-width:34ch;font-size:clamp(1rem,1.4vw,1.1rem)}
+  .item:nth-child(odd) h3{grid-column:1;text-align:right}
+  .item:nth-child(odd) p{grid-column:2}
+  .item:nth-child(even) p{grid-column:1;grid-row:1;justify-self:end;text-align:right}
+  .item:nth-child(even) h3{grid-column:2;grid-row:1}
+  .item h3 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+  .final{text-align:center;margin-top:clamp(80px,12vw,140px)}
+  .final .ponto-grande{display:block;width:clamp(44px,6vw,64px);height:clamp(44px,6vw,64px);margin:0 auto 34px;border-radius:50%;background:var(--oliva)}
+  .final p{font:500 clamp(2rem,5.4vw,4.4rem)/1.05 var(--serifa)}
+  .final p em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+  .final p.assinatura{font:400 .95rem/1.3 var(--texto);justify-content:center;color:var(--cafe-texto);margin-top:24px}
+  @media (max-width:760px){
+    .fio{left:8px}
+    .item{grid-template-columns:1fr;padding-left:44px;gap:12px}
+    .item .no{left:8px;top:.55em}
+    .item:nth-child(n) h3,.item:nth-child(n) p{grid-column:1;grid-row:auto;text-align:left;justify-self:start}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Manifesto"><a href="1-acende.html">1</a><a href="2-acreditamos.html">2</a><a href="3-pontos.html" aria-current="page">3</a></nav>
+</header>
+
+<main>
+  <section class="fim-hero" data-escuro aria-label="Fim da Hero">
+    <div><p>Marca, redes, anúncios e site.<br><em>Pensados juntos, para vender.</em></p><small>fim da Hero · role para o Manifesto</small></div>
+  </section>
+
+  <section class="manifesto" id="manifesto" data-escuro aria-labelledby="t-pontos">
+    <div class="cabeca">
+      <h2 id="t-pontos"><span class="h1">Entre ser bom e ser escolhido,</span><br><em class="h2">há pontos por ligar.</em></h2>
+      <p class="intro">É isso que fazemos. Quatro princípios guiam cada marca, cada post, cada anúncio e cada site que criamos.</p>
+    </div>
+
+    <div class="percurso" id="percurso">
+      <span class="fio" aria-hidden="true"><span id="fio"></span></span>
+      <ol class="lista">
+      <li class="item"><span class="no" aria-hidden="true"></span><h3>Primeiro, <em>ouvir.</em></h3><p>Antes de criar, percebemos o seu negócio, quem são os seus clientes e o que o torna diferente.</p></li>
+      <li class="item"><span class="no" aria-hidden="true"></span><h3>Menos, <em>mas melhor.</em></h3><p>Cada elemento tem um motivo para estar ali. O que não ajuda a ser escolhido, sai.</p></li>
+      <li class="item"><span class="no" aria-hidden="true"></span><h3>Uma só <em>história.</em></h3><p>Marca, redes, anúncios e site a dizer a mesma coisa, com a mesma voz e a mesma qualidade.</p></li>
+      <li class="item"><span class="no" aria-hidden="true"></span><h3>Perto <em>de si.</em></h3><p>Gravamos no local, falamos a sua língua e acompanhamos cada passo, do primeiro contacto ao lançamento.</p></li>
+      </ol>
+    </div>
+
+    <div class="final">
+      <span class="ponto-grande" id="ponto-grande" aria-hidden="true"></span>
+      <p>Somos a Altive.<br><em>Ligamos os pontos.</em></p>
+      <p class="assinatura">José e Maíla</p>
+    </div>
+  </section>
+
+  <section class="depois"><div><p>Aqui começa a secção Serviços.</p><small>Manifesto · opção 3 · prévia</small></div></section>
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="topo.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+document.fonts.ready.then(() => {
+  topoClaro();
+  const itens = gsap.utils.toArray(".item");
+  const mm = gsap.matchMedia();
+
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Título: linhas sobem por máscara
+    const t = SplitText.create(".cabeca .h1, .cabeca .h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.06, duration: 0.9, ease: "power3.out",
+      scrollTrigger: { trigger: ".cabeca", start: "top 75%" } });
+    gsap.from(".intro", { autoAlpha: 0, y: 20, duration: 0.8, delay: 0.4, scrollTrigger: { trigger: ".cabeca", start: "top 75%" } });
+
+    // O fio desenha-se ao ritmo do scroll
+    gsap.to("#fio", { scaleY: 1, ease: "none",
+      scrollTrigger: { trigger: "#percurso", start: "top 60%", end: "bottom 60%", scrub: 0.5 } });
+
+    // Cada ponto acende quando o fio lá chega; o texto entra pelos lados
+    itens.forEach((it, i) => {
+      const titulo = it.querySelector("h3"), texto = it.querySelector("p");
+      const lado = innerWidth > 760 ? (i % 2 ? 1 : -1) : 0;
+      ScrollTrigger.create({ trigger: it, start: "center 60%", onEnter: () => it.classList.add("aceso"), onLeaveBack: () => it.classList.remove("aceso") });
+      gsap.from(titulo, { x: lado * 60, y: lado ? 0 : 30, autoAlpha: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: it, start: "top 70%" } });
+      gsap.from(texto, { x: -lado * 60, y: lado ? 0 : 30, autoAlpha: 0, duration: 1, delay: 0.15, ease: "power3.out", scrollTrigger: { trigger: it, start: "top 70%" } });
+    });
+
+    // Remate: o ponto da marca nasce e a frase revela-se
+    const f = SplitText.create(".final p:not(.assinatura)", { type: "words", mask: "words" });
+    const tlf = gsap.timeline({ scrollTrigger: { trigger: ".final", start: "top 70%" } });
+    tlf.from("#ponto-grande", { scale: 0, duration: 0.9, ease: "back.out(1.6)" })
+       .from(f.words, { yPercent: 110, stagger: 0.07, duration: 0.8, ease: "power3.out" }, 0.2)
+       .from(".final .assinatura", { autoAlpha: 0, duration: 0.6 }, 0.8);
+  });
+});
+</script>
+</body>
+</html>

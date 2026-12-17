@@ -1,0 +1,12 @@
+/* Comum às 3 versões do Manifesto (usa ../heros/base.css) */
+.fim-hero{height:70svh;min-height:420px;background:var(--cafe);color:var(--linho);display:grid;place-items:center;text-align:center;padding:0 var(--g)}
+.fim-hero p{font:500 clamp(1.9rem,5vw,3.6rem)/1.05 var(--serifa)}
+.fim-hero em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+.fim-hero small{display:block;margin-top:18px;font:400 .8rem/1 var(--texto);color:var(--cafe-texto);opacity:.7}
+.assinatura{display:flex;align-items:center;gap:12px;font:400 .95rem/1.3 var(--texto);color:var(--suave)}
+.assinatura::before{content:"";width:28px;height:1px;background:currentColor}
+.depois{min-height:60svh;display:grid;place-items:center;text-align:center;padding:80px var(--g);background:var(--linho)}
+.depois p{font:500 clamp(1.6rem,3.6vw,2.6rem)/1.1 var(--serifa)}
+.depois small{display:block;margin-top:12px;font:400 .85rem/1.4 var(--texto);color:var(--suave)}
+.topo-claro .marca{color:var(--linho)}
+.marca{transition:color .35s}
