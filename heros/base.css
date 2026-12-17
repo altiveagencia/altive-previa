@@ -1,0 +1,47 @@
+/* Base comum das 3 opções de Hero — identidade da prévia (Linho, Café, Oliva) */
+@font-face{font-family:"Belleza";src:url(../fonts/belleza-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--linho:#F4EEE6;--cafe:#432D25;--areia:#E3D8C9;--oliva:#777D59;--oliva-claro:#A3A982;--suave:#7A675C;--cafe-texto:#E6DCD0;
+  --logo:"Belleza",system-ui,sans-serif;--serifa:"Cormorant Garamond",Georgia,serif;--texto:"Jost",system-ui,sans-serif;--g:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--linho);color:var(--cafe);font:300 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--oliva);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Barra superior: logo + troca de opção */
+.topo{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:18px var(--g);pointer-events:none}
+.topo>*{pointer-events:auto}
+.marca{font:400 1.45rem/1 var(--logo);text-decoration:none;color:inherit;transition:color .4s}
+.marca i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.04em}
+.opcoes{display:flex;gap:6px;font:500 .8rem/1 var(--texto)}
+.opcoes a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 12px;border-radius:99px;text-decoration:none;background:rgba(244,238,230,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(67,45,37,.12);color:var(--cafe)}
+.opcoes a[aria-current]{background:var(--cafe);color:var(--linho);border-color:var(--cafe)}
+
+/* Hero fixo durante o scroll */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
+.centro{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:0 var(--g)}
+.dica{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font:400 .8rem/1 var(--texto);letter-spacing:.08em;color:var(--suave);display:flex;flex-direction:column;align-items:center;gap:10px}
+.dica::after{content:"";width:1px;height:34px;background:linear-gradient(var(--suave),transparent);animation:desce 1.8s ease-in-out infinite}
+@keyframes desce{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+.impacto{font:500 clamp(2.6rem,9vw,7.2rem)/.98 var(--serifa);letter-spacing:-.02em}
+.impacto em{font-style:italic;font-weight:400}
+.apoio{font:300 clamp(1rem,1.6vw,1.2rem)/1.55 var(--texto);max-width:40ch;margin:22px auto 0}
+.cta{display:inline-flex;align-items:center;gap:12px;margin-top:30px;min-height:52px;padding:0 10px 0 26px;border-radius:99px;font:500 1rem/1 var(--texto);text-decoration:none;background:var(--cafe);color:var(--linho)}
+.cta span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--oliva);color:var(--linho);transition:transform .4s}
+.cta:hover span{transform:translateX(4px)}
+.claro .cta{background:var(--linho);color:var(--cafe)}
+
+/* Secção seguinte (só para mostrar a saída da Hero) */
+.seguinte{min-height:70svh;display:grid;place-items:center;text-align:center;padding:80px var(--g);background:var(--linho)}
+.seguinte p{font:500 clamp(1.8rem,4vw,3rem)/1.1 var(--serifa);max-width:20ch}
+.seguinte small{display:block;margin-top:14px;font:400 .85rem/1.4 var(--texto);color:var(--suave)}
+.palavra-mascara{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+@media (prefers-reduced-motion:reduce){.dica::after{animation:none}}

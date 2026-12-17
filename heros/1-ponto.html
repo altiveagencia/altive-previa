@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hero · Opção 1 — O Ponto | Altive</title>
+<link rel="preload" href="../fonts/belleza-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="base.css">
+<style>
+  .nome{font:400 clamp(4.2rem,17vw,12rem)/1 var(--logo);letter-spacing:-.01em;display:flex;align-items:baseline;justify-content:center}
+  .nome .l{display:inline-block}
+  .pt{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.03em;transform-origin:50% 50%}
+  .sub{margin-top:12px;font:400 clamp(.95rem,1.6vw,1.15rem)/1.4 var(--texto);color:var(--suave)}
+  .mensagem{color:var(--linho);pointer-events:none}
+  .mensagem.ativa{pointer-events:auto}
+  .linhas{position:relative;display:grid}
+  .linhas>*{grid-area:1/1}
+  .mensagem em{color:var(--oliva-claro)}
+  .mensagem .apoio{color:var(--cafe-texto)}
+  .escuro-topo .opcoes a[aria-current]{border-color:var(--linho)}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Hero"><a href="1-ponto.html" aria-current="page">1</a><a href="2-porta.html">2</a><a href="3-pesquisa.html">3</a></nav>
+</header>
+
+<main>
+  <section class="hero" id="hero" aria-labelledby="titulo">
+    <div class="centro" id="abertura">
+      <div>
+        <p class="nome" aria-hidden="true"><span class="l">a</span><span class="l">l</span><span class="l">t</span><span class="l">i</span><span class="l">v</span><span class="l">e</span><span class="pt" id="pt"></span></p>
+        <p class="sub">Sites, redes sociais e anúncios.</p>
+      </div>
+    </div>
+    <p class="dica" id="dica">Role para descobrir</p>
+
+    <div class="centro claro mensagem" id="mensagem">
+      <div>
+        <h1 class="impacto" id="titulo">
+          <span class="linhas">
+            <span class="f1">Ser bom não chega.</span>
+            <em class="f2">É preciso ser visto.</em>
+          </span>
+        </h1>
+        <p class="apoio">Criamos o site, as redes e os anúncios que põem o seu negócio à frente de quem já o está a procurar.</p>
+        <a class="cta" href="#seguinte">Quero ser visto <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seguinte" id="seguinte">
+    <div><p>Aqui começa a secção seguinte.</p><small>Opção 1 — O Ponto · prévia</small></div>
+  </section>
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+document.fonts.ready.then(() => {
+  const pt = document.getElementById("pt");
+  const msg = document.getElementById("mensagem");
+  const f1 = SplitText.create(".f1", { type: "words", mask: "words" });
+  const f2 = SplitText.create(".f2", { type: "words", mask: "words" });
+
+  // Distância do ponto ao centro do ecrã e escala para cobrir o ecrã inteiro
+  const ate = () => {
+    const r = pt.getBoundingClientRect(), h = document.getElementById("hero").getBoundingClientRect();
+    return { x: innerWidth / 2 - (r.left + r.width / 2), y: h.height / 2 - (r.top - h.top + r.height / 2) };
+  };
+  const cobrir = () => (Math.hypot(innerWidth, innerHeight) / pt.offsetWidth) * 1.08;
+
+  gsap.set([f1.words, f2.words], { yPercent: 110 });
+  gsap.set(msg.querySelectorAll(".apoio, .cta"), { autoAlpha: 0, y: 24 });
+
+  const construir = () => gsap.timeline({ defaults: { ease: "power2.inOut" } })
+    .to(".nome .l", { y: -60, autoAlpha: 0, stagger: 0.05, duration: 0.6 }, 0)
+    .to(".sub, #dica", { autoAlpha: 0, y: -20, duration: 0.4 }, 0)
+    .to(pt, { x: () => ate().x, y: () => ate().y, duration: 0.7 }, 0.25)
+    .to(pt, { scale: cobrir, duration: 1.1, ease: "power3.in" }, 0.85)
+    .to(pt, { backgroundColor: "#432D25", duration: 0.5, ease: "none" }, 1.5)
+    .to(".marca", { color: "#F4EEE6", duration: 0.3,
+        onStart: () => document.body.classList.add("escuro-topo"),
+        onReverseComplete: () => document.body.classList.remove("escuro-topo") }, 1.6)
+    .to(f1.words, { yPercent: 0, stagger: 0.08, duration: 0.6, ease: "power3.out" }, 1.9)
+    .to(f1.words, { yPercent: -110, stagger: 0.05, duration: 0.5, ease: "power3.in" }, 2.9)
+    .to(f2.words, { yPercent: 0, stagger: 0.08, duration: 0.6, ease: "power3.out" }, 3.25)
+    .to(msg.querySelectorAll(".apoio, .cta"), { autoAlpha: 1, y: 0, stagger: 0.1, duration: 0.5, ease: "power2.out",
+        onStart: () => msg.classList.add("ativa"), onReverseComplete: () => msg.classList.remove("ativa") }, 3.8)
+    .to({}, { duration: 0.4 });
+
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const tl = construir();
+    ScrollTrigger.create({ animation: tl, trigger: "#hero", start: "top top", end: "+=320%", scrub: 1, pin: true, invalidateOnRefresh: true });
+  });
+  // Movimento reduzido: mostra logo a mensagem final, sem animação de scroll
+  mm.add("(prefers-reduced-motion: reduce)", () => { construir().progress(1); });
+});
+</script>
+</body>
+</html>
