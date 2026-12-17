@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Hero · Opção 4 — O Ponto + As Camadas | Altive</title>
+<title>Hero · Opção 4A — O Ponto + As Camadas | Altive</title>
 <link rel="icon" href="data:,">
 <link rel="preload" href="../fonts/belleza-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="base.css">
@@ -20,10 +20,12 @@
   .mensagem em{color:var(--oliva-claro)}
   /* Ato 2 — cortinas de cor */
   .camada{position:absolute;inset:0;z-index:3;display:grid;place-items:center;text-align:center;padding:0 var(--g);clip-path:inset(100% 0 0 0)}
-  .camada .verbo{font:500 clamp(4.6rem,21vw,16rem)/1 var(--serifa);letter-spacing:-.03em}
+  .camada .verbo{font:500 clamp(3.4rem,16vw,15rem)/1 var(--serifa);letter-spacing:-.03em}
   .camada .nota{display:block;margin-top:16px;font:400 clamp(.95rem,1.6vw,1.15rem)/1.4 var(--texto)}
   .c-areia{background:var(--areia);color:var(--cafe)} .c-areia .nota{color:var(--suave)}
-  .c-oliva{background:var(--oliva);color:var(--linho)} .c-oliva .nota{color:#EEF0E4}
+  .c-couro{background:var(--couro);color:var(--linho)} .c-couro .nota{color:#fff}
+  .c-oliva{background:var(--oliva);color:var(--linho)} .c-oliva .nota{color:#fff}
+  .camada .rotulo{display:block;margin-bottom:14px;font:500 .85rem/1 var(--texto);letter-spacing:.04em;opacity:.8}
   .c-cafe{background:var(--cafe);color:var(--linho)} .c-cafe .verbo{font-style:italic;font-weight:400;color:var(--oliva-claro)} .c-cafe .nota{color:var(--cafe-texto)}
   /* Remate */
   .fim{z-index:4;color:var(--linho);pointer-events:none}
@@ -36,7 +38,7 @@
 <body>
 <header class="topo">
   <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
-  <nav class="opcoes" aria-label="Opções de Hero"><a href="1-ponto.html">1</a><a href="2-faixa.html">2</a><a href="3-camadas.html">3</a><a href="4-ponto-camadas.html" aria-current="page">4</a></nav>
+  <nav class="opcoes" aria-label="Opções de Hero"><a href="1-ponto.html">1</a><a href="2-faixa.html">2</a><a href="3-camadas.html">3</a><a href="4-ponto-camadas.html" aria-current="page">4A</a><a href="4b-ponto-camadas.html">4B</a></nav>
 </header>
 
 <main>
@@ -44,7 +46,7 @@
     <div class="centro" id="abertura">
       <div>
         <p class="nome" aria-hidden="true"><span class="l">a</span><span class="l">l</span><span class="l">t</span><span class="l">i</span><span class="l">v</span><span class="l">e</span><span class="pt" id="pt"></span></p>
-        <p class="sub">Sites, redes sociais e anúncios.</p>
+        <p class="sub">Marca, redes sociais, anúncios e sites.</p>
       </div>
     </div>
     <p class="dica" id="dica">Role para descobrir</p>
@@ -53,21 +55,21 @@
       <p class="impacto linhas"><span class="f1">Ser bom não chega.</span><em class="f2">É preciso ser visto.</em></p>
     </div>
 
-    <div class="camada c-areia" aria-hidden="true"><div><p class="verbo">Atrai.</p><span class="nota">Anúncios e redes que chegam a quem procura.</span></div></div>
-    <div class="camada c-oliva" aria-hidden="true"><div><p class="verbo">Convence.</p><span class="nota">Um site que transmite confiança à primeira vista.</span></div></div>
-    <div class="camada c-cafe" aria-hidden="true"><div><p class="verbo">Vende.</p><span class="nota">Um caminho simples até ao contacto e à marcação.</span></div></div>
-
+    <div class="camada c-areia" aria-hidden="true"><div><span class="rotulo">Marca</span><p class="verbo">Diferencia.</p><span class="nota">Branding e rebranding: uma marca que se reconhece.</span></div></div>
+    <div class="camada c-couro" aria-hidden="true"><div><span class="rotulo">Redes sociais</span><p class="verbo">Envolve.</p><span class="nota">Gestão do zero, com conteúdo, gravação e consistência.</span></div></div>
+    <div class="camada c-oliva" aria-hidden="true"><div><span class="rotulo">Tráfego pago</span><p class="verbo">Atrai.</p><span class="nota">Anúncios que chegam a quem já está à procura.</span></div></div>
+    <div class="camada c-cafe" aria-hidden="true"><div><span class="rotulo">Sites</span><p class="verbo">Converte.</p><span class="nota">Sites, landing pages e experiências interativas que levam ao contacto.</span></div></div>
     <div class="centro fim" id="fim">
       <div>
-        <h1 class="impacto" id="titulo"><span class="sr">Ser bom não chega. É preciso ser visto. Atrai, convence, vende. </span><span class="m1">Um site bonito impressiona.</span><br><em class="m2">Um site pensado vende.</em></h1>
-        <p class="apoio">Site, redes sociais e anúncios a trabalhar juntos para trazer clientes, não apenas visitas.</p>
+        <h1 class="impacto" id="titulo"><span class="sr">Ser bom não chega. É preciso ser visto. Diferencia, envolve, atrai, converte. </span><span class="m1">Marca, redes, anúncios e site.</span><br><em class="m2">Pensados juntos, para vender.</em></h1>
+        <p class="apoio">Uma equipa e uma estratégia, do primeiro post ao cliente que marca.</p>
         <a class="cta" href="#seguinte">Quero ser visto <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 
   <section class="seguinte" id="seguinte">
-    <div><p>Aqui começa a secção seguinte.</p><small>Opção 4 — O Ponto + As Camadas · prévia</small></div>
+    <div><p>Aqui começa a secção seguinte.</p><small>Opção 4A — O Ponto + As Camadas · prévia</small></div>
   </section>
 </main>
 
@@ -113,23 +115,25 @@ document.fonts.ready.then(() => {
       .to(f1.words, { yPercent: -110, stagger: 0.05, duration: 0.5, ease: "power3.in" }, 2.9)
       .to(f2.words, { yPercent: 0, stagger: 0.08, duration: 0.6, ease: "power3.out" }, 3.25)
       .to(f2.words, { yPercent: -110, stagger: 0.05, duration: 0.5, ease: "power3.in" }, 4.3);
+    const n = camadas.length, fimT = 4.6 + (n - 1) * 1.05;
 
     // Ato 2 — três cortinas sobem, cada uma com um verbo
     camadas.forEach((c, i) => {
       const t = 4.6 + i * 1.05;
       tl.to(c, { clipPath: "inset(0% 0 0 0)", duration: 0.75, ease: "power3.inOut" }, t)
         .to(verbos[i].chars, { yPercent: 0, stagger: 0.035, duration: 0.5, ease: "power3.out" }, t + 0.4)
-        .to(notas[i], { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, t + 0.65);
+        .to(notas[i], { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, t + 0.65)
+        .from(c.querySelector(".rotulo"), { autoAlpha: 0, y: 10, duration: 0.4 }, t + 0.35);
       if (i > 0) tl.to(camadas[i - 1].firstElementChild, { scale: 0.9, autoAlpha: 0, duration: 0.6 }, t);
     });
     tl.to(".marca", { color: "#432D25", duration: 0.25 }, 4.85)   // logo escuro sobre a areia
-      .to(".marca", { color: "#F4EEE6", duration: 0.25 }, 5.95)   // claro outra vez sobre o oliva
+      .to(".marca", { color: "#F4EEE6", duration: 0.25 }, 5.95)   // claro outra vez a partir da 2.ª cortina
 
     // Remate
-      .to(camadas[2].firstElementChild, { yPercent: -18, autoAlpha: 0, duration: 0.6, ease: "power2.in" }, 7.7)
-      .to(m.words, { yPercent: 0, stagger: 0.07, duration: 0.6, ease: "power3.out" }, 8.15)
+      .to(camadas[n - 1].firstElementChild, { yPercent: -18, autoAlpha: 0, duration: 0.6, ease: "power2.in" }, fimT + 1.1)
+      .to(m.words, { yPercent: 0, stagger: 0.07, duration: 0.6, ease: "power3.out" }, fimT + 1.55)
       .to(fim.querySelectorAll(".apoio, .cta"), { autoAlpha: 1, y: 0, stagger: 0.1, duration: 0.5, ease: "power2.out",
-          onStart: () => fim.classList.add("ativa"), onReverseComplete: () => fim.classList.remove("ativa") }, 8.75)
+          onStart: () => fim.classList.add("ativa"), onReverseComplete: () => fim.classList.remove("ativa") }, fimT + 2.15)
       .to({}, { duration: 0.4 });
     return tl;
   };
@@ -137,7 +141,7 @@ document.fonts.ready.then(() => {
   const mm = gsap.matchMedia();
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     const tl = construir();
-    ScrollTrigger.create({ animation: tl, trigger: "#hero", start: "top top", end: "+=700%", scrub: 1, pin: true, invalidateOnRefresh: true });
+    ScrollTrigger.create({ animation: tl, trigger: "#hero", start: "top top", end: "+=820%", scrub: 1, pin: true, invalidateOnRefresh: true });
   });
   mm.add("(prefers-reduced-motion: reduce)", () => { construir().progress(1); });
 });
