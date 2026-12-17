@@ -1,0 +1,51 @@
+/* Componentes comuns às páginas de serviço (3 modelos) */
+.migalha{font:400 .9rem/1 var(--texto);opacity:.8}
+.migalha a{text-decoration:none;border-bottom:1px solid currentColor}
+.h-nome{font:500 clamp(3.4rem,13vw,10rem)/.95 var(--serifa);letter-spacing:-.03em}
+.h-verbo{font:400 italic clamp(1.6rem,4vw,3rem)/1 var(--serifa);color:var(--oliva-claro)}
+.fundo-claro .h-verbo,.abertura-i .h-verbo{color:var(--oliva-texto)}
+.h-intro{font:300 clamp(1.05rem,1.6vw,1.3rem)/1.55 var(--texto);max-width:46ch;margin-top:10px}
+.hero-s{position:relative;min-height:100svh;background:var(--fundo-s);color:var(--linho);display:grid;align-content:end;padding:120px var(--g) 100px}
+.fundo-claro .hero-s{color:var(--cafe)}
+.hero-in{max-width:1200px;width:100%;margin:0 auto;display:grid;gap:14px}
+.hero-s .dica{color:inherit;opacity:.75}
+.b-tit{font:500 clamp(2rem,4.4vw,3.6rem)/1.02 var(--serifa);letter-spacing:-.015em}
+.lista-pontos{list-style:none;display:grid}
+.lista-pontos li{display:flex;gap:16px;align-items:baseline;padding:20px 0;border-top:1px solid rgba(67,45,37,.16);font:400 clamp(1.2rem,2vw,1.6rem)/1.35 var(--serifa)}
+.lista-pontos li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--oliva);transform:translateY(-3px)}
+.fazemos{display:grid;gap:0}
+.faz{padding:28px 0;border-top:1px solid rgba(67,45,37,.16);display:grid;gap:12px}
+.faz h3{font:500 clamp(1.6rem,2.8vw,2.3rem)/1.05 var(--serifa)}
+.faz p{max-width:56ch;color:var(--suave)}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.chips li{font:400 .85rem/1 var(--texto);padding:9px 14px;border:1px solid rgba(67,45,37,.22);border-radius:99px}
+.entregas{list-style:none;display:grid;gap:12px}
+.entregas li{display:flex;gap:14px;align-items:center;padding:18px 20px;border-radius:18px;background:#fff;border:1px solid rgba(67,45,37,.08)}
+.entregas li::before{content:"✓";flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--oliva-fundo);color:var(--linho);font-size:.8rem}
+@media (min-width:760px){.entregas{grid-template-columns:1fr 1fr}}
+.passos{list-style:none;display:grid;gap:0;position:relative}
+.passo{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:22px 0;border-top:1px solid rgba(67,45,37,.16)}
+.passo .num{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--cafe);font:400 1.2rem/1 var(--logo)}
+.passo h3{font:500 1.5rem/1.1 var(--serifa)}
+.passo p{color:var(--suave);margin-top:4px}
+.faq{display:grid}
+.pergunta{border-top:1px solid rgba(67,45,37,.16)}
+.pergunta:last-child{border-bottom:1px solid rgba(67,45,37,.16)}
+.pergunta summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:500 clamp(1.15rem,1.8vw,1.4rem)/1.3 var(--serifa)}
+.pergunta summary::-webkit-details-marker{display:none}
+.pergunta summary span{position:relative;flex:none;width:34px;height:34px;border-radius:50%;border:1px solid rgba(67,45,37,.25)}
+.pergunta summary span::before,.pergunta summary span::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:var(--cafe);transition:transform .4s}
+.pergunta summary span::after{transform:rotate(90deg)}
+.pergunta[open] summary span::after{transform:rotate(0)}
+.pergunta p{padding:0 0 24px;color:var(--suave);max-width:60ch}
+.cta-s{margin-top:clamp(90px,12vw,150px);background:var(--cafe);color:var(--linho);text-align:center;padding:clamp(80px,12vw,140px) var(--g);display:grid;justify-items:center;gap:16px}
+.cta-t{font:500 clamp(2.2rem,6vw,4.8rem)/1.02 var(--serifa);max-width:16ch}
+.cta-sub{color:var(--cafe-texto);max-width:44ch}
+.cta-s .cta{background:var(--linho);color:var(--cafe)}
+.proximo{display:grid;gap:8px;padding:clamp(50px,8vw,90px) var(--g);text-decoration:none;background:var(--areia);position:relative}
+.proximo span{font:400 .9rem/1 var(--texto);color:var(--suave)}
+.proximo strong{font:500 clamp(2.2rem,6.4vw,5.4rem)/1 var(--serifa);letter-spacing:-.02em}
+.proximo strong em{font-weight:400;color:var(--oliva-texto)}
+.proximo i{position:absolute;right:var(--g);bottom:clamp(50px,8vw,90px);font:400 clamp(1.6rem,4vw,3rem)/1 var(--texto);font-style:normal;transition:transform .5s}
+.proximo:hover i{transform:translateX(10px)}
+.chegada{position:fixed;inset:0;z-index:100;background:var(--fundo-s);pointer-events:none}

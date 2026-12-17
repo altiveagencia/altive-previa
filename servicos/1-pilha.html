@@ -11,11 +11,18 @@
 <style>  .pilha{padding:0 var(--g) 6svh;max-width:1280px;margin:0 auto}
   .cartao{position:sticky;min-height:min(78svh,720px);border-radius:clamp(22px,3vw,36px);padding:clamp(26px,4.5vw,64px);display:grid;align-content:space-between;gap:28px;margin-bottom:5svh;transform-origin:50% 0;overflow:hidden}
   .cartao::after{content:"";position:absolute;inset:0;background:#2a1c17;opacity:var(--sombra,0);pointer-events:none}
-  .c-areia{background:var(--areia);color:var(--cafe)} .c-couro{background:var(--couro);color:var(--linho)} .c-oliva{background:var(--oliva);color:var(--linho)} .c-cafe{background:var(--cafe);color:var(--linho)}
-  .topo-c{display:flex;justify-content:space-between;align-items:center;font:500 .95rem/1 var(--texto)}
-  .topo-c i{width:12px;height:12px;border-radius:50%;background:currentColor;opacity:.6}
+  .c-areia{background:var(--areia);color:var(--cafe)} .c-couro{background:var(--couro-fundo);color:var(--linho)} .c-oliva{background:var(--oliva-fundo);color:var(--linho)} .c-cafe{background:var(--cafe);color:var(--linho)}
+  .topo-c{display:flex;justify-content:space-between;align-items:center}
+  .nome-s{display:flex;align-items:center;gap:.4em;font:500 clamp(2rem,4.8vw,3.6rem)/1 var(--texto);letter-spacing:-.015em}
+  .nome-s i{width:.38em;height:.38em;border-radius:50%;background:currentColor}
+  .lado{display:grid;gap:26px}
+  .saber{justify-self:start;display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 8px 0 22px;border-radius:99px;font:500 .98rem/1 var(--texto);text-decoration:none;background:var(--cafe);color:var(--linho);transition:transform .4s}
+  .saber span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--oliva);color:var(--linho);transition:transform .4s}
+  .saber:hover span{transform:translateX(4px)}
+  .escuro .saber{background:var(--linho);color:var(--cafe)}
+  .transicao{position:fixed;z-index:100;pointer-events:none}
   .meio{display:grid;gap:30px;align-items:end}
-  .verbo{font:500 clamp(3.2rem,9vw,7.4rem)/.92 var(--serifa);letter-spacing:-.03em;white-space:nowrap}
+  .verbo{font:500 clamp(2.7rem,7.6vw,6.2rem)/.92 var(--serifa);letter-spacing:-.03em;white-space:nowrap}
   .c-cafe .verbo{font-style:italic;font-weight:400;color:var(--oliva-claro)}
   .frase{font:300 clamp(1.05rem,1.6vw,1.3rem)/1.45 var(--texto);max-width:30ch;margin-top:14px}
   .c-areia .frase{color:var(--suave)}
@@ -37,20 +44,20 @@
     </header>
     <div class="pilha">
       <article class="cartao c-areia" style="top:calc(78px + 0 * 14px)">
-        <div class="topo-c"><span>Marca</span><i aria-hidden="true"></i></div>
-        <div class="meio"><div><h3 class="verbo">Diferencia.</h3><p class="frase">Uma identidade que se reconhece e se lembra.</p></div><ul class="tipos"><li>Criação de marca</li><li>Rebranding</li><li>Identidade visual: logótipo, cores e tipografia</li><li>Manual de marca</li></ul></div>
+        <div class="topo-c"><h3 class="nome-s"><i aria-hidden="true"></i>Marca</h3></div>
+        <div class="meio"><div><p class="verbo">Diferencia.</p><p class="frase">Uma identidade que se reconhece e se lembra.</p></div><div class="lado"><ul class="tipos"><li>Criação de marca</li><li>Rebranding</li><li>Identidade visual: logótipo, cores e tipografia</li><li>Manual de marca</li></ul><a class="saber" href="servico-marca-1.html">Conhecer o serviço <span aria-hidden="true">→</span></a></div></div>
       </article>
       <article class="cartao c-couro escuro" style="top:calc(78px + 1 * 14px)">
-        <div class="topo-c"><span>Redes sociais</span><i aria-hidden="true"></i></div>
-        <div class="meio"><div><h3 class="verbo">Envolve.</h3><p class="frase">Presença constante, com conteúdo pensado para o seu público.</p></div><ul class="tipos"><li>Gestão de redes do zero</li><li>Estratégia e calendário editorial</li><li>Criação de conteúdo e design</li><li>Relatório mensal</li></ul></div>
+        <div class="topo-c"><h3 class="nome-s"><i aria-hidden="true"></i>Redes sociais</h3></div>
+        <div class="meio"><div><p class="verbo">Envolve.</p><p class="frase">Presença constante, com conteúdo pensado para o seu público.</p></div><div class="lado"><ul class="tipos"><li>Gestão de redes do zero</li><li>Estratégia e calendário editorial</li><li>Criação de conteúdo e design</li><li>Relatório mensal</li></ul><a class="saber" href="servico-redes-sociais-1.html">Conhecer o serviço <span aria-hidden="true">→</span></a></div></div>
       </article>
       <article class="cartao c-oliva escuro" style="top:calc(78px + 2 * 14px)">
-        <div class="topo-c"><span>Tráfego pago</span><i aria-hidden="true"></i></div>
-        <div class="meio"><div><h3 class="verbo">Atrai.</h3><p class="frase">Anúncios que chegam a quem já está à procura.</p></div><ul class="tipos"><li>Meta Ads: Instagram e Facebook</li><li>Google Ads: pesquisa e Maps</li><li>Campanhas de lançamento</li><li>Acompanhamento e otimização</li></ul></div>
+        <div class="topo-c"><h3 class="nome-s"><i aria-hidden="true"></i>Tráfego pago</h3></div>
+        <div class="meio"><div><p class="verbo">Atrai.</p><p class="frase">Anúncios no Instagram e no Facebook, a chegar a quem pode ser seu cliente.</p></div><div class="lado"><ul class="tipos"><li>Meta Ads: Instagram e Facebook</li><li>Segmentação por zona e público</li><li>Campanhas de lançamento</li><li>Acompanhamento e otimização</li></ul><a class="saber" href="servico-trafego-pago-1.html">Conhecer o serviço <span aria-hidden="true">→</span></a></div></div>
       </article>
       <article class="cartao c-cafe escuro" style="top:calc(78px + 3 * 14px)">
-        <div class="topo-c"><span>Sites</span><i aria-hidden="true"></i></div>
-        <div class="meio"><div><h3 class="verbo">Converte.</h3><p class="frase">Rápidos, bonitos e feitos para levar ao contacto.</p></div><ul class="tipos"><li>Site institucional</li><li>Landing page</li><li>Site interativo, com animação e 3D</li><li>Otimização para o Google</li></ul></div>
+        <div class="topo-c"><h3 class="nome-s"><i aria-hidden="true"></i>Sites</h3></div>
+        <div class="meio"><div><p class="verbo">Converte.</p><p class="frase">Rápidos, bonitos e feitos para levar ao contacto.</p></div><div class="lado"><ul class="tipos"><li>Site institucional</li><li>Landing page</li><li>Site interativo, com animação e 3D</li><li>Otimização para o Google</li></ul><a class="saber" href="servico-sites-1.html">Conhecer o serviço <span aria-hidden="true">→</span></a></div></div>
       </article>
     </div>
     <div class="fecho-serv">
@@ -77,6 +84,16 @@ document.fonts.ready.then(() => {
     gsap.from(".lead-serv", { autoAlpha: 0, y: 20, duration: 0.8, delay: 0.3, scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
     gsap.from(".fecho-serv > *", { autoAlpha: 0, y: 30, stagger: 0.12, duration: 0.8, ease: "power3.out", scrollTrigger: { trigger: ".fecho-serv", start: "top 80%" } });
   });
+  document.querySelectorAll(".saber").forEach((a) => a.addEventListener("click", (e) => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || e.metaKey || e.ctrlKey) return;
+    e.preventDefault();
+    const c = a.closest(".cartao"), r = c.getBoundingClientRect(), cs = getComputedStyle(c);
+    const t = Object.assign(document.createElement("div"), { className: "transicao" });
+    Object.assign(t.style, { left: r.left + "px", top: r.top + "px", width: r.width + "px", height: r.height + "px", background: cs.backgroundColor, borderRadius: cs.borderTopLeftRadius });
+    document.body.appendChild(t);
+    gsap.to(t, { left: 0, top: 0, width: innerWidth, height: innerHeight, borderRadius: 0, duration: 0.75, ease: "power3.inOut", onComplete: () => { location.href = a.href; } });
+  }));
+  addEventListener("pageshow", () => document.querySelectorAll(".transicao").forEach((t) => t.remove()));
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     const cartoes = gsap.utils.toArray(".cartao");
     cartoes.forEach((c, i) => {
@@ -84,7 +101,7 @@ document.fonts.ready.then(() => {
       const v = SplitText.create(c.querySelector(".verbo"), { type: "words,chars", mask: "chars" });
       const tl = gsap.timeline({ scrollTrigger: { trigger: c, start: "top 70%" } });
       tl.from(v.chars, { yPercent: 115, stagger: 0.035, duration: 0.7, ease: "power3.out" })
-        .from(c.querySelectorAll(".frase, .tipos li"), { autoAlpha: 0, y: 18, stagger: 0.07, duration: 0.6, ease: "power2.out" }, 0.25);
+        .from(c.querySelectorAll(".frase, .tipos li, .saber"), { autoAlpha: 0, y: 18, stagger: 0.07, duration: 0.6, ease: "power2.out" }, 0.25);
       // O cartão de baixo empurra o anterior para trás: encolhe e escurece
       const prox = cartoes[i + 1];
       if (prox) gsap.to(c, { scale: 0.92, "--sombra": 0.35, ease: "none",

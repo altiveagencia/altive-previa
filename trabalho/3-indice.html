@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Trabalho · Opção 3: Índice | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="trabalho.css">
+<style>
+  .indice{max-width:1280px;margin:0 auto;padding:0 var(--g);display:grid;gap:24px}
+  .previa{position:sticky;top:64px;z-index:2;height:clamp(190px,30svh,260px);border-radius:20px;overflow:hidden;background:var(--areia)}
+  .vista{position:absolute;inset:0;margin:0;background:var(--cor);clip-path:inset(100% 0 0 0);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
+  .vista.ativa{clip-path:inset(0 0 0 0);z-index:1}
+  .v-d{display:none}
+  .vista .tel{position:absolute;left:50%;top:14px;width:44%;transform:translateX(-50%)}
+  .lista-p{list-style:none;border-bottom:1px solid rgba(67,45,37,.16)}
+  .linha{border-top:1px solid rgba(67,45,37,.16)}
+  .nome{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px 0;transition:opacity .4s}
+  .nome:focus-visible{outline:2px solid var(--oliva);outline-offset:4px}
+  .n-txt{font:500 clamp(2.1rem,7vw,5.6rem)/1 var(--serifa);letter-spacing:-.02em}
+  .n-setor{font:400 .9rem/1.2 var(--texto);color:var(--suave);text-align:right}
+  .lista-p.ativa .linha:not(.ativa) .nome{opacity:.35}
+  .det{display:grid;grid-template-rows:1fr}
+  .det-in{padding-bottom:28px}
+  .det-in{overflow:hidden;display:grid;gap:14px;align-content:start}
+  .det .resumo{max-width:48ch;color:var(--suave)}
+  @media (min-width:960px){
+    .indice{grid-template-columns:1fr 1.05fr;gap:6vw;align-items:start}
+    .previa{order:2;top:100px;height:auto;aspect-ratio:16/11.5}
+    .v-d{display:block;position:absolute;left:6%;top:8%;width:88%;height:auto;border-radius:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+    .vista .tel{left:auto;right:5%;top:auto;bottom:-14%;width:24%;transform:none}
+    .lista-p{padding-top:8vh;padding-bottom:20vh}
+    .det{grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.7,0,.2,1)}
+    .det-in{padding-bottom:0;transition:padding .6s}
+    .linha.ativa .det{grid-template-rows:1fr}
+    .linha.ativa .det-in{padding-bottom:28px}
+  }</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Trabalho"><a href="1-montra.html">1</a><a href="2-telemoveis.html">2</a><a href="3-indice.html" aria-current="page">3</a></nav>
+</header>
+<main>
+  <section class="fim-serv" aria-label="Fim dos Serviços">
+    <p>Não sabe por onde começar?<br><em>Ajudamos a decidir.</em></p><small>fim dos Serviços · role para o Trabalho</small>
+  </section>
+  <section id="trabalho" aria-labelledby="t-trab">
+    <div class="cab-trab">
+      <h2 id="t-trab">Veja antes<br><em>de decidir.</em></h2>
+      <p>Criámos estes sites para mostrar o que é possível em cada setor. São projetos conceptuais: abra-os, explore-os no telemóvel e imagine o seu negócio assim.</p>
+    </div>
+    <div class="indice">
+      <div class="previa" aria-hidden="true"><figure class="vista ativa" data-i="0" style="--cor:#e9f0ee"><img class="v-d" src="img/d-clinica-dentaria.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><div class="tel v-m"><img src="img/m-clinica-dentaria.webp" width="540" height="1169" alt="Clínica Lumen no telemóvel" loading="lazy" decoding="async"></div></figure><figure class="vista" data-i="1" style="--cor:#1c1612"><img class="v-d" src="img/d-restaurante.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><div class="tel v-m"><img src="img/m-restaurante.webp" width="540" height="1169" alt="Brasa &amp; Sal no telemóvel" loading="lazy" decoding="async"></div></figure><figure class="vista" data-i="2" style="--cor:#e7e4dd"><img class="v-d" src="img/d-imobiliaria.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><div class="tel v-m"><img src="img/m-imobiliaria.webp" width="540" height="1169" alt="Horizonte Imóveis no telemóvel" loading="lazy" decoding="async"></div></figure><figure class="vista" data-i="3" style="--cor:#f3e6e1"><img class="v-d" src="img/d-beleza.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><div class="tel v-m"><img src="img/m-beleza.webp" width="540" height="1169" alt="Maison Véu no telemóvel" loading="lazy" decoding="async"></div></figure><figure class="vista" data-i="4" style="--cor:#111214"><img class="v-d" src="img/d-automovel.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><div class="tel v-m"><img src="img/m-automovel.webp" width="540" height="1169" alt="Vértice Automóveis no telemóvel" loading="lazy" decoding="async"></div></figure></div>
+      <ul class="lista-p">
+        <li class="linha" data-i="0">
+          <button class="nome" type="button" aria-expanded="true" aria-controls="det-0"><span class="n-txt">Clínica Lumen</span><span class="n-setor">Clínica dentária</span></button>
+          <div class="det" id="det-0"><div class="det-in">
+            <p class="selo">Projeto conceptual</p>
+            <p class="resumo">Um site que transmite confiança e cuidado, com a marcação de consulta sempre à mão.</p>
+            <ul class="chips"><li>Marcação online em 3 passos</li><li>Tratamentos explicados</li><li>Equipa e espaço</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/clinica-dentaria/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div></div>
+        </li>
+        <li class="linha" data-i="1">
+          <button class="nome" type="button" aria-expanded="false" aria-controls="det-1"><span class="n-txt">Brasa &amp; Sal</span><span class="n-setor">Restaurante</span></button>
+          <div class="det" id="det-1"><div class="det-in">
+            <p class="selo">Projeto conceptual</p>
+            <p class="resumo">Ambiente, ementa por categorias e reserva de mesa, para dar vontade de lá ir hoje.</p>
+            <ul class="chips"><li>Ementa interativa</li><li>Reserva de mesa</li><li>Galeria do espaço</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/restaurante/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div></div>
+        </li>
+        <li class="linha" data-i="2">
+          <button class="nome" type="button" aria-expanded="false" aria-controls="det-2"><span class="n-txt">Horizonte Imóveis</span><span class="n-setor">Imobiliária</span></button>
+          <div class="det" id="det-2"><div class="det-in">
+            <p class="selo">Projeto conceptual</p>
+            <p class="resumo">Pesquisa de imóveis por tipologia, preço e zona, com pedido de visita em poucos toques.</p>
+            <ul class="chips"><li>Filtros de pesquisa</li><li>Ficha de imóvel</li><li>Pedido de visita</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/imobiliaria/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div></div>
+        </li>
+        <li class="linha" data-i="3">
+          <button class="nome" type="button" aria-expanded="false" aria-controls="det-3"><span class="n-txt">Maison Véu</span><span class="n-setor">Estúdio de beleza</span></button>
+          <div class="det" id="det-3"><div class="det-in">
+            <p class="selo">Projeto conceptual</p>
+            <p class="resumo">Serviços com duração e preço, escolha de horário e um ambiente calmo do primeiro ao último ecrã.</p>
+            <ul class="chips"><li>Serviços com preços</li><li>Escolha de horário</li><li>Cuidados pós-tratamento</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/beleza/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div></div>
+        </li>
+        <li class="linha" data-i="4">
+          <button class="nome" type="button" aria-expanded="false" aria-controls="det-4"><span class="n-txt">Vértice Automóveis</span><span class="n-setor">Stand de automóveis</span></button>
+          <div class="det" id="det-4"><div class="det-in">
+            <p class="selo">Projeto conceptual</p>
+            <p class="resumo">Stock com filtros, simulador de prestação e pedido de test drive.</p>
+            <ul class="chips"><li>Stock com filtros</li><li>Simulador de prestação</li><li>Test drive</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/automovel/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div></div>
+        </li>
+      </ul>
+    </div>
+    <div class="fecho-trab">
+      <p>Gostava de ter um site assim?</p>
+      <a class="cta" href="#">Quero um site assim <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="depois"><div><p>A seguir: Como trabalhamos</p><small>Secção 5 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-trab h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.07, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-trab", start: "top 75%" } });
+    gsap.from(".cab-trab p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-trab", start: "top 70%" } });
+    gsap.from(".fecho-trab > *", { autoAlpha: 0, y: 24, stagger: 0.1, duration: 0.8, scrollTrigger: { trigger: ".fecho-trab", start: "top 80%" } });
+  });
+  const linhas = gsap.utils.toArray(".linha"), vistas = gsap.utils.toArray(".vista"), lista = document.querySelector(".lista-p");
+  const ativar = (i) => {
+    lista.classList.add("ativa");
+    linhas.forEach((l, k) => { l.classList.toggle("ativa", k === i); l.querySelector(".nome").setAttribute("aria-expanded", k === i); });
+    vistas.forEach((v, k) => v.classList.toggle("ativa", k === i));
+  };
+  ativar(0);
+  // Tocar ou clicar num nome abre o projeto; ao rolar, abre o projeto que passa no centro do ecrã
+  linhas.forEach((l, i) => {
+    l.querySelector(".nome").addEventListener("click", () => ativar(i));
+    l.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") ativar(i); });
+    // Só no telemóvel: a lista está toda aberta e a pré-visualização segue o projeto que passa ao centro
+    mm.add("(max-width: 959px)", () => { ScrollTrigger.create({ trigger: l, start: "top 60%", end: "bottom 60%", onToggle: (st) => st.isActive && ativar(i) }); });
+  });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    linhas.forEach((l) => {
+      const s = SplitText.create(l.querySelector(".n-txt"), { type: "words,chars", mask: "chars" });
+      gsap.from(s.chars, { yPercent: 110, stagger: 0.02, duration: 0.7, ease: "power3.out", scrollTrigger: { trigger: l, start: "top 90%" } });
+    });
+    gsap.from(".previa", { autoAlpha: 0, y: 40, duration: 0.9, scrollTrigger: { trigger: ".indice", start: "top 80%" } });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Trabalho · Opção 2: Telemóveis | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="trabalho.css">
+<style>
+  .palco{background:var(--cor);color:var(--tinta)}
+  .palco-in{position:relative;height:100svh;overflow:hidden}
+  .slide{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:22px;padding:80px var(--g) 50px}
+  .slide .tel{height:min(44svh,420px);width:auto}
+  .txt{display:grid;gap:10px;justify-items:center;text-align:center;max-width:440px}
+  .txt h3{font-size:clamp(2.1rem,5vw,4rem)}
+  .txt .resumo{display:none}
+  .txt .chips{justify-content:center}
+  .txt .chips li{border-color:currentColor;opacity:.85}
+  .palco .abrir{background:var(--tinta);color:var(--cor)}
+  .progresso{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:8px}
+  .progresso i{width:8px;height:8px;border-radius:50%;border:1px solid currentColor;transition:background .3s,width .3s}
+  .progresso i.ativo{background:currentColor;width:24px;border-radius:99px}
+  @media (min-width:960px){
+    .slide{grid-template-columns:1fr 1fr;justify-items:start;align-items:center;gap:6vw;padding:0 8vw}
+    .slide .tel{height:min(72svh,640px);justify-self:end}
+    .txt{justify-items:start;text-align:left}
+    .txt .resumo{display:block;max-width:38ch;opacity:.85}
+    .txt .chips{justify-content:flex-start}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .palco-in{height:auto}.slide{position:relative;min-height:auto;padding:70px var(--g)}
+    .progresso{display:none}
+  }</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Trabalho"><a href="1-montra.html">1</a><a href="2-telemoveis.html" aria-current="page">2</a><a href="3-indice.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-serv" aria-label="Fim dos Serviços">
+    <p>Não sabe por onde começar?<br><em>Ajudamos a decidir.</em></p><small>fim dos Serviços · role para o Trabalho</small>
+  </section>
+  <section id="trabalho" aria-labelledby="t-trab">
+    <div class="cab-trab">
+      <h2 id="t-trab">Veja antes<br><em>de decidir.</em></h2>
+      <p>Criámos estes sites para mostrar o que é possível em cada setor. São projetos conceptuais: abra-os, explore-os no telemóvel e imagine o seu negócio assim.</p>
+    </div>
+    <div class="palco" style="--cor:#e9f0ee;--tinta:#16302d">
+      <div class="palco-in">
+        <article class="slide" data-cor="#e9f0ee" data-tinta="#16302d" aria-label="Clínica Lumen">
+          <div class="tel"><img src="img/m-clinica-dentaria.webp" width="540" height="1169" alt="Clínica Lumen no telemóvel" loading="lazy" decoding="async"></div>
+          <div class="txt">
+            <p class="selo">Projeto conceptual · Clínica dentária</p>
+            <h3>Clínica Lumen</h3>
+            <p class="resumo">Um site que transmite confiança e cuidado, com a marcação de consulta sempre à mão.</p>
+            <ul class="chips"><li>Marcação online em 3 passos</li><li>Tratamentos explicados</li><li>Equipa e espaço</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/clinica-dentaria/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="slide" data-cor="#1c1612" data-tinta="#f3e9dc" aria-label="Brasa &amp; Sal">
+          <div class="tel"><img src="img/m-restaurante.webp" width="540" height="1169" alt="Brasa &amp; Sal no telemóvel" loading="lazy" decoding="async"></div>
+          <div class="txt">
+            <p class="selo">Projeto conceptual · Restaurante</p>
+            <h3>Brasa &amp; Sal</h3>
+            <p class="resumo">Ambiente, ementa por categorias e reserva de mesa, para dar vontade de lá ir hoje.</p>
+            <ul class="chips"><li>Ementa interativa</li><li>Reserva de mesa</li><li>Galeria do espaço</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/restaurante/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="slide" data-cor="#e7e4dd" data-tinta="#1d2125" aria-label="Horizonte Imóveis">
+          <div class="tel"><img src="img/m-imobiliaria.webp" width="540" height="1169" alt="Horizonte Imóveis no telemóvel" loading="lazy" decoding="async"></div>
+          <div class="txt">
+            <p class="selo">Projeto conceptual · Imobiliária</p>
+            <h3>Horizonte Imóveis</h3>
+            <p class="resumo">Pesquisa de imóveis por tipologia, preço e zona, com pedido de visita em poucos toques.</p>
+            <ul class="chips"><li>Filtros de pesquisa</li><li>Ficha de imóvel</li><li>Pedido de visita</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/imobiliaria/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="slide" data-cor="#f3e6e1" data-tinta="#3b2522" aria-label="Maison Véu">
+          <div class="tel"><img src="img/m-beleza.webp" width="540" height="1169" alt="Maison Véu no telemóvel" loading="lazy" decoding="async"></div>
+          <div class="txt">
+            <p class="selo">Projeto conceptual · Estúdio de beleza</p>
+            <h3>Maison Véu</h3>
+            <p class="resumo">Serviços com duração e preço, escolha de horário e um ambiente calmo do primeiro ao último ecrã.</p>
+            <ul class="chips"><li>Serviços com preços</li><li>Escolha de horário</li><li>Cuidados pós-tratamento</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/beleza/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="slide" data-cor="#111214" data-tinta="#f2f2f0" aria-label="Vértice Automóveis">
+          <div class="tel"><img src="img/m-automovel.webp" width="540" height="1169" alt="Vértice Automóveis no telemóvel" loading="lazy" decoding="async"></div>
+          <div class="txt">
+            <p class="selo">Projeto conceptual · Stand de automóveis</p>
+            <h3>Vértice Automóveis</h3>
+            <p class="resumo">Stock com filtros, simulador de prestação e pedido de test drive.</p>
+            <ul class="chips"><li>Stock com filtros</li><li>Simulador de prestação</li><li>Test drive</li></ul>
+            <a class="abrir" href="https://altiveagencia.github.io/altive-site/projetos/automovel/" target="_blank" rel="noopener">Abrir o site <span class="sr">(abre num novo separador)</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <div class="progresso" aria-hidden="true"><i data-i="0"></i><i data-i="1"></i><i data-i="2"></i><i data-i="3"></i><i data-i="4"></i></div>
+      </div>
+    </div>
+    <div class="fecho-trab">
+      <p>Gostava de ter um site assim?</p>
+      <a class="cta" href="#">Quero um site assim <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="depois"><div><p>A seguir: Como trabalhamos</p><small>Secção 5 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-trab h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.07, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-trab", start: "top 75%" } });
+    gsap.from(".cab-trab p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-trab", start: "top 70%" } });
+    gsap.from(".fecho-trab > *", { autoAlpha: 0, y: 24, stagger: 0.1, duration: 0.8, scrollTrigger: { trigger: ".fecho-trab", start: "top 80%" } });
+  });
+  const palco = document.querySelector(".palco"), slides = gsap.utils.toArray(".slide"), pts = gsap.utils.toArray(".progresso i");
+  const escuro = (hex) => { const n = parseInt(hex.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 < 128; };
+  let fixo = false;
+  const marcar = (i) => { pts.forEach((p, k) => p.classList.toggle("ativo", k === i)); document.body.classList.toggle("topo-claro", fixo && escuro(slides[i].dataset.cor)); };
+  marcar(0);
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.set(slides.slice(1), { autoAlpha: 0 });
+    gsap.set(slides.slice(1).map((s) => s.querySelector(".tel")), { xPercent: 140, rotate: 10 });
+    const tl = gsap.timeline({ scrollTrigger: { trigger: ".palco", start: "top top", end: () => "+=" + (slides.length - 1) * 110 + "%", scrub: 0.8, pin: ".palco-in", invalidateOnRefresh: true,
+      onToggle: (st) => { fixo = st.isActive; marcar(Math.round(st.progress * (slides.length - 1))); },
+      onUpdate: (st) => marcar(Math.round(st.progress * (slides.length - 1))) } });
+    slides.forEach((s, i) => {
+      if (!i) return;
+      const ant = slides[i - 1], t = i - 1;
+      // O telemóvel anterior sai para a esquerda, o seguinte entra pela direita e o fundo ganha a cor do novo projeto
+      tl.to(ant.querySelector(".tel"), { xPercent: -140, rotate: -10, duration: 0.6, ease: "power2.in" }, t)
+        .to(ant.querySelector(".txt"), { autoAlpha: 0, y: -30, duration: 0.35 }, t)
+        .set(ant, { autoAlpha: 0 }, t + 0.6)
+        .set(s, { autoAlpha: 1 }, t + 0.35)
+        .to(palco, { "--cor": s.dataset.cor, "--tinta": s.dataset.tinta, duration: 0.5, ease: "none" }, t + 0.2)
+        .to(s.querySelector(".tel"), { xPercent: 0, rotate: 0, duration: 0.6, ease: "power2.out" }, t + 0.35)
+        .from(s.querySelectorAll(".txt > *"), { autoAlpha: 0, y: 26, stagger: 0.05, duration: 0.35 }, t + 0.55)
+        .to({}, { duration: 0.15 });
+    });
+  });
+  mm.add("(prefers-reduced-motion: reduce)", () => slides.forEach((s) => { s.style.background = s.dataset.cor; s.style.color = s.dataset.tinta; s.style.setProperty("--cor", s.dataset.cor); s.style.setProperty("--tinta", s.dataset.tinta); }));
+});
+</script>
+</body>
+</html>
