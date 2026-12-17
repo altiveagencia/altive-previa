@@ -1,0 +1,24 @@
+/* Comum às 3 versões de Serviços (usa ../heros/base.css) */
+:root{--couro:#9C6B45;--oliva-texto:#5F6447}
+.marca{transition:color .35s}
+.topo-claro .marca{color:var(--linho)}
+.fim-manifesto{height:70svh;min-height:420px;background:var(--cafe);color:var(--linho);display:grid;place-items:center;text-align:center;padding:0 var(--g)}
+.fim-manifesto i{display:block;width:44px;height:44px;border-radius:50%;background:var(--oliva);margin:0 auto 26px}
+.fim-manifesto p{font:500 clamp(1.9rem,5vw,3.6rem)/1.05 var(--serifa)}
+.fim-manifesto em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+.fim-manifesto small{display:block;margin-top:18px;font:400 .8rem/1 var(--texto);color:var(--cafe-texto);opacity:.7}
+.cab-serv{max-width:1200px;margin:0 auto;padding:clamp(90px,13vw,150px) var(--g) clamp(40px,6vw,70px);display:grid;gap:18px}
+.cab-serv h2{font:500 clamp(2.4rem,6.4vw,5.6rem)/1 var(--serifa);letter-spacing:-.02em;max-width:14ch}
+.cab-serv h2 em{font-style:italic;font-weight:400;color:var(--oliva)}
+.cab-serv p{max-width:46ch;color:var(--suave)}
+.tipos{list-style:none;display:grid}
+.tipos li{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-top:1px solid currentColor;border-color:rgba(67,45,37,.16);font:400 clamp(1rem,1.4vw,1.12rem)/1.35 var(--texto)}
+.tipos li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.55;transform:translateY(-2px)}
+.escuro .tipos li{border-color:rgba(244,238,230,.2)}
+.fecho-serv{display:grid;place-items:center;text-align:center;padding:clamp(70px,10vw,120px) var(--g);gap:22px}
+.fecho-serv p{font:500 clamp(1.7rem,4vw,3rem)/1.1 var(--serifa);max-width:22ch}
+.fecho-serv p em{font-style:italic;font-weight:400;color:var(--oliva)}
+.fecho-serv .cta{margin-top:0}
+.depois{min-height:50svh;display:grid;place-items:center;text-align:center;padding:80px var(--g);background:var(--areia)}
+.depois p{font:500 clamp(1.6rem,3.6vw,2.6rem)/1.1 var(--serifa)}
+.depois small{display:block;margin-top:12px;font:400 .85rem/1.4 var(--texto);color:var(--suave)}

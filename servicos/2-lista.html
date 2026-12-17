@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Serviços · Opção 2 — Lista editorial | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="servicos.css">
+<style>  .lista{max-width:1280px;margin:0 auto;padding:0 var(--g);list-style:none}
+  .linha{position:relative;border-top:1px solid rgba(67,45,37,.18)}
+  .linha:last-child{border-bottom:1px solid rgba(67,45,37,.18)}
+  .linha .traco{position:absolute;left:0;right:0;top:-1px;height:1px;background:var(--cafe);transform-origin:left;transform:scaleX(0)}
+  .abrir{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:clamp(14px,3vw,40px);padding:clamp(22px,3.6vw,40px) 0}
+  .abrir:focus-visible{outline:2px solid var(--oliva);outline-offset:4px}
+  .nome{font:500 clamp(2.6rem,8.4vw,7.4rem)/1 var(--serifa);letter-spacing:-.025em;transition:transform .6s var(--e2,cubic-bezier(.65,0,.25,1)),color .4s}
+  .verbo{font:400 italic clamp(1.1rem,2vw,1.7rem)/1 var(--serifa);color:var(--oliva-texto)}
+  .mais{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid rgba(67,45,37,.25);transition:background .4s,transform .5s}
+  .mais::before,.mais::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;margin:-.75px 0 0 -7px;background:var(--cafe);transition:transform .5s,background .4s}
+  .mais::after{transform:rotate(90deg)}
+  .linha.aberta .mais{background:var(--cafe);transform:rotate(180deg)} .linha.aberta .mais::before,.linha.aberta .mais::after{background:var(--linho)}
+  .linha.aberta .mais::after{transform:rotate(0)}
+  .painel{height:0;overflow:hidden}
+  .painel-in{display:grid;gap:26px;padding:0 0 clamp(28px,4vw,48px)}
+  .painel .frase{font:300 clamp(1.05rem,1.6vw,1.3rem)/1.5 var(--texto);color:var(--suave);max-width:34ch}
+  .amostra{display:block;width:12px;height:12px;border-radius:50%}
+  @media (min-width:900px){.painel-in{grid-template-columns:1fr 1.1fr;gap:60px}.painel .tipos{margin-top:-14px}
+    @media (hover:hover){.abrir:hover .nome{transform:translateX(18px)}}}
+  @media (max-width:600px){.verbo{display:none}}
+  /* Ponto que segue o cursor e ganha a cor do serviço */
+  .cursor{position:fixed;left:0;top:0;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;pointer-events:none;z-index:40;display:grid;place-items:center;color:var(--linho);font:400 italic 1.15rem/1 var(--serifa);transform:scale(0);opacity:0}
+  @media (hover:none){.cursor{display:none}}</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Serviços"><a href="1-pilha.html">1</a><a href="2-lista.html" aria-current="page">2</a><a href="3-horizontal.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-manifesto" data-escuro aria-label="Fim do Manifesto">
+    <div><i aria-hidden="true"></i><p>Somos a Altive.<br><em>Ligamos os pontos.</em></p><small>fim do Manifesto · role para os Serviços</small></div>
+  </section>
+  <section id="servicos" aria-labelledby="t-serv">
+    <header class="cab-serv">
+      <h2 id="t-serv"><span class="t1">Quatro frentes.</span> <em class="t2">Uma só estratégia.</em></h2>
+      <p class="lead-serv">Pode contratar um serviço ou juntar vários. Em qualquer caso, tudo trabalha para o mesmo objetivo: trazer-lhe clientes.</p>
+    </header>
+    <ul class="lista" id="lista">
+      <li class="linha aberta" data-cor="#E3D8C9" data-verbo="Diferencia.">
+        <span class="traco" aria-hidden="true"></span>
+        <button class="abrir" aria-expanded="true" aria-controls="p0">
+          <span class="nome">Marca</span><span class="verbo">Diferencia.</span><span class="mais" aria-hidden="true"></span>
+        </button>
+        <div class="painel" id="p0" role="region" aria-label="Marca" style="height:auto"><div class="painel-in"><p class="frase">Uma identidade que se reconhece e se lembra.</p><ul class="tipos"><li>Criação de marca</li><li>Rebranding</li><li>Identidade visual: logótipo, cores e tipografia</li><li>Manual de marca</li></ul></div></div>
+      </li>
+      <li class="linha" data-cor="#9C6B45" data-verbo="Envolve.">
+        <span class="traco" aria-hidden="true"></span>
+        <button class="abrir" aria-expanded="false" aria-controls="p1">
+          <span class="nome">Redes sociais</span><span class="verbo">Envolve.</span><span class="mais" aria-hidden="true"></span>
+        </button>
+        <div class="painel" id="p1" role="region" aria-label="Redes sociais"><div class="painel-in"><p class="frase">Presença constante, com conteúdo pensado para o seu público.</p><ul class="tipos"><li>Gestão de redes do zero</li><li>Estratégia e calendário editorial</li><li>Criação de conteúdo e design</li><li>Relatório mensal</li></ul></div></div>
+      </li>
+      <li class="linha" data-cor="#777D59" data-verbo="Atrai.">
+        <span class="traco" aria-hidden="true"></span>
+        <button class="abrir" aria-expanded="false" aria-controls="p2">
+          <span class="nome">Tráfego pago</span><span class="verbo">Atrai.</span><span class="mais" aria-hidden="true"></span>
+        </button>
+        <div class="painel" id="p2" role="region" aria-label="Tráfego pago"><div class="painel-in"><p class="frase">Anúncios que chegam a quem já está à procura.</p><ul class="tipos"><li>Meta Ads: Instagram e Facebook</li><li>Google Ads: pesquisa e Maps</li><li>Campanhas de lançamento</li><li>Acompanhamento e otimização</li></ul></div></div>
+      </li>
+      <li class="linha" data-cor="#432D25" data-verbo="Converte.">
+        <span class="traco" aria-hidden="true"></span>
+        <button class="abrir" aria-expanded="false" aria-controls="p3">
+          <span class="nome">Sites</span><span class="verbo">Converte.</span><span class="mais" aria-hidden="true"></span>
+        </button>
+        <div class="painel" id="p3" role="region" aria-label="Sites"><div class="painel-in"><p class="frase">Rápidos, bonitos e feitos para levar ao contacto.</p><ul class="tipos"><li>Site institucional</li><li>Landing page</li><li>Site interativo, com animação e 3D</li><li>Otimização para o Google</li></ul></div></div>
+      </li>
+    </ul>
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+    <div class="fecho-serv">
+      <p>Não sabe por onde começar? <em>Ajudamos a decidir.</em></p>
+      <a class="cta" href="#seguinte">Falar sobre o meu projeto <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="depois" id="seguinte"><div><p>Aqui começa a secção Trabalho.</p><small>Serviços · opção 2 · prévia</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="topo.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+document.fonts.ready.then(() => {
+  topoClaro();
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Cabeçalho da secção: palavras sobem por máscara
+    const cab = SplitText.create(".cab-serv .t1, .cab-serv .t2", { type: "words", mask: "words" });
+    gsap.from(cab.words, { yPercent: 110, stagger: 0.06, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
+    gsap.from(".lead-serv", { autoAlpha: 0, y: 20, duration: 0.8, delay: 0.3, scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
+    gsap.from(".fecho-serv > *", { autoAlpha: 0, y: 30, stagger: 0.12, duration: 0.8, ease: "power3.out", scrollTrigger: { trigger: ".fecho-serv", start: "top 80%" } });
+  });
+  // Acordeão: abre um serviço de cada vez
+  const linhas = gsap.utils.toArray(".linha");
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  linhas.forEach((l) => l.querySelector(".abrir").addEventListener("click", () => {
+    const abrir = !l.classList.contains("aberta");
+    linhas.forEach((o) => { if (o !== l && o.classList.contains("aberta")) alternar(o, false); });
+    alternar(l, abrir);
+  }));
+  function alternar(l, abrir) {
+    l.classList.toggle("aberta", abrir);
+    l.querySelector(".abrir").setAttribute("aria-expanded", abrir);
+    const p = l.querySelector(".painel");
+    gsap.to(p, { height: abrir ? "auto" : 0, duration: reduz ? 0 : 0.7, ease: "power3.inOut", onComplete: () => ScrollTrigger.refresh() });
+    if (abrir && !reduz) gsap.from(p.querySelectorAll(".frase, .tipos li"), { autoAlpha: 0, y: 16, stagger: 0.06, duration: 0.5, delay: 0.2 });
+  }
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Cada linha desenha-se e o nome sobe por máscara
+    linhas.forEach((l) => {
+      const n = SplitText.create(l.querySelector(".nome"), { type: "words,chars", mask: "chars" });
+      const tl = gsap.timeline({ scrollTrigger: { trigger: l, start: "top 85%" } });
+      tl.to(l.querySelector(".traco"), { scaleX: 1, duration: 1, ease: "power3.inOut" })
+        .from(n.chars, { yPercent: 115, stagger: 0.025, duration: 0.7, ease: "power3.out" }, 0.2)
+        .from(l.querySelectorAll(".verbo, .mais"), { autoAlpha: 0, duration: 0.5 }, 0.5);
+    });
+  });
+  mm.add("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)", () => {
+    // O ponto da marca segue o cursor e mostra o verbo do serviço
+    const cur = document.getElementById("cursor");
+    const x = gsap.quickTo(cur, "x", { duration: 0.45, ease: "power3" }), y = gsap.quickTo(cur, "y", { duration: 0.45, ease: "power3" });
+    const mover = (e) => { x(e.clientX); y(e.clientY); };
+    addEventListener("pointermove", mover);
+    linhas.forEach((l) => {
+      const b = l.querySelector(".abrir");
+      b.addEventListener("pointerenter", () => { cur.textContent = l.dataset.verbo; gsap.to(cur, { scale: 1, opacity: 1, backgroundColor: l.dataset.cor, duration: 0.4, ease: "power3.out" }); });
+      b.addEventListener("pointerleave", () => gsap.to(cur, { scale: 0, opacity: 0, duration: 0.3 }));
+    });
+    return () => removeEventListener("pointermove", mover);
+  });
+});
+</script>
+</body>
+</html>

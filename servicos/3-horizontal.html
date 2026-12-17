@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Serviços · Opção 3 — Galeria horizontal | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="servicos.css">
+<style>  .horiz{position:relative;height:100svh;min-height:600px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;padding-top:84px}
+  .indice{display:flex;gap:clamp(12px,3vw,40px);padding:0 var(--g) 18px;font:500 clamp(.8rem,1.2vw,.95rem)/1 var(--texto);color:var(--suave);overflow:hidden}
+  .indice span{position:relative;padding-bottom:10px;white-space:nowrap;transition:color .4s}
+  .indice span::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--cafe);transform:scaleX(var(--p,0));transform-origin:left}
+  .indice span.ativo{color:var(--cafe)}
+  .trilho{display:flex;gap:clamp(14px,2vw,28px);padding:0 var(--g) clamp(20px,4svh,40px);height:100%;width:max-content;will-change:transform}
+  .painel{position:relative;flex:none;width:min(86vw,1080px);height:100%;border-radius:clamp(22px,3vw,36px);padding:clamp(24px,4vw,56px);display:grid;grid-template-rows:auto 1fr auto;gap:20px;overflow:hidden}
+  .c-areia{background:var(--areia);color:var(--cafe)} .c-couro{background:var(--couro);color:var(--linho)} .c-oliva{background:var(--oliva);color:var(--linho)} .c-cafe{background:var(--cafe);color:var(--linho)}
+  .painel .rot{font:500 .95rem/1 var(--texto);display:flex;justify-content:space-between}
+  .painel .gigante{align-self:center;font:500 clamp(4rem,15vw,13rem)/.9 var(--serifa);letter-spacing:-.035em}
+  .c-cafe .gigante{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+  .painel .base-p{display:grid;gap:18px}
+  .painel .frase{font:300 clamp(1.02rem,1.5vw,1.25rem)/1.45 var(--texto);max-width:32ch}
+  .c-areia .frase{color:var(--suave)}
+  .painel .tipos li{padding:10px 0;font-size:clamp(.92rem,1.2vw,1.05rem)}
+  @media (min-width:900px){.painel .base-p{grid-template-columns:1fr 1.1fr;align-items:end;gap:50px}}
+  @media (prefers-reduced-motion:reduce){.horiz{height:auto}.trilho{flex-direction:column;width:auto}.painel{width:auto;min-height:70svh}}</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Serviços"><a href="1-pilha.html">1</a><a href="2-lista.html">2</a><a href="3-horizontal.html" aria-current="page">3</a></nav>
+</header>
+<main>
+  <section class="fim-manifesto" data-escuro aria-label="Fim do Manifesto">
+    <div><i aria-hidden="true"></i><p>Somos a Altive.<br><em>Ligamos os pontos.</em></p><small>fim do Manifesto · role para os Serviços</small></div>
+  </section>
+  <section id="servicos" aria-labelledby="t-serv">
+    <header class="cab-serv">
+      <h2 id="t-serv"><span class="t1">Quatro frentes.</span> <em class="t2">Uma só estratégia.</em></h2>
+      <p class="lead-serv">Pode contratar um serviço ou juntar vários. Em qualquer caso, tudo trabalha para o mesmo objetivo: trazer-lhe clientes.</p>
+    </header>
+    <div class="horiz" id="horiz">
+      <div class="indice" aria-hidden="true"><span>Marca</span><span>Redes sociais</span><span>Tráfego pago</span><span>Sites</span></div>
+      <div class="trilho" id="trilho">
+        <article class="painel c-areia">
+          <div class="rot"><span>Marca</span><span aria-hidden="true">1/4</span></div>
+          <h3 class="gigante">Diferencia.</h3>
+          <div class="base-p"><p class="frase">Uma identidade que se reconhece e se lembra.</p><ul class="tipos"><li>Criação de marca</li><li>Rebranding</li><li>Identidade visual: logótipo, cores e tipografia</li><li>Manual de marca</li></ul></div>
+        </article>
+        <article class="painel c-couro escuro">
+          <div class="rot"><span>Redes sociais</span><span aria-hidden="true">2/4</span></div>
+          <h3 class="gigante">Envolve.</h3>
+          <div class="base-p"><p class="frase">Presença constante, com conteúdo pensado para o seu público.</p><ul class="tipos"><li>Gestão de redes do zero</li><li>Estratégia e calendário editorial</li><li>Criação de conteúdo e design</li><li>Relatório mensal</li></ul></div>
+        </article>
+        <article class="painel c-oliva escuro">
+          <div class="rot"><span>Tráfego pago</span><span aria-hidden="true">3/4</span></div>
+          <h3 class="gigante">Atrai.</h3>
+          <div class="base-p"><p class="frase">Anúncios que chegam a quem já está à procura.</p><ul class="tipos"><li>Meta Ads: Instagram e Facebook</li><li>Google Ads: pesquisa e Maps</li><li>Campanhas de lançamento</li><li>Acompanhamento e otimização</li></ul></div>
+        </article>
+        <article class="painel c-cafe escuro">
+          <div class="rot"><span>Sites</span><span aria-hidden="true">4/4</span></div>
+          <h3 class="gigante">Converte.</h3>
+          <div class="base-p"><p class="frase">Rápidos, bonitos e feitos para levar ao contacto.</p><ul class="tipos"><li>Site institucional</li><li>Landing page</li><li>Site interativo, com animação e 3D</li><li>Otimização para o Google</li></ul></div>
+        </article>
+      </div>
+    </div>
+    <div class="fecho-serv">
+      <p>Não sabe por onde começar? <em>Ajudamos a decidir.</em></p>
+      <a class="cta" href="#seguinte">Falar sobre o meu projeto <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="depois" id="seguinte"><div><p>Aqui começa a secção Trabalho.</p><small>Serviços · opção 3 · prévia</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="topo.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+document.fonts.ready.then(() => {
+  topoClaro();
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Cabeçalho da secção: palavras sobem por máscara
+    const cab = SplitText.create(".cab-serv .t1, .cab-serv .t2", { type: "words", mask: "words" });
+    gsap.from(cab.words, { yPercent: 110, stagger: 0.06, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
+    gsap.from(".lead-serv", { autoAlpha: 0, y: 20, duration: 0.8, delay: 0.3, scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
+    gsap.from(".fecho-serv > *", { autoAlpha: 0, y: 30, stagger: 0.12, duration: 0.8, ease: "power3.out", scrollTrigger: { trigger: ".fecho-serv", start: "top 80%" } });
+  });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const trilho = document.getElementById("trilho");
+    const paineis = gsap.utils.toArray(".painel");
+    const marcas = gsap.utils.toArray(".indice span");
+    const distancia = () => trilho.scrollWidth - innerWidth;
+    // O scroll vertical faz deslizar os serviços na horizontal
+    const anda = gsap.to(trilho, { x: () => -distancia(), ease: "none",
+      scrollTrigger: { trigger: "#horiz", start: "top top", end: () => "+=" + distancia(), scrub: 0.6, pin: true, invalidateOnRefresh: true,
+        onUpdate: (s) => {
+          const pos = s.progress * (paineis.length - 1);
+          marcas.forEach((m, i) => { m.style.setProperty("--p", gsap.utils.clamp(0, 1, pos - i + 1)); m.classList.toggle("ativo", Math.round(pos) === i); });
+        } } });
+    // Dentro de cada painel, o verbo e a lista entram quando o painel chega ao centro
+    paineis.forEach((p, i) => {
+      const g = SplitText.create(p.querySelector(".gigante"), { type: "words,chars", mask: "chars" });
+      const cfg = i === 0 ? { trigger: "#horiz", start: "top 60%" } : { trigger: p, containerAnimation: anda, start: "left 75%" };
+      gsap.timeline({ scrollTrigger: cfg })
+        .from(g.chars, { yPercent: 115, stagger: 0.035, duration: 0.7, ease: "power3.out" })
+        .from(p.querySelectorAll(".frase, .tipos li"), { autoAlpha: 0, y: 16, stagger: 0.06, duration: 0.5 }, 0.25);
+    });
+  });
+});
+</script>
+</body>
+</html>

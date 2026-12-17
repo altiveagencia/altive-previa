@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Serviços · Opção 1 — Cartões empilhados | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="servicos.css">
+<style>  .pilha{padding:0 var(--g) 6svh;max-width:1280px;margin:0 auto}
+  .cartao{position:sticky;min-height:min(78svh,720px);border-radius:clamp(22px,3vw,36px);padding:clamp(26px,4.5vw,64px);display:grid;align-content:space-between;gap:28px;margin-bottom:5svh;transform-origin:50% 0;overflow:hidden}
+  .cartao::after{content:"";position:absolute;inset:0;background:#2a1c17;opacity:var(--sombra,0);pointer-events:none}
+  .c-areia{background:var(--areia);color:var(--cafe)} .c-couro{background:var(--couro);color:var(--linho)} .c-oliva{background:var(--oliva);color:var(--linho)} .c-cafe{background:var(--cafe);color:var(--linho)}
+  .topo-c{display:flex;justify-content:space-between;align-items:center;font:500 .95rem/1 var(--texto)}
+  .topo-c i{width:12px;height:12px;border-radius:50%;background:currentColor;opacity:.6}
+  .meio{display:grid;gap:30px;align-items:end}
+  .verbo{font:500 clamp(3.2rem,9vw,7.4rem)/.92 var(--serifa);letter-spacing:-.03em;white-space:nowrap}
+  .c-cafe .verbo{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+  .frase{font:300 clamp(1.05rem,1.6vw,1.3rem)/1.45 var(--texto);max-width:30ch;margin-top:14px}
+  .c-areia .frase{color:var(--suave)}
+  @media (min-width:900px){.meio{grid-template-columns:1.5fr 1fr;gap:50px}}</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Serviços"><a href="1-pilha.html" aria-current="page">1</a><a href="2-lista.html">2</a><a href="3-horizontal.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-manifesto" data-escuro aria-label="Fim do Manifesto">
+    <div><i aria-hidden="true"></i><p>Somos a Altive.<br><em>Ligamos os pontos.</em></p><small>fim do Manifesto · role para os Serviços</small></div>
+  </section>
+  <section id="servicos" aria-labelledby="t-serv">
+    <header class="cab-serv">
+      <h2 id="t-serv"><span class="t1">Quatro frentes.</span> <em class="t2">Uma só estratégia.</em></h2>
+      <p class="lead-serv">Pode contratar um serviço ou juntar vários. Em qualquer caso, tudo trabalha para o mesmo objetivo: trazer-lhe clientes.</p>
+    </header>
+    <div class="pilha">
+      <article class="cartao c-areia" style="top:calc(78px + 0 * 14px)">
+        <div class="topo-c"><span>Marca</span><i aria-hidden="true"></i></div>
+        <div class="meio"><div><h3 class="verbo">Diferencia.</h3><p class="frase">Uma identidade que se reconhece e se lembra.</p></div><ul class="tipos"><li>Criação de marca</li><li>Rebranding</li><li>Identidade visual: logótipo, cores e tipografia</li><li>Manual de marca</li></ul></div>
+      </article>
+      <article class="cartao c-couro escuro" style="top:calc(78px + 1 * 14px)">
+        <div class="topo-c"><span>Redes sociais</span><i aria-hidden="true"></i></div>
+        <div class="meio"><div><h3 class="verbo">Envolve.</h3><p class="frase">Presença constante, com conteúdo pensado para o seu público.</p></div><ul class="tipos"><li>Gestão de redes do zero</li><li>Estratégia e calendário editorial</li><li>Criação de conteúdo e design</li><li>Relatório mensal</li></ul></div>
+      </article>
+      <article class="cartao c-oliva escuro" style="top:calc(78px + 2 * 14px)">
+        <div class="topo-c"><span>Tráfego pago</span><i aria-hidden="true"></i></div>
+        <div class="meio"><div><h3 class="verbo">Atrai.</h3><p class="frase">Anúncios que chegam a quem já está à procura.</p></div><ul class="tipos"><li>Meta Ads: Instagram e Facebook</li><li>Google Ads: pesquisa e Maps</li><li>Campanhas de lançamento</li><li>Acompanhamento e otimização</li></ul></div>
+      </article>
+      <article class="cartao c-cafe escuro" style="top:calc(78px + 3 * 14px)">
+        <div class="topo-c"><span>Sites</span><i aria-hidden="true"></i></div>
+        <div class="meio"><div><h3 class="verbo">Converte.</h3><p class="frase">Rápidos, bonitos e feitos para levar ao contacto.</p></div><ul class="tipos"><li>Site institucional</li><li>Landing page</li><li>Site interativo, com animação e 3D</li><li>Otimização para o Google</li></ul></div>
+      </article>
+    </div>
+    <div class="fecho-serv">
+      <p>Não sabe por onde começar? <em>Ajudamos a decidir.</em></p>
+      <a class="cta" href="#seguinte">Falar sobre o meu projeto <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="depois" id="seguinte"><div><p>Aqui começa a secção Trabalho.</p><small>Serviços · opção 1 · prévia</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script src="topo.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+document.fonts.ready.then(() => {
+  topoClaro();
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Cabeçalho da secção: palavras sobem por máscara
+    const cab = SplitText.create(".cab-serv .t1, .cab-serv .t2", { type: "words", mask: "words" });
+    gsap.from(cab.words, { yPercent: 110, stagger: 0.06, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
+    gsap.from(".lead-serv", { autoAlpha: 0, y: 20, duration: 0.8, delay: 0.3, scrollTrigger: { trigger: ".cab-serv", start: "top 75%" } });
+    gsap.from(".fecho-serv > *", { autoAlpha: 0, y: 30, stagger: 0.12, duration: 0.8, ease: "power3.out", scrollTrigger: { trigger: ".fecho-serv", start: "top 80%" } });
+  });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const cartoes = gsap.utils.toArray(".cartao");
+    cartoes.forEach((c, i) => {
+      // O verbo entra letra a letra quando o cartão chega
+      const v = SplitText.create(c.querySelector(".verbo"), { type: "words,chars", mask: "chars" });
+      const tl = gsap.timeline({ scrollTrigger: { trigger: c, start: "top 70%" } });
+      tl.from(v.chars, { yPercent: 115, stagger: 0.035, duration: 0.7, ease: "power3.out" })
+        .from(c.querySelectorAll(".frase, .tipos li"), { autoAlpha: 0, y: 18, stagger: 0.07, duration: 0.6, ease: "power2.out" }, 0.25);
+      // O cartão de baixo empurra o anterior para trás: encolhe e escurece
+      const prox = cartoes[i + 1];
+      if (prox) gsap.to(c, { scale: 0.92, "--sombra": 0.35, ease: "none",
+        scrollTrigger: { trigger: prox, start: "top bottom", end: "top 90px", scrub: true } });
+    });
+  });
+});
+</script>
+</body>
+</html>
