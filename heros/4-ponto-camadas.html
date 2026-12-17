@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hero · Opção 4 — O Ponto + As Camadas | Altive</title>
+<link rel="icon" href="data:,">
+<link rel="preload" href="../fonts/belleza-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<style>
+  .nome{font:400 clamp(4.2rem,17vw,12rem)/1 var(--logo);letter-spacing:-.01em;display:flex;align-items:baseline;justify-content:center}
+  .nome .l{display:inline-block}
+  .pt{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.03em;transform-origin:50% 50%}
+  .sub{margin-top:12px;font:400 clamp(.95rem,1.6vw,1.15rem)/1.4 var(--texto);color:var(--suave)}
+  /* Ato 1 — dentro do ponto */
+  .mensagem{color:var(--linho);pointer-events:none}
+  .linhas{display:grid}
+  .linhas>*{grid-area:1/1}
+  .mensagem em{color:var(--oliva-claro)}
+  /* Ato 2 — cortinas de cor */
+  .camada{position:absolute;inset:0;z-index:3;display:grid;place-items:center;text-align:center;padding:0 var(--g);clip-path:inset(100% 0 0 0)}
+  .camada .verbo{font:500 clamp(4.6rem,21vw,16rem)/1 var(--serifa);letter-spacing:-.03em}
+  .camada .nota{display:block;margin-top:16px;font:400 clamp(.95rem,1.6vw,1.15rem)/1.4 var(--texto)}
+  .c-areia{background:var(--areia);color:var(--cafe)} .c-areia .nota{color:var(--suave)}
+  .c-oliva{background:var(--oliva);color:var(--linho)} .c-oliva .nota{color:#EEF0E4}
+  .c-cafe{background:var(--cafe);color:var(--linho)} .c-cafe .verbo{font-style:italic;font-weight:400;color:var(--oliva-claro)} .c-cafe .nota{color:var(--cafe-texto)}
+  /* Remate */
+  .fim{z-index:4;color:var(--linho);pointer-events:none}
+  .fim.ativa{pointer-events:auto}
+  .fim .impacto{font-size:clamp(2.5rem,8.2vw,6.6rem)}
+  .fim em{color:var(--oliva-claro)}
+  .fim .apoio{color:var(--cafe-texto)}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="./" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções de Hero"><a href="1-ponto.html">1</a><a href="2-faixa.html">2</a><a href="3-camadas.html">3</a><a href="4-ponto-camadas.html" aria-current="page">4</a></nav>
+</header>
+
+<main>
+  <section class="hero" id="hero" aria-labelledby="titulo">
+    <div class="centro" id="abertura">
+      <div>
+        <p class="nome" aria-hidden="true"><span class="l">a</span><span class="l">l</span><span class="l">t</span><span class="l">i</span><span class="l">v</span><span class="l">e</span><span class="pt" id="pt"></span></p>
+        <p class="sub">Sites, redes sociais e anúncios.</p>
+      </div>
+    </div>
+    <p class="dica" id="dica">Role para descobrir</p>
+
+    <div class="centro mensagem" aria-hidden="true">
+      <p class="impacto linhas"><span class="f1">Ser bom não chega.</span><em class="f2">É preciso ser visto.</em></p>
+    </div>
+
+    <div class="camada c-areia" aria-hidden="true"><div><p class="verbo">Atrai.</p><span class="nota">Anúncios e redes que chegam a quem procura.</span></div></div>
+    <div class="camada c-oliva" aria-hidden="true"><div><p class="verbo">Convence.</p><span class="nota">Um site que transmite confiança à primeira vista.</span></div></div>
+    <div class="camada c-cafe" aria-hidden="true"><div><p class="verbo">Vende.</p><span class="nota">Um caminho simples até ao contacto e à marcação.</span></div></div>
+
+    <div class="centro fim" id="fim">
+      <div>
+        <h1 class="impacto" id="titulo"><span class="sr">Ser bom não chega. É preciso ser visto. Atrai, convence, vende. </span><span class="m1">Um site bonito impressiona.</span><br><em class="m2">Um site pensado vende.</em></h1>
+        <p class="apoio">Site, redes sociais e anúncios a trabalhar juntos para trazer clientes, não apenas visitas.</p>
+        <a class="cta" href="#seguinte">Quero ser visto <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seguinte" id="seguinte">
+    <div><p>Aqui começa a secção seguinte.</p><small>Opção 4 — O Ponto + As Camadas · prévia</small></div>
+  </section>
+</main>
+
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true });
+
+document.fonts.ready.then(() => {
+  const pt = document.getElementById("pt");
+  const fim = document.getElementById("fim");
+  const camadas = gsap.utils.toArray(".camada");
+  const f1 = SplitText.create(".f1", { type: "words", mask: "words" });
+  const f2 = SplitText.create(".f2", { type: "words", mask: "words" });
+  const verbos = camadas.map((c) => SplitText.create(c.querySelector(".verbo"), { type: "chars", mask: "chars" }));
+  const notas = camadas.map((c) => c.querySelector(".nota"));
+  const m = SplitText.create(".m1, .m2", { type: "words", mask: "words" });
+
+  // Distância do ponto ao centro do ecrã e escala para cobrir o ecrã inteiro
+  const ate = () => {
+    const r = pt.getBoundingClientRect(), h = document.getElementById("hero").getBoundingClientRect();
+    return { x: innerWidth / 2 - (r.left + r.width / 2), y: h.height / 2 - (r.top - h.top + r.height / 2) };
+  };
+  const cobrir = () => (Math.hypot(innerWidth, innerHeight) / pt.offsetWidth) * 1.08;
+
+  gsap.set([f1.words, f2.words, m.words], { yPercent: 110 });
+  verbos.forEach((v) => gsap.set(v.chars, { yPercent: 115 }));
+  gsap.set(notas, { autoAlpha: 0, y: 14 });
+  gsap.set(fim.querySelectorAll(".apoio, .cta"), { autoAlpha: 0, y: 24 });
+
+  const construir = () => {
+    const tl = gsap.timeline({ defaults: { ease: "power2.inOut" } })
+      // Ato 1 — o ponto vai ao centro e abre-se sobre o ecrã
+      .to(".nome .l", { y: -60, autoAlpha: 0, stagger: 0.05, duration: 0.6 }, 0)
+      .to(".sub, #dica", { autoAlpha: 0, y: -20, duration: 0.4 }, 0)
+      .to(pt, { x: () => ate().x, y: () => ate().y, duration: 0.7 }, 0.25)
+      .to(pt, { scale: cobrir, duration: 1.1, ease: "power3.in" }, 0.85)
+      .to(pt, { backgroundColor: "#432D25", duration: 0.5, ease: "none" }, 1.5)
+      .to(".marca", { color: "#F4EEE6", duration: 0.3 }, 1.6)
+      .to(f1.words, { yPercent: 0, stagger: 0.08, duration: 0.6, ease: "power3.out" }, 1.9)
+      .to(f1.words, { yPercent: -110, stagger: 0.05, duration: 0.5, ease: "power3.in" }, 2.9)
+      .to(f2.words, { yPercent: 0, stagger: 0.08, duration: 0.6, ease: "power3.out" }, 3.25)
+      .to(f2.words, { yPercent: -110, stagger: 0.05, duration: 0.5, ease: "power3.in" }, 4.3);
+
+    // Ato 2 — três cortinas sobem, cada uma com um verbo
+    camadas.forEach((c, i) => {
+      const t = 4.6 + i * 1.05;
+      tl.to(c, { clipPath: "inset(0% 0 0 0)", duration: 0.75, ease: "power3.inOut" }, t)
+        .to(verbos[i].chars, { yPercent: 0, stagger: 0.035, duration: 0.5, ease: "power3.out" }, t + 0.4)
+        .to(notas[i], { autoAlpha: 1, y: 0, duration: 0.4, ease: "power2.out" }, t + 0.65);
+      if (i > 0) tl.to(camadas[i - 1].firstElementChild, { scale: 0.9, autoAlpha: 0, duration: 0.6 }, t);
+    });
+    tl.to(".marca", { color: "#432D25", duration: 0.25 }, 4.85)   // logo escuro sobre a areia
+      .to(".marca", { color: "#F4EEE6", duration: 0.25 }, 5.95)   // claro outra vez sobre o oliva
+
+    // Remate
+      .to(camadas[2].firstElementChild, { yPercent: -18, autoAlpha: 0, duration: 0.6, ease: "power2.in" }, 7.7)
+      .to(m.words, { yPercent: 0, stagger: 0.07, duration: 0.6, ease: "power3.out" }, 8.15)
+      .to(fim.querySelectorAll(".apoio, .cta"), { autoAlpha: 1, y: 0, stagger: 0.1, duration: 0.5, ease: "power2.out",
+          onStart: () => fim.classList.add("ativa"), onReverseComplete: () => fim.classList.remove("ativa") }, 8.75)
+      .to({}, { duration: 0.4 });
+    return tl;
+  };
+
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const tl = construir();
+    ScrollTrigger.create({ animation: tl, trigger: "#hero", start: "top top", end: "+=700%", scrub: 1, pin: true, invalidateOnRefresh: true });
+  });
+  mm.add("(prefers-reduced-motion: reduce)", () => { construir().progress(1); });
+});
+</script>
+</body>
+</html>
