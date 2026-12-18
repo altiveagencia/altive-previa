@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fplanos\u002F[grupo]\u002F[plano]","\u002Fservicos\u002F[slug]","\u002Ftrabalho\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
