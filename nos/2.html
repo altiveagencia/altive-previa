@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Capa | Altive</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../heros/base.css">
+<style>
+.topo-p{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px var(--g);background:rgba(244,238,230,.9);backdrop-filter:blur(10px)}
+.topo-p a{text-decoration:none;color:var(--cafe)} .marca-p{font:400 1.6rem/1 var(--logo)} .marca-p i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.04em}
+.ops{display:flex;gap:6px} .ops a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(67,45,37,.2);font:500 .9rem/1 var(--texto)} .ops a[aria-current]{background:var(--cafe);color:var(--linho)}
+.antes,.depois{min-height:60svh;display:grid;place-items:center;text-align:center;padding:90px var(--g) 40px;color:var(--suave)}
+.antes p{font:500 clamp(1.8rem,5vw,3rem)/1.05 var(--serifa);color:var(--cafe)} .antes small,.depois small{display:block;margin-top:10px}
+.rot{font:500 .75rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--oliva-texto)}
+.cta-n{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 10px 0 24px;border-radius:99px;font:500 1rem/1 var(--texto);text-decoration:none;background:var(--cafe);color:var(--linho)}
+.cta-n span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--oliva)}
+
+.s2{background:var(--cafe);color:var(--linho)}
+.palco{position:relative;height:100svh;overflow:hidden}
+.palco figure{position:absolute;inset:0}
+.palco img{width:100%;height:100%;object-fit:cover;display:block}
+.palco .f-j img{object-position:50% 28%}.palco .f-m img{object-position:50% 18%}
+.palco .f-m{clip-path:inset(100% 0 0 0)}
+.palco figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,16,0) 35%,rgba(30,20,16,.55) 62%,rgba(30,20,16,.92))}
+.palco .nome{position:absolute;left:var(--g);right:var(--g);bottom:clamp(40px,8vh,90px);z-index:2}
+.palco .nome .rot{color:var(--oliva-claro)}
+.palco .nome b{display:block;font:500 clamp(4.4rem,20vw,13rem)/.85 var(--serifa);letter-spacing:-.04em;margin-top:10px}
+.palco .nome span{font:400 clamp(1rem,1.6vw,1.3rem)/1.3 var(--texto)}
+.palco .n-m{opacity:0}
+.fecho2{padding:clamp(70px,10vw,120px) var(--g);max-width:1100px;margin:0 auto;display:grid;gap:22px;justify-items:start}
+.fecho2 h2{font:500 clamp(2.6rem,7vw,5.4rem)/.95 var(--serifa);letter-spacing:-.025em}.fecho2 h2 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+.fecho2 p{color:var(--cafe-texto);font-size:1.1rem;max-width:46ch}
+.fecho2 .cta-n{background:var(--linho);color:var(--cafe)}
+.fecho2 .cta-n span{color:var(--linho)}
+@media(min-width:900px){.palco .f-j img{object-position:50% 35%}}
+
+</style></head><body>
+<header class="topo-p"><a class="marca-p" href="index.html">altive<i></i></a><nav class="ops" aria-label="Versões"><a href="1.html">1</a><a href="2.html" aria-current=page>2</a><a href="3.html">3</a></nav></header>
+<section class="antes"><div><p>(fim da abertura)</p><small>Versão 2 · Capa · role para ver</small></div></section>
+<section class="s2"><div class="palco">
+<figure class="f-j"><img src="img/jose.webp" alt="José, da Altive Studio" width="1000" height="1333"></figure>
+<figure class="f-m"><img src="img/maila.webp" alt="Maíla, da Altive Studio" width="1000" height="1777"></figure>
+<p class="nome n-j"><span class="rot">Quem está do outro lado</span><b>José.</b><span>Desenha os sites e gere os anúncios.</span></p>
+<p class="nome n-m"><span class="rot">E também</span><b>Maíla.</b><span>Cria o conteúdo e trata das redes sociais.</span></p></div>
+<div class="fecho2"><h2>Somos o José <em>e a Maíla.</em></h2><p>Não há intermediários: quem atende o seu WhatsApp é quem desenha o seu site, cria os seus conteúdos e gere os seus anúncios.</p><a class="cta-n" href="https://wa.me/351962192733">Falar connosco <span aria-hidden="true">→</span></a></div></section><section class="depois"><div><small>Aqui começa a secção Serviços.</small></div></section>
+<script src="../vendor/gsap.min.js"></script><script src="../vendor/ScrollTrigger.min.js"></script>
+<script>gsap.registerPlugin(ScrollTrigger);const mov=matchMedia("(prefers-reduced-motion: no-preference)").matches;if(mov){const tl=gsap.timeline({scrollTrigger:{trigger:".palco",start:"top top",end:"+=140%",scrub:.8,pin:true}});
+tl.from(".n-j > *",{y:60,autoAlpha:0,stagger:.08,duration:.4},0).fromTo(".f-j img",{scale:1.12},{scale:1,duration:1},0)
+.to(".n-j",{autoAlpha:0,y:-40,duration:.3},.75).to(".f-m",{clipPath:"inset(0% 0 0 0)",duration:.7,ease:"power2.inOut"},.8)
+.fromTo(".f-m img",{scale:1.2},{scale:1,duration:1},.8).to(".n-m",{opacity:1,duration:.01},1.2).from(".n-m > *",{y:60,autoAlpha:0,stagger:.08,duration:.4},1.2).to({},{duration:.3});
+gsap.from(".fecho2 > *",{y:30,autoAlpha:0,stagger:.12,duration:.8,scrollTrigger:{trigger:".fecho2",start:"top 85%"}})}
+else{document.querySelector(".f-m").style.clipPath="none";document.querySelector(".palco").style.height="auto"}</script></body></html>
