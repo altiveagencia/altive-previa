@@ -32,16 +32,36 @@
 .r-base{max-width:1200px;margin:0 auto;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem}
 
 #contacto{position:relative;background:var(--linho)}
-.palco{position:relative;height:100svh;overflow:hidden;display:grid;place-items:center;text-align:center;padding:0 var(--g)}
+.palco{position:relative;height:100svh;min-height:640px;overflow:hidden;display:grid;place-items:center;padding:70px var(--g) 30px}
 .ponto-g{position:absolute;left:50%;top:50%;width:min(140vmax,2200px);aspect-ratio:1;margin:calc(min(140vmax,2200px)/-2) 0 0 calc(min(140vmax,2200px)/-2);border-radius:50%;background:var(--cafe);transform:scale(.004)}
-.conteudo{position:relative;z-index:1;display:grid;gap:22px;justify-items:center;color:var(--linho)}
-.conteudo h2{font:500 clamp(3rem,10vw,8rem)/.95 var(--serifa);letter-spacing:-.03em}
-.conteudo h2 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
-.conteudo p{max-width:40ch;color:var(--cafe-texto)}
-.duo{display:flex;align-items:center;gap:14px;font-size:.9rem;color:var(--cafe-texto)}
-.duo .fotos{display:flex}.duo img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--cafe)}.duo img+img{margin-left:-14px}
-.num-v{font:400 .95rem/1 var(--texto);color:var(--cafe-texto)}.num-v a{color:var(--linho)}
-@media (prefers-reduced-motion:reduce){.ponto-g{transform:none}}
+.conteudo{position:relative;z-index:1;width:100%;max-width:1280px;display:grid;gap:18px;justify-items:center;text-align:center;color:var(--linho)}
+.retratos{display:flex;justify-content:center;gap:12px;width:100%}
+.retrato{position:relative;width:min(40vw,210px);margin:0}
+.retrato .mold{overflow:hidden;border-radius:22px;aspect-ratio:4/5;box-shadow:0 24px 50px -20px rgba(0,0,0,.55)}
+.retrato img{width:100%;height:100%;object-fit:cover}
+.retrato:first-child{transform:rotate(-4deg)}.retrato:last-child{transform:rotate(4deg) translateY(14px)}
+.retrato figcaption{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);white-space:nowrap;padding:8px 14px;border-radius:99px;background:var(--linho);color:var(--cafe);font:500 .78rem/1 var(--texto);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.retrato figcaption b{font:500 .95rem/1 var(--serifa);margin-right:4px}
+.texto-c{display:grid;gap:16px;justify-items:center;margin-top:18px}
+.texto-c h2{font:500 clamp(2.8rem,9vw,7.4rem)/.95 var(--serifa);letter-spacing:-.03em}
+.texto-c h2 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+.texto-c p{max-width:42ch;color:var(--cafe-texto);font-size:1.05rem}
+.btn-wa.grande{min-height:68px;padding:0 12px 0 34px;font-size:1.2rem;background:var(--linho);color:var(--cafe);gap:16px;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.btn-wa.grande span{position:relative;width:48px;height:48px;color:var(--linho)}
+.btn-wa.grande span::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--oliva-claro);animation:onda 2s ease-out infinite}
+@keyframes onda{from{transform:scale(1);opacity:.9}to{transform:scale(1.7);opacity:0}}
+.num-v{font:400 1rem/1 var(--texto);color:var(--cafe-texto)}.num-v a{color:var(--linho)}
+@media (min-width:900px){
+  .conteudo{grid-template-columns:1fr minmax(0,1.5fr) 1fr;align-items:center;gap:3vw}
+  .retratos{display:contents}
+  .retrato{width:100%;max-width:330px}
+  .retrato:first-child{grid-column:1;grid-row:1;justify-self:end}
+  .retrato:last-child{grid-column:3;grid-row:1;justify-self:start;transform:rotate(4deg) translateY(50px)}
+  .texto-c{grid-column:2;grid-row:1;margin:0}
+  .texto-c h2{font-size:clamp(3.6rem,6.6vw,7rem)}
+}
+@media (max-height:700px) and (max-width:899px){.retrato{width:min(34vw,170px)}}
+@media (prefers-reduced-motion:reduce){.ponto-g{transform:none}.btn-wa.grande span::after{animation:none}}
 </style>
 </head>
 <body>
@@ -51,15 +71,20 @@
 </header>
 <main>
   <section class="fim-ant" aria-label="Fim das Perguntas frequentes"><p>Tem outra pergunta? <em>Responda-lhe quem faz.</em></p><small>fim das Perguntas frequentes · role para Contacto</small></section>
-  <section id="contacto" class="claro" aria-labelledby="t-contacto" data-escuro>
+  <section id="contacto" class="claro" aria-labelledby="t-contacto">
     <div class="palco">
       <div class="ponto-g" aria-hidden="true"></div>
       <div class="conteudo">
-        <h2 id="t-contacto">A sua marca <em>começa aqui.</em></h2>
-        <p>Conte-nos o que faz e onde. Respondemos pelo WhatsApp, sem compromisso.</p>
-        <div class="duo"><span class="fotos"><img class="" src="../assets/equipa/jose-480.webp" srcset="../assets/equipa/jose-480.webp 480w, ../assets/equipa/jose-800.webp 800w" sizes="(min-width:900px) 24vw, 44vw" width="480" height="600" alt="José Haroldo, de t-shirt preta e óculos, de braços cruzados" loading="lazy" decoding="async"><img class="" src="../assets/equipa/maila-480.webp" srcset="../assets/equipa/maila-480.webp 480w, ../assets/equipa/maila-800.webp 800w" sizes="(min-width:900px) 24vw, 44vw" width="480" height="600" alt="Maíla Barros, de vestido creme, a segurar um tablet" loading="lazy" decoding="async"></span><span>Fala diretamente com o José e a Maíla</span></div>
-        <span class="magnetico"><a class="btn-wa" href="https://wa.me/351962192733?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Altive%20e%20quero%20saber%20mais.">Falar no WhatsApp <span aria-hidden="true">→</span></a></span>
-        <p class="num-v">ou ligue: <a href="tel:+351962192733">962 192 733</a></p>
+        <div class="retratos">
+          <figure class="retrato"><div class="mold"><img class="" src="../assets/equipa/jose-480.webp" srcset="../assets/equipa/jose-480.webp 480w, ../assets/equipa/jose-800.webp 800w" sizes="(min-width:900px) 24vw, 44vw" width="480" height="600" alt="José Haroldo, de t-shirt preta e óculos, de braços cruzados" loading="lazy" decoding="async"></div><figcaption><b>José</b>· sites e anúncios</figcaption></figure>
+          <figure class="retrato"><div class="mold"><img class="" src="../assets/equipa/maila-480.webp" srcset="../assets/equipa/maila-480.webp 480w, ../assets/equipa/maila-800.webp 800w" sizes="(min-width:900px) 24vw, 44vw" width="480" height="600" alt="Maíla Barros, de vestido creme, a segurar um tablet" loading="lazy" decoding="async"></div><figcaption><b>Maíla</b>· redes e conteúdo</figcaption></figure>
+        </div>
+        <div class="texto-c">
+          <h2 id="t-contacto">A sua marca <em>começa aqui.</em></h2>
+          <p>Conte-nos o que faz e onde. Quem lhe responde somos nós dois, pelo WhatsApp e sem compromisso.</p>
+          <span class="magnetico"><a class="btn-wa grande" href="https://wa.me/351962192733?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Altive%20e%20quero%20saber%20mais.">Falar no WhatsApp <span aria-hidden="true">→</span></a></span>
+          <p class="num-v">ou ligue: <a href="tel:+351962192733">962 192 733</a></p>
+        </div>
       </div>
     </div>
   </section>
@@ -90,19 +115,24 @@ document.fonts.ready.then(() => {
       return () => { el.removeEventListener("mousemove", mover); el.removeEventListener("mouseleave", sair); };
     });
   });
-  // O ponto oliva da abertura regressa: cresce até cobrir o ecrã e o convite final aparece por dentro
+  // O ponto oliva da abertura regressa: cresce até cobrir o ecrã; a equipa sobe para dentro dele e o convite aparece
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    const t = SplitText.create(".conteudo h2", { type: "words", mask: "words" });
+    const t = SplitText.create(".texto-c h2", { type: "words", mask: "words" });
     gsap.set(".ponto-g", { backgroundColor: "#777D59" });
-    const tl = gsap.timeline({ scrollTrigger: { trigger: ".palco", start: "top top", end: "+=140%", scrub: .8, pin: true } });
+    const fotos = gsap.utils.toArray(".retrato");
+    const tl = gsap.timeline({ scrollTrigger: { trigger: ".palco", start: "top top", end: "+=170%", scrub: .8, pin: true } });
     tl.to(".ponto-g", { scale: 1, duration: 1, ease: "power2.in" })
       .to(".ponto-g", { backgroundColor: "#432D25", duration: .4 }, .6)
-      .from(t.words, { yPercent: 110, stagger: .08, duration: .4 }, .75)
-      .from(".conteudo > :not(h2)", { autoAlpha: 0, y: 30, stagger: .08, duration: .35 }, 1.05);
+      .from(fotos, { yPercent: 70, autoAlpha: 0, rotate: (i) => (i ? 14 : -14), duration: .6, stagger: .12, ease: "power3.out" }, .8)
+      .fromTo(".retrato .mold", { clipPath: "inset(100% 0 0 0 round 22px)" }, { clipPath: "inset(0% 0 0 0 round 22px)", duration: .55, stagger: .12, ease: "power3.inOut" }, .8)
+      .from(".retrato figcaption", { autoAlpha: 0, y: 14, stagger: .1, duration: .3 }, 1.3)
+      .from(t.words, { yPercent: 110, stagger: .08, duration: .4 }, 1.0)
+      .from(".texto-c > :not(h2)", { autoAlpha: 0, y: 30, stagger: .08, duration: .35 }, 1.35)
+      .to({}, { duration: .3 });
     const pinST = tl.scrollTrigger;
-    ScrollTrigger.create({ start: () => pinST.start + (pinST.end - pinST.start) * .5, endTrigger: ".rodape", end: "top 40px", onToggle: (s) => document.body.classList.toggle("topo-claro", s.isActive) });
+    ScrollTrigger.create({ start: () => pinST.start + (pinST.end - pinST.start) * .4, endTrigger: ".rodape", end: "top 40px", onToggle: (s) => document.body.classList.toggle("topo-claro", s.isActive) });
   });
-  mm.add("(prefers-reduced-motion: reduce)", () => { document.querySelector(".ponto-g").style.cssText += ";transform:none;background:#432D25"; });
+  mm.add("(prefers-reduced-motion: reduce)", () => { document.querySelector(".ponto-g").style.cssText += ";transform:none;background:#432D25"; document.body.classList.add("topo-claro"); });
   ScrollTrigger.create({ trigger: ".rodape", start: "top 40px", end: "bottom top", onToggle: (s) => document.body.classList.toggle("topo-claro", s.isActive) });
 });
 </script>
