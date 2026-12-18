@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Lista que abre | Altive</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../heros/base.css">
+<style>
+.topo-p{position:sticky;top:0;z-index:9;display:flex;justify-content:space-between;align-items:center;padding:14px var(--g);background:rgba(244,238,230,.92);backdrop-filter:blur(10px)}
+.topo-p a{text-decoration:none;color:var(--cafe)} .marca-p{font:400 1.6rem/1 var(--logo)} .marca-p i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.04em}
+.ops{display:flex;gap:6px} .ops a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(67,45,37,.2);font:500 .9rem/1 var(--texto)} .ops a[aria-current]{background:var(--cafe);color:var(--linho)}
+.cab-s{max-width:1200px;margin:0 auto;padding:60px var(--g) 36px} .cab-s small{font:500 .75rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--oliva-texto)}
+.cab-s h1{font:500 clamp(2.4rem,7vw,4.6rem)/1 var(--serifa);letter-spacing:-.02em;margin-top:12px} .cab-s h1 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.cab-s p{color:var(--suave);max-width:46ch;margin-top:12px}
+.fim-p{max-width:1200px;margin:0 auto;padding:60px var(--g) 90px;color:var(--suave);font-size:.9rem}
+
+.c3{max-width:1000px;margin:0 auto;padding:0 var(--g);display:grid;gap:12px}
+.l{border-radius:26px;background:var(--bg);color:var(--fg);overflow:hidden}
+.l button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;padding:22px clamp(20px,4vw,34px)}
+.l button:focus-visible{outline:2px solid var(--fg);outline-offset:-6px;border-radius:26px}
+.l .num{font:400 1.1rem/1 var(--logo);opacity:.7}
+.l .tt small{display:block;font:500 .74rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
+.l .tt b{font:500 clamp(2.1rem,8vw,3.4rem)/.95 var(--serifa);letter-spacing:-.02em;font-weight:500}
+.l .dir{display:grid;justify-items:end;gap:8px}.l .dir span{font:500 .95rem/1 var(--texto);white-space:nowrap}
+.l .mais{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid color-mix(in srgb,currentColor 35%,transparent);transition:transform .45s,background .3s}
+.l.aberto .mais{transform:rotate(45deg);background:color-mix(in srgb,currentColor 14%,transparent)}
+.l .corpo{height:0;overflow:hidden}.l.aberto .corpo{height:auto}
+.l .in{padding:0 clamp(20px,4vw,34px) 28px;display:grid;gap:18px}
+.l .fr{color:var(--sv);max-width:40ch}
+.l ul{list-style:none;display:grid;gap:0}.l li{padding:12px 0;border-top:1px solid color-mix(in srgb,currentColor 16%,transparent);font-size:.98rem}
+.l .pe{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.l .pe small{color:var(--sv)}
+.l a{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 8px 0 20px;border-radius:99px;background:var(--fg);color:var(--bg);text-decoration:none;font:500 .95rem/1 var(--texto)}
+.l a .seta{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--oliva);color:var(--linho)}
+@media(max-width:520px){.l .dir span{font-size:.82rem}}
+
+</style></head><body>
+<header class="topo-p"><a class="marca-p" href="index.html">altive<i></i></a><nav class="ops" aria-label="Versões"><a href="1.html">1</a><a href="2.html">2</a><a href="3.html" aria-current=page>3</a></nav></header>
+<section class="cab-s"><small>Versão 3 · Lista que abre</small><h1>Tudo o que precisa para <em>ser escolhido.</em></h1><p>Cada serviço funciona sozinho. Juntos, trabalham para o mesmo objetivo: trazer-lhe clientes.</p></section>
+<div class="c3"><article class="l aberto" style="--bg:var(--areia);--fg:var(--cafe);--sv:var(--suave)">
+<button type="button" aria-expanded="true" aria-controls="c-marca"><span class="num">01</span>
+<span class="tt"><small>Marca</small><b>Diferencia.</b></span><span class="dir"><span>Desde 290 €</span><i class="mais" aria-hidden="true">+</i></span></button>
+<div class="corpo" id="c-marca"><div class="in"><p class="fr">Uma identidade que se reconhece e se lembra.</p><ul><li>Criação de marca</li><li>Rebranding</li><li>Logótipo, cores e tipografia</li><li>Manual de marca</li></ul>
+<div class="pe"><small>Pagamento único</small><a href="#">Conhecer o serviço <span class="seta" aria-hidden="true">→</span></a></div></div></div></article><article class="l" style="--bg:var(--couro-fundo);--fg:var(--linho);--sv:rgba(244,238,230,.82)">
+<button type="button" aria-expanded="false" aria-controls="c-redes-sociais"><span class="num">02</span>
+<span class="tt"><small>Redes sociais</small><b>Envolve.</b></span><span class="dir"><span>Desde 190 €/mês</span><i class="mais" aria-hidden="true">+</i></span></button>
+<div class="corpo" id="c-redes-sociais"><div class="in"><p class="fr">Presença constante, com conteúdo pensado para o seu público.</p><ul><li>Gestão do zero</li><li>Estratégia e calendário</li><li>Conteúdo e design</li><li>Relatório mensal</li></ul>
+<div class="pe"><small>Instagram e Facebook</small><a href="#">Conhecer o serviço <span class="seta" aria-hidden="true">→</span></a></div></div></div></article><article class="l" style="--bg:var(--oliva-fundo);--fg:var(--linho);--sv:rgba(244,238,230,.85)">
+<button type="button" aria-expanded="false" aria-controls="c-trafego-pago"><span class="num">03</span>
+<span class="tt"><small>Anúncios</small><b>Atrai.</b></span><span class="dir"><span>190 €/mês</span><i class="mais" aria-hidden="true">+</i></span></button>
+<div class="corpo" id="c-trafego-pago"><div class="in"><p class="fr">Anúncios no Instagram e no Facebook, a chegar a quem pode ser seu cliente.</p><ul><li>Meta Ads</li><li>Segmentação por zona</li><li>Campanhas de lançamento</li><li>Otimização contínua</li></ul>
+<div class="pe"><small>Sem taxa de preparação</small><a href="#">Conhecer o serviço <span class="seta" aria-hidden="true">→</span></a></div></div></div></article><article class="l" style="--bg:var(--cafe);--fg:var(--linho);--sv:rgba(244,238,230,.8)">
+<button type="button" aria-expanded="false" aria-controls="c-sites"><span class="num">04</span>
+<span class="tt"><small>Sites</small><b>Converte.</b></span><span class="dir"><span>Desde 390 €</span><i class="mais" aria-hidden="true">+</i></span></button>
+<div class="corpo" id="c-sites"><div class="in"><p class="fr">Rápidos, bonitos e feitos para levar ao contacto.</p><ul><li>Site institucional</li><li>Landing page</li><li>Animação e 3D</li><li>Otimização para o Google</li></ul>
+<div class="pe"><small>Pronto em 7 a 14 dias</small><a href="#">Conhecer o serviço <span class="seta" aria-hidden="true">→</span></a></div></div></div></article></div><p class="fim-p">Prévia da secção Serviços · versão 3. Os textos e preços são os do site.</p>
+<script src="../vendor/gsap.min.js"></script><script src="../vendor/ScrollTrigger.min.js"></script>
+<script>gsap.registerPlugin(ScrollTrigger);const mov=matchMedia("(prefers-reduced-motion: no-preference)").matches;const L=[...document.querySelectorAll(".l")];
+function abrir(l,sim){const c=l.querySelector(".corpo");l.classList.toggle("aberto",sim);l.querySelector("button").setAttribute("aria-expanded",sim);
+ if(!mov){c.style.height=sim?"auto":"0";return}gsap.fromTo(c,{height:sim?0:c.offsetHeight},{height:sim?c.scrollHeight:0,duration:.55,ease:"power3.inOut",onComplete:()=>{if(sim)c.style.height="auto"}});
+ if(sim)gsap.from(l.querySelectorAll(".fr,li,.pe"),{y:14,autoAlpha:0,stagger:.05,duration:.45,delay:.15})}
+L.forEach(l=>l.querySelector("button").addEventListener("click",()=>{const sim=!l.classList.contains("aberto");L.forEach(o=>{if(o!==l&&o.classList.contains("aberto"))abrir(o,false)});abrir(l,sim)}));
+if(mov)gsap.from(L,{y:40,autoAlpha:0,stagger:.1,duration:.8,ease:"power3.out",scrollTrigger:{trigger:".c3",start:"top 85%"}});</script></body></html>
