@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Planos · Opção 1: Separadores | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="planos.css">
+<style>.separadores{position:relative;display:flex;gap:4px;width:max-content;max-width:calc(100% - 2*var(--g));margin:0 auto 34px;padding:5px;border-radius:99px;background:var(--areia);overflow-x:auto;scrollbar-width:none}
+.separadores::-webkit-scrollbar{display:none}
+.separadores button{position:relative;z-index:1;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:none;font:500 .95rem/1 var(--texto);color:var(--suave);cursor:pointer;white-space:nowrap;transition:color .35s}
+.separadores button[aria-selected=true]{color:var(--linho)}
+.marcador{position:absolute;top:5px;bottom:5px;left:0;border-radius:99px;background:var(--cafe)}
+.marcador::after{content:"";position:absolute;right:12px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--oliva-claro)}
+.sub{text-align:center;color:var(--suave);margin:-14px 0 24px;padding:0 var(--g)}
+@media (max-width:520px){.separadores button{padding:0 13px;font-size:.88rem}.marcador::after{display:none}}</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Planos"><a href="1-separadores.html" aria-current="page">1</a><a href="2-leque.html">2</a><a href="3-monte.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-ant" aria-label="Fim de Como trabalhamos">
+    <p>E depois do lançamento? <em>O ciclo continua.</em></p><small>fim de Como trabalhamos · role para Planos</small>
+  </section>
+  <section id="planos" aria-labelledby="t-planos">
+    <div class="cab-planos">
+      <h2 id="t-planos">Preços claros,<br><em>sem surpresas.</em></h2>
+      <p>Escolha só o que precisa, ou junte tudo. Em qualquer plano fala sempre connosco, diretamente.</p>
+    </div>
+  <div class="separadores" role="tablist" aria-label="Escolha o serviço">
+    <span class="marcador" aria-hidden="true"></span>
+    <button role="tab" id="tab-sites" aria-controls="p-sites" aria-selected="true">Sites</button>
+    <button role="tab" id="tab-redes" aria-controls="p-redes" aria-selected="false" tabindex="-1">Redes sociais</button>
+    <button role="tab" id="tab-anuncios" aria-controls="p-anuncios" aria-selected="false" tabindex="-1">Anúncios</button>
+    <button role="tab" id="tab-marca" aria-controls="p-marca" aria-selected="false" tabindex="-1">Marca</button>
+  </div>
+  <div class="painel" id="p-sites" role="tabpanel" aria-labelledby="tab-sites" tabindex="0"><p class="sub">Pagamento único. Pronto em 7 a 14 dias.</p><div class="grelha"><article class="cartao">
+  <h3>Essencial</h3><p class="para">Para quem precisa de existir no Google.</p>
+  <p class="valor"><span class="num" data-v="390">390 €</span></p>
+  <ul><li>1 página completa</li><li>WhatsApp, mapa e ficha do Google</li><li>Livro de Reclamações e RGPD</li><li>Pronto em 7 dias</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Essencial%20(Sites).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article>
+<article class="cartao rec">
+  <span class="selo">Recomendado</span><h3>Completo</h3><p class="para">Para a maioria dos negócios.</p>
+  <p class="valor"><span class="num" data-v="690">690 €</span></p><p class="alt">ou 59 €/mês durante 12 meses, sem entrada</p>
+  <ul><li>Até 5 páginas</li><li>Marcações online</li><li>SEO por serviço e por zona</li><li>Pronto em 7 dias</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Completo%20(Sites).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article>
+<article class="cartao">
+  <h3>Premium</h3><p class="para">Para clínicas e alojamento local.</p>
+  <p class="valor"><span class="num" data-v="1190">1 190 €</span></p>
+  <ul><li>Até 10 páginas, design exclusivo</li><li>Português e inglês</li><li>SEO por serviço, zona e conteúdos</li><li>Pronto em 14 dias</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Premium%20(Sites).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article></div><p class="extras"><strong>Manutenção 25 €/mês</strong>: alojamento, domínio .pt, cópias de segurança e até 30 minutos de alterações por mês.</p></div>
+  <div class="painel" id="p-redes" role="tabpanel" aria-labelledby="tab-redes" tabindex="0" hidden><p class="sub">Instagram e Facebook. Mensalidade.</p><div class="grelha"><article class="cartao">
+  <h3>Presença</h3><p class="para">Para manter o perfil vivo e cuidado.</p>
+  <p class="valor"><span class="num" data-v="190">190 €</span><small>/mês</small></p>
+  <ul><li>8 publicações por mês</li><li>1 Reel por mês</li><li>Stories 3 vezes por semana</li><li>Calendário mensal aprovado por si</li><li>Relatório mensal simples</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Presen%C3%A7a%20(Redes%20sociais).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article>
+<article class="cartao rec">
+  <span class="selo">Recomendado</span><h3>Crescimento</h3><p class="para">Para ganhar seguidores e clientes.</p>
+  <p class="valor"><span class="num" data-v="290">290 €</span><small>/mês</small></p>
+  <ul><li>12 publicações por mês</li><li>4 Reels por mês</li><li>Stories 5 vezes por semana</li><li>Comentários e mensagens nos dias úteis</li><li>Relatório mensal</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Crescimento%20(Redes%20sociais).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article>
+<article class="cartao">
+  <h3>Destaque</h3><p class="para">Para ser a referência na sua zona.</p>
+  <p class="valor"><span class="num" data-v="450">450 €</span><small>/mês</small></p>
+  <ul><li>20 publicações por mês</li><li>8 Reels por mês</li><li>Stories todos os dias</li><li>Comentários e mensagens todos os dias</li><li>Relatório e conversa mensal</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Destaque%20(Redes%20sociais).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article></div></div>
+  <div class="painel" id="p-anuncios" role="tabpanel" aria-labelledby="tab-anuncios" tabindex="0" hidden><p class="sub">Instagram e Facebook (Meta Ads).</p><div class="grelha um"><article class="cartao rec">
+  <h3>Meta Ads</h3><p class="para">Para chegar a quem ainda não o conhece.</p>
+  <p class="valor"><span class="num" data-v="190">190 €</span><small>/mês</small></p><p class="alt">Sem taxa de preparação</p>
+  <ul><li>Até 2 campanhas ativas</li><li>4 anúncios novos por mês</li><li>Ajustes todas as semanas</li><li>Relatório mensal com custo por contacto</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Meta%20Ads%20(An%C3%BAncios).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article></div><p class="extras">O investimento em anúncios é pago à parte, diretamente à Meta. Recomendamos começar a partir de 5 €/dia.</p></div>
+  <div class="painel" id="p-marca" role="tabpanel" aria-labelledby="tab-marca" tabindex="0" hidden><p class="sub">Pagamento único.</p><div class="grelha dois"><article class="cartao">
+  <h3>Logótipo</h3><p class="para">Para começar com uma marca própria.</p>
+  <p class="valor"><small>desde</small><span class="num" data-v="290">290 €</span></p>
+  <ul><li>2 propostas de logótipo</li><li>Paleta de cores</li><li>Tipografia</li><li>Ficheiros para impressão e digital</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Log%C3%B3tipo%20(Marca).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article>
+<article class="cartao rec">
+  <span class="selo">Recomendado</span><h3>Identidade</h3><p class="para">Para uma marca coerente em todo o lado.</p>
+  <p class="valor"><small>desde</small><span class="num" data-v="590">590 €</span></p>
+  <ul><li>Tudo o que inclui o Logótipo</li><li>Manual de marca simples</li><li>Perfil e capa das redes sociais</li><li>Cartão de visita</li></ul>
+  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Identidade%20(Marca).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+</article></div><p class="extras"><strong>Rebranding</strong>: sob proposta, depois de uma primeira conversa.</p></div>
+  <div class="lancamento"><div><p>Arranque em 2027: <em>20 % de desconto</em> para os primeiros 5 clientes.</p><small>Em troca, pedimos autorização para mostrar o trabalho e, se gostar, uma avaliação verdadeira no Google.</small></div></div>
+<p class="nota-iva">Prévia: IVA a confirmar. As condições completas seguem na proposta.</p>
+  </section>
+  <section class="depois"><div><p>A seguir: Porquê a Altive</p><small>Secção 7 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+const eur = (v) => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + "\u00a0€";
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-planos h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.07, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-planos", start: "top 75%" } });
+    gsap.from(".cab-planos p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-planos", start: "top 70%" } });
+    gsap.from(".lancamento div", { autoAlpha: 0, y: 40, scale: .97, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".lancamento", start: "top 88%" } });
+  });
+  const tabs = [...document.querySelectorAll("[role=tab]")], marcador = document.querySelector(".marcador");
+  const moverMarcador = (b, dur) => gsap.to(marcador, { x: b.offsetLeft, width: b.offsetWidth, duration: dur, ease: "power3.inOut" });
+  moverMarcador(tabs[0], 0);
+  window.addEventListener("resize", () => moverMarcador(tabs.find((t) => t.getAttribute("aria-selected") === "true"), 0));
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const contar = (painel) => painel.querySelectorAll(".num").forEach((el) => {
+    if (reduz) return; const o = { v: 0 };
+    gsap.to(o, { v: +el.dataset.v, duration: 1.1, ease: "power2.out", onUpdate: () => (el.textContent = eur(o.v)) });
+  });
+  const mostrar = (painel) => { if (!reduz) gsap.fromTo(painel.querySelectorAll(".cartao"), { autoAlpha: 0, y: 50, rotate: (i) => (i - 1) * 2 }, { autoAlpha: 1, y: 0, rotate: 0, stagger: 0.09, duration: 0.8, ease: "power3.out" }); contar(painel); };
+  const escolher = (b, foco) => {
+    tabs.forEach((t) => { const s = t === b; t.setAttribute("aria-selected", s); t.tabIndex = s ? 0 : -1; document.getElementById(t.getAttribute("aria-controls")).hidden = !s; });
+    if (foco) b.focus(); moverMarcador(b, reduz ? 0 : 0.55); mostrar(document.getElementById(b.getAttribute("aria-controls")));
+  };
+  tabs.forEach((b, i) => {
+    b.addEventListener("click", () => escolher(b));
+    b.addEventListener("keydown", (e) => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) escolher(tabs[(i + d + tabs.length) % tabs.length], true); });
+  });
+  if (!reduz) gsap.set(".painel:not([hidden]) .cartao", { autoAlpha: 0 });
+  // Primeira entrada: os cartões sobem em leque e os preços contam até ao valor real
+  ScrollTrigger.create({ trigger: ".separadores", start: "top 80%", once: true, onEnter: () => mostrar(document.querySelector(".painel:not([hidden])")) });
+  if (!reduz) gsap.from(".separadores", { autoAlpha: 0, y: 20, duration: 0.7, scrollTrigger: { trigger: ".separadores", start: "top 85%" } });
+});
+</script>
+</body>
+</html>

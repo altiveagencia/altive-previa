@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Planos · Opção 3: Monte o seu plano | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="planos.css">
+<style>.monte{max-width:1200px;margin:0 auto;padding:0 var(--g);display:grid;gap:26px}
+@media (min-width:960px){.monte{grid-template-columns:1.5fr 1fr;align-items:start}.resumo{position:sticky;top:90px}}
+.escolhas{display:grid;gap:30px}
+.passo{border:0;display:grid;gap:14px}
+.passo legend{display:flex;align-items:center;gap:12px;margin-bottom:14px;font:500 clamp(1.6rem,3vw,2.2rem)/1 var(--serifa)}
+.k{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--areia);font:500 .85rem/1 var(--texto)}
+.opcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.opc{position:relative;cursor:pointer}
+.opc input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.caixa{display:grid;gap:4px;height:100%;padding:16px;border-radius:18px;background:#fff;border:1.5px solid rgba(67,45,37,.1);transition:border-color .3s,background .3s,transform .3s}
+.opc:hover .caixa{transform:translateY(-2px)}
+.opc input:checked+.caixa{border-color:var(--cafe);background:var(--cafe);color:var(--linho)}
+.opc input:checked+.caixa .dt,.opc input:checked+.caixa .pr{color:var(--cafe-texto)}
+.opc input:focus-visible+.caixa{outline:2px solid var(--oliva);outline-offset:3px}
+.nm{font:500 1.05rem/1.2 var(--texto)}.pr{font:400 1.25rem/1.1 var(--logo);color:var(--cafe)}.dt{font-size:.82rem;color:var(--suave);line-height:1.35}
+.sem-entrada{display:flex;gap:10px;align-items:flex-start;margin-top:-16px;padding:14px 16px;border-radius:14px;background:var(--areia);font-size:.92rem;cursor:pointer}
+.sem-entrada input{margin-top:4px;accent-color:var(--cafe);width:18px;height:18px}
+.resumo{display:grid;gap:16px;padding:28px;border-radius:24px;background:var(--cafe);color:var(--linho)}
+.r-tit{font:500 1.8rem/1 var(--serifa)}
+.r-lista{list-style:none;display:grid;gap:8px;font-size:.95rem;min-height:3em}
+.r-lista li{display:flex;justify-content:space-between;gap:12px;color:var(--cafe-texto)}
+.r-lista li span:last-child{white-space:nowrap}
+.r-tot{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:16px;border-top:1px solid rgba(244,238,230,.18)}
+.r-tot span{display:block;font-size:.8rem;color:var(--cafe-texto);margin-bottom:6px}
+.r-tot strong{font:400 clamp(2rem,4vw,2.6rem)/1 var(--logo);font-weight:400}
+.r-nota{font-size:.8rem;color:var(--cafe-texto)}
+.resumo .r-cta{background:var(--linho);color:var(--cafe);border-color:var(--linho)}
+.resumo .r-cta:hover{background:var(--areia)}
+.barra-mob{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;gap:14px;padding:12px 12px 12px 18px;border-radius:99px;background:var(--cafe);color:var(--cafe-texto);font-size:.85rem;text-decoration:none;box-shadow:0 10px 30px rgba(67,45,37,.25);transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.barra-mob b{font:400 1.15rem/1 var(--logo);color:var(--linho)}
+.barra-mob .ver{margin-left:auto;padding:10px 14px;border-radius:99px;background:var(--linho);color:var(--cafe);font-weight:500}
+.barra-mob.on{transform:none}
+@media (min-width:960px){.barra-mob{display:none}}</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Planos"><a href="1-separadores.html">1</a><a href="2-leque.html">2</a><a href="3-monte.html" aria-current="page">3</a></nav>
+</header>
+<main>
+  <section class="fim-ant" aria-label="Fim de Como trabalhamos">
+    <p>E depois do lançamento? <em>O ciclo continua.</em></p><small>fim de Como trabalhamos · role para Planos</small>
+  </section>
+  <section id="planos" aria-labelledby="t-planos">
+    <div class="cab-planos">
+      <h2 id="t-planos">Preços claros,<br><em>sem surpresas.</em></h2>
+      <p>Escolha só o que precisa, ou junte tudo. Em qualquer plano fala sempre connosco, diretamente.</p>
+    </div>
+  <div class="monte">
+    <form class="escolhas" aria-label="Monte o seu plano">
+      <fieldset class="passo"><legend><span class="k">1</span>Site</legend><div class="opcs"><label class="opc"><input type="radio" name="site" value="0" checked><span class="caixa"><span class="nm">Sem site</span><span class="pr">—</span></span></label><label class="opc"><input type="radio" name="site" value="Essencial"><span class="caixa"><span class="nm">Essencial</span><span class="pr">390 €</span><span class="dt">1 página completa</span></span></label><label class="opc"><input type="radio" name="site" value="Completo"><span class="caixa"><span class="nm">Completo</span><span class="pr">690 €</span><span class="dt">Até 5 páginas</span></span></label><label class="opc"><input type="radio" name="site" value="Premium"><span class="caixa"><span class="nm">Premium</span><span class="pr">1 190 €</span><span class="dt">Até 10 páginas, design exclusivo</span></span></label></div></fieldset>
+      <label class="sem-entrada" hidden><input type="checkbox" name="semEntrada"> <span>Completo sem entrada: 59 €/mês durante 12 meses, já com a manutenção</span></label>
+      <fieldset class="passo"><legend><span class="k">2</span>Redes sociais</legend><div class="opcs"><label class="opc"><input type="radio" name="redes" value="0" checked><span class="caixa"><span class="nm">Sem redes</span><span class="pr">—</span></span></label><label class="opc"><input type="radio" name="redes" value="Presença"><span class="caixa"><span class="nm">Presença</span><span class="pr">190 €/mês</span><span class="dt">8 publicações por mês</span></span></label><label class="opc"><input type="radio" name="redes" value="Crescimento"><span class="caixa"><span class="nm">Crescimento</span><span class="pr">290 €/mês</span><span class="dt">12 publicações por mês</span></span></label><label class="opc"><input type="radio" name="redes" value="Destaque"><span class="caixa"><span class="nm">Destaque</span><span class="pr">450 €/mês</span><span class="dt">20 publicações por mês</span></span></label></div></fieldset>
+      <fieldset class="passo"><legend><span class="k">3</span>Anúncios</legend><div class="opcs"><label class="opc"><input type="radio" name="anuncios" value="0" checked><span class="caixa"><span class="nm">Sem anúncios</span><span class="pr">—</span></span></label><label class="opc"><input type="radio" name="anuncios" value="Meta Ads"><span class="caixa"><span class="nm">Meta Ads</span><span class="pr">190 €/mês</span><span class="dt">+ investimento à parte</span></span></label></div></fieldset>
+      <fieldset class="passo"><legend><span class="k">4</span>Marca</legend><div class="opcs"><label class="opc"><input type="radio" name="marca" value="0" checked><span class="caixa"><span class="nm">Já tenho marca</span><span class="pr">—</span></span></label><label class="opc"><input type="radio" name="marca" value="Logótipo"><span class="caixa"><span class="nm">Logótipo</span><span class="pr">desde 290 €</span><span class="dt">2 propostas de logótipo</span></span></label><label class="opc"><input type="radio" name="marca" value="Identidade"><span class="caixa"><span class="nm">Identidade</span><span class="pr">desde 590 €</span><span class="dt">Tudo o que inclui o Logótipo</span></span></label></div></fieldset>
+    </form>
+    <aside class="resumo" id="resumo" aria-live="polite">
+      <p class="r-tit">O seu plano</p>
+      <ul class="r-lista"><li class="vazio">Escolha ao lado o que precisa.</li></ul>
+      <div class="r-tot"><div><span>Pagamento único</span><strong id="t-unico">0&nbsp;€</strong></div><div><span>Por mês</span><strong id="t-mes">0&nbsp;€</strong></div></div>
+      <p class="r-nota">Com site, a manutenção (25 €/mês) já está somada. Anúncios: o investimento é pago à parte à Meta.</p>
+      <a class="btn-plano r-cta" href="https://wa.me/"><span class="pt" aria-hidden="true"></span>Enviar este plano no WhatsApp</a>
+    </aside>
+  </div>
+  <a class="barra-mob" href="#resumo" aria-hidden="true" tabindex="-1"><span><b id="b-unico">0&nbsp;€</b> único</span><span><b id="b-mes">0&nbsp;€</b>/mês</span><span class="ver">Ver plano</span></a>
+  <div class="lancamento"><div><p>Arranque em 2027: <em>20 % de desconto</em> para os primeiros 5 clientes.</p><small>Em troca, pedimos autorização para mostrar o trabalho e, se gostar, uma avaliação verdadeira no Google.</small></div></div>
+<p class="nota-iva">Prévia: IVA a confirmar. As condições completas seguem na proposta.</p>
+  </section>
+  <section class="depois"><div><p>A seguir: Porquê a Altive</p><small>Secção 7 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+const eur = (v) => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + "\u00a0€";
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-planos h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.07, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-planos", start: "top 75%" } });
+    gsap.from(".cab-planos p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-planos", start: "top 70%" } });
+    gsap.from(".lancamento div", { autoAlpha: 0, y: 40, scale: .97, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".lancamento", start: "top 88%" } });
+  });
+  const P = {"sites:Essencial":390,"sites:Completo":690,"sites:Premium":1190,"redes:Presença":190,"redes:Crescimento":290,"redes:Destaque":450,"anuncios:Meta Ads":190,"marca:Logótipo":290,"marca:Identidade":590}, form = document.querySelector(".escolhas");
+  const semEnt = document.querySelector(".sem-entrada"), lista = document.querySelector(".r-lista"), cta = document.querySelector(".r-cta");
+  const bU = document.getElementById("b-unico"), bM = document.getElementById("b-mes"), barra = document.querySelector(".barra-mob");
+  // Telemóvel: barra com o total enquanto escolhe; some quando o resumo está à vista
+  ScrollTrigger.create({ trigger: ".escolhas", start: "top 60%", endTrigger: "#resumo", end: "top 90%", onToggle: (st) => barra.classList.toggle("on", st.isActive) });
+  const tU = document.getElementById("t-unico"), tM = document.getElementById("t-mes"), atual = { u: 0, m: 0 };
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const atualizar = () => {
+    const f = new FormData(form), site = f.get("site"), redes = f.get("redes"), an = f.get("anuncios"), marca = f.get("marca");
+    semEnt.hidden = site !== "Completo"; const se = site === "Completo" && semEnt.querySelector("input").checked;
+    const linhas = []; let u = 0, m = 0;
+    if (site !== "0") { if (se) { m += 59; linhas.push(["Site Completo, sem entrada", "59 €/mês"]); } else { u += P["sites:" + site]; m += 25; linhas.push(["Site " + site, eur(P["sites:" + site])], ["Manutenção do site", "25 €/mês"]); } }
+    if (redes !== "0") { m += P["redes:" + redes]; linhas.push(["Redes sociais " + redes, eur(P["redes:" + redes]) + "/mês"]); }
+    if (an !== "0") { m += P["anuncios:Meta Ads"]; linhas.push(["Anúncios Meta Ads", eur(190) + "/mês"]); }
+    if (marca !== "0") { u += P["marca:" + marca]; linhas.push(["Marca: " + marca, "desde " + eur(P["marca:" + marca])]); }
+    lista.innerHTML = linhas.length ? linhas.map(([a, b]) => "<li><span>" + a + "</span><span>" + b + "</span></li>").join("") : '<li class="vazio">Escolha ao lado o que precisa.</li>';
+    if (!reduz) gsap.from(lista.children, { autoAlpha: 0, x: 12, stagger: 0.04, duration: 0.35 });
+    gsap.to(atual, { u, m, duration: reduz ? 0 : 0.7, ease: "power2.out", onUpdate: () => { tU.textContent = bU.textContent = eur(atual.u); tM.textContent = bM.textContent = eur(atual.m); } });
+    const txt = "Olá! Montei este plano no site da Altive:\n" + (linhas.length ? linhas.map(([a, b]) => "• " + a + ": " + b).join("\n") : "• Ainda não escolhi, quero ajuda") + "\nPodem falar comigo?";
+    cta.href = "https://wa.me/?text=" + encodeURIComponent(txt);
+  };
+  form.addEventListener("change", atualizar); semEnt.addEventListener("change", atualizar); atualizar();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.utils.toArray(".passo").forEach((p) => gsap.from(p.querySelectorAll("legend,.opc"), { autoAlpha: 0, y: 30, stagger: 0.05, duration: 0.7, ease: "power3.out", scrollTrigger: { trigger: p, start: "top 85%" } }));
+    gsap.from(".resumo", { autoAlpha: 0, y: 50, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".monte", start: "top 75%" } });
+  });
+});
+</script>
+</body>
+</html>

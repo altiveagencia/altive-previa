@@ -1,0 +1,49 @@
+/* Comum às 3 opções de Planos (usa ../heros/base.css) */
+.marca{transition:color .35s}
+.topo-claro .marca{color:var(--linho)}
+#planos,.cartao,.resumo{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+.fim-ant{min-height:55svh;display:grid;place-items:center;align-content:center;text-align:center;gap:14px;padding:0 var(--g);background:var(--linho)}
+.fim-ant p{font:500 clamp(1.8rem,4.4vw,3.2rem)/1.08 var(--serifa)}
+.fim-ant p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.fim-ant small{font:400 .8rem/1 var(--texto);color:var(--suave)}
+#planos{background:var(--linho);padding-bottom:clamp(70px,9vw,120px)}
+.cab-planos{max-width:1200px;margin:0 auto;padding:clamp(70px,10vw,120px) var(--g) clamp(36px,5vw,60px);display:grid;gap:18px}
+.cab-planos h2{font:500 clamp(2.6rem,7vw,6rem)/.98 var(--serifa);letter-spacing:-.025em}
+.cab-planos h2 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.cab-planos p{max-width:48ch;color:var(--suave)}
+
+/* Cartão de plano */
+.grelha{max-width:1200px;margin:0 auto;padding:0 var(--g);display:grid;gap:16px}
+@media (min-width:900px){.grelha{grid-template-columns:repeat(3,1fr);align-items:stretch}.grelha.dois{grid-template-columns:repeat(2,1fr);max-width:860px}.grelha.um{grid-template-columns:1fr;max-width:560px}}
+.cartao{position:relative;display:flex;flex-direction:column;gap:14px;padding:30px 28px 28px;border-radius:24px;background:#fff;border:1px solid rgba(67,45,37,.08)}
+.cartao h3{font:500 2rem/1 var(--serifa);letter-spacing:-.01em}
+.cartao .para{color:var(--suave);font-size:.98rem;min-height:2.9em}
+.valor{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;font:400 clamp(2.6rem,4.4vw,3.4rem)/1 var(--logo);letter-spacing:-.02em}
+.valor small{font:400 .9rem/1.2 var(--texto);letter-spacing:0;color:var(--suave)}
+.alt{font:400 .85rem/1.4 var(--texto);color:var(--suave);margin-top:-6px}
+.cartao ul{list-style:none;display:grid;gap:9px;padding-top:16px;border-top:1px solid rgba(67,45,37,.1);font-size:.97rem;flex:1}
+.cartao li{display:grid;grid-template-columns:14px 1fr;gap:10px;align-items:baseline}
+.cartao li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--oliva);transform:translateY(-2px)}
+.btn-plano{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;margin-top:6px;border-radius:99px;font:500 .98rem/1 var(--texto);text-decoration:none;border:1px solid var(--cafe);color:var(--cafe);transition:background .3s,color .3s}
+.btn-plano:hover{background:var(--cafe);color:var(--linho)}
+.btn-plano .pt{width:8px;height:8px;border-radius:50%;background:var(--oliva)}
+.cartao.rec{background:var(--cafe);color:var(--linho);border-color:var(--cafe)}
+.cartao.rec .para,.cartao.rec .valor small,.cartao.rec .alt{color:var(--cafe-texto)}
+.cartao.rec ul{border-color:rgba(244,238,230,.18)}
+.cartao.rec li::before{background:var(--oliva-claro)}
+.cartao.rec .btn-plano{background:var(--linho);color:var(--cafe);border-color:var(--linho)}
+.cartao.rec .btn-plano:hover{background:var(--areia)}
+.selo{position:absolute;top:-13px;left:26px;padding:7px 12px;border-radius:99px;background:var(--oliva-fundo);color:var(--linho);font:500 .72rem/1 var(--texto);letter-spacing:.08em;text-transform:uppercase}
+
+/* Notas e faixa de lançamento */
+.extras{max-width:1200px;margin:22px auto 0;padding:0 var(--g);text-align:center;color:var(--suave);font-size:.92rem}
+.extras strong{color:var(--cafe);font-weight:500}
+.lancamento{max-width:1200px;margin:clamp(40px,6vw,70px) auto 0;padding:0 var(--g)}
+.lancamento div{display:grid;gap:8px;padding:26px 28px;border-radius:24px;background:var(--areia)}
+.lancamento p{font:500 clamp(1.4rem,2.6vw,2rem)/1.15 var(--serifa)}
+.lancamento p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.lancamento small{color:var(--suave);font-size:.9rem}
+.nota-iva{max-width:1200px;margin:18px auto 0;padding:0 var(--g);font-size:.8rem;color:var(--suave)}
+.depois{min-height:45svh;display:grid;place-items:center;text-align:center;padding:80px var(--g);background:var(--areia)}
+.depois p{font:500 clamp(1.6rem,3.6vw,2.6rem)/1.1 var(--serifa)}
+.depois small{display:block;margin-top:12px;font:400 .85rem/1.4 var(--texto);color:var(--suave)}
