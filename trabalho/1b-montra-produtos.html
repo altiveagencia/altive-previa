@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Trabalho · Opção 1 com produtos: Montra | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="trabalho.css">
+<style>
+  .montra{max-width:1280px;margin:0 auto;padding:0 var(--g);display:grid;gap:clamp(100px,14vw,190px)}
+  .proj{display:grid;gap:clamp(34px,4vw,60px);align-items:center}
+
+  /* Composição: site no computador ao centro; telemóvel com o Instagram, story do anúncio e cartão da marca à volta */
+  .comp{position:relative;aspect-ratio:1/.86}
+  .p-site,.p-feed,.p-story,.p-marca{position:absolute;container-type:inline-size}
+  .p-site{left:6%;top:12%;width:74%;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(67,45,37,.5)}
+  .p-site .barra{display:flex;gap:6px;padding:9px 12px;background:#fff}
+  .p-site .barra i{width:8px;height:8px;border-radius:50%;background:var(--areia)}
+  .p-site img{display:block;width:100%;height:auto}
+  .tel{aspect-ratio:9/19.5;border-radius:9cqw;border:2.4cqw solid #18120f;background:#18120f;overflow:hidden;box-shadow:0 30px 60px -25px rgba(0,0,0,.5)}
+  .tel>div{width:100%;height:100%;border-radius:6.5cqw;overflow:hidden}
+  .p-feed{right:0;top:30%;width:25%}
+  .p-story{left:0;bottom:0;width:21%}
+  .p-marca{right:4%;top:0;width:30%;aspect-ratio:1.5;border-radius:14px;background:var(--p3);color:var(--p1);display:grid;align-content:center;justify-items:center;gap:3cqw;box-shadow:0 24px 50px -28px rgba(67,45,37,.45);border:1px solid rgba(0,0,0,.06)}
+  .p-marca .logo-p{font:500 12cqw/1 var(--fp)}
+  .p-marca .lema{font:italic 400 6.5cqw/1.1 var(--serifa);color:var(--p2);filter:brightness(.8)}
+  .p-marca .paleta{display:flex;gap:2.5cqw}
+  .p-marca .paleta i{width:8cqw;height:8cqw;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+  .etq{position:absolute;font:500 .72rem/1 var(--texto);letter-spacing:.06em;text-transform:uppercase;padding:7px 11px;border-radius:99px;background:var(--cafe);color:var(--linho);white-space:nowrap}
+  .p-site .etq{left:12px;bottom:12px}
+  .p-feed .etq{right:0;bottom:-34px}
+  .p-story .etq{left:0;top:-34px}
+  .p-marca .etq{left:50%;bottom:-14px;transform:translateX(-50%)}
+
+  /* Ecrã do Instagram (medidas relativas ao telemóvel: cqw) */
+  .feed{background:#fff;color:#161616;padding:13cqw 3cqw 0}
+  .feed .perfil{display:flex;align-items:center;gap:3cqw;padding:0 2cqw}
+  .av{display:grid;place-items:center;flex:none;width:13cqw;height:13cqw;border-radius:50%;background:var(--p1);color:var(--p3);font:500 6cqw/1 var(--serifa)}
+  .feed .perfil b{display:block;font:500 5cqw/1.2 var(--texto)}
+  .feed .perfil small{display:block;font:400 3.6cqw/1.3 var(--texto);color:#666}
+  .feed .seguir{display:block;margin:4cqw 2cqw;padding:3cqw 0;border-radius:2cqw;background:var(--p1);color:var(--p3);text-align:center;font:500 4cqw/1 var(--texto)}
+  .grelha{display:grid;grid-template-columns:repeat(3,1fr);gap:1cqw}
+  .t{aspect-ratio:1;overflow:hidden;display:grid;place-items:center;padding:2.5cqw;text-align:center;font:500 3.8cqw/1.12 var(--serifa)}
+  .t-txt{background:var(--p1);color:var(--p3)}
+  .t-ac{background:var(--p2);color:#fff}
+  .t-logo{background:var(--p3);color:var(--p1);font:500 14cqw/1 var(--fp)}
+  .t-lema{background:var(--p3);color:var(--p1);font-style:italic}
+  .t-forma{background:var(--p3)} .t-forma i{width:62%;aspect-ratio:1;border-radius:50%;background:var(--p2)}
+  .t-inv{background:var(--p1)}
+  .t-arco{background:var(--p2);place-items:end start;padding:0} .t-arco i{width:90%;aspect-ratio:1;border-radius:50%;border:2.6cqw solid var(--p3);transform:translate(-30%,30%)}
+  .t-aspas{background:var(--p3);color:var(--p2);font:500 22cqw/1 var(--serifa);padding-top:7cqw}
+
+  /* Story do anúncio */
+  .story{background:var(--p1);color:#fff;display:grid;grid-template-rows:auto auto 1fr auto auto;gap:3.5cqw;padding:12cqw 5cqw 8cqw}
+  .story .barras{display:flex;gap:1.5cqw} .story .barras i{flex:1;height:1cqw;border-radius:1cqw;background:rgba(255,255,255,.35)} .story .barras i:first-child{background:#fff}
+  .story .perfil{display:flex;align-items:center;gap:2.5cqw;font:500 4.2cqw/1 var(--texto)}
+  .story .perfil .av{width:9cqw;height:9cqw;font-size:4.4cqw;background:var(--p3);color:var(--p1)}
+  .story .perfil small{font:400 3.6cqw/1 var(--texto);opacity:.75}
+  .story .arte{position:relative;border-radius:5cqw;overflow:hidden;min-height:0;background:var(--p2);display:grid;place-items:center}
+  .story .arte i{position:absolute;width:120%;aspect-ratio:1;border-radius:50%;background:var(--p3);opacity:.22;right:-55%;bottom:-60%}
+  .story .arte span{position:relative;font:500 44cqw/1 var(--fp);color:var(--p3)}
+  .story .titulo{font:500 8.4cqw/1.08 var(--serifa)}
+  .story .botao{display:block;padding:4.5cqw;border-radius:99px;background:var(--p3);color:var(--p1);text-align:center;font:500 4.4cqw/1 var(--texto)}
+
+  .f-serifa{--fp:var(--serifa)} .f-logo{--fp:var(--logo)} .f-texto{--fp:var(--texto)}
+
+  .info{display:grid;gap:14px;justify-items:start}
+  .frentes{list-style:none;display:grid;gap:10px;margin-top:6px;width:100%;max-width:420px}
+  .frentes li{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:baseline;padding-top:10px;border-top:1px solid rgba(67,45,37,.15)}
+  .frentes b{font:500 .78rem/1 var(--texto);letter-spacing:.08em;text-transform:uppercase;color:var(--oliva-texto,#575C40);min-width:5.6em}
+  .frentes span{font:300 .98rem/1.45 var(--texto);color:var(--suave)}
+
+  @media (max-width:959px){
+    .p-feed .etq,.p-story .etq{display:none}
+    .etq{font-size:.62rem;padding:6px 9px}
+  }
+  @media (min-width:960px){
+    .proj{grid-template-columns:1.55fr 1fr}
+    .proj.inv{grid-template-columns:1fr 1.55fr}
+    .proj.inv .comp{order:2}
+  }
+  @media (prefers-reduced-motion:no-preference){ .comp>*,.info>*{visibility:hidden} }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Trabalho"><a href="1-montra.html">1</a><a href="1b-montra-produtos.html" aria-current="page">1+</a><a href="2-telemoveis.html">2</a><a href="3-indice.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-serv" aria-label="Fim dos Serviços">
+    <p>Não sabe por onde começar?<br><em>Ajudamos a decidir.</em></p><small>fim dos Serviços · role para o Trabalho</small>
+  </section>
+  <section id="trabalho" aria-labelledby="t-trab">
+    <div class="cab-trab">
+      <h2 id="t-trab">Veja antes<br><em>de decidir.</em></h2>
+      <p>Para cada negócio criámos as quatro peças a trabalhar juntas: a marca, o Instagram, um anúncio e o site. São projetos conceptuais, para imaginar o seu negócio assim.</p>
+    </div>
+    <div class="montra" id="montra"></div>
+    <div class="fecho-trab">
+      <p>Gostava de ver o seu negócio assim?</p>
+      <a class="cta" href="#">Ver planos e preços <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+  <section class="depois"><div><p>A seguir: Como trabalhamos</p><small>prévia da opção 1 com os quatro produtos</small></div></section>
+</main>
+<script>
+// Projetos conceptuais (não são clientes reais)
+const PROJETOS = [
+  { img: "clinica-dentaria", nome: "Clínica Lumen", setor: "Clínica dentária", paleta: ["#16302d", "#6fa89c", "#e9f0ee"], fonte: "texto", lema: "Sorrisos com cuidado.",
+    conta: "clinicalumen", bio: "Clínica dentária · marcação online",
+    posts: ["Dentes sensíveis no inverno? Três cuidados simples.", "Conheça a nossa equipa.", "Primeira consulta: o que esperar."],
+    anuncio: "A sua primeira consulta, sem pressas.", cta: "Marcar consulta",
+    frentes: ["Uma identidade calma e de confiança.", "Conteúdo que explica sem assustar.", "Campanha para novos pacientes.", "Marcação online em 3 passos."] },
+  { img: "restaurante", nome: "Brasa & Sal", setor: "Restaurante", paleta: ["#1c1612", "#c8642d", "#f3e9dc"], fonte: "serifa", lema: "Cozinha de fogo.",
+    conta: "brasaesal", bio: "Grelhados na brasa · reservas no site",
+    posts: ["Hoje há polvo na brasa.", "Mesa para dois?", "Do fogo para a mesa."],
+    anuncio: "Jantar de sexta? Reserve já a sua mesa.", cta: "Reservar mesa",
+    frentes: ["Uma marca com fogo e carácter.", "Pratos do dia que abrem o apetite.", "Anúncios para encher as sextas.", "Ementa e reserva de mesa."] },
+  { img: "beleza", nome: "Maison Véu", setor: "Estúdio de beleza", paleta: ["#3b2522", "#c99a8b", "#f3e6e1"], fonte: "serifa", lema: "Tempo para si.",
+    conta: "maisonveu", bio: "Estúdio de beleza · rituais de rosto e corpo",
+    posts: ["Ritual de rosto, sessenta minutos.", "Antes de marcar: três perguntas.", "Pausa de domingo."],
+    anuncio: "Uma hora só para si.", cta: "Escolher horário",
+    frentes: ["Uma identidade delicada.", "Os rituais mostrados com calma.", "Campanha para novas clientes.", "Serviços, preços e horários."] },
+  { img: "imobiliaria", nome: "Horizonte Imóveis", setor: "Imobiliária", paleta: ["#1d2125", "#8a7a5c", "#e7e4dd"], fonte: "logo", lema: "A casa certa, sem rodeios.",
+    conta: "horizonteimoveis", bio: "Imobiliária · compra, venda e arrendamento",
+    posts: ["T2 com varanda, a cinco minutos do rio.", "Vender a casa: por onde começar?", "Visitas ao sábado."],
+    anuncio: "Procura casa na Margem Sul? Veja o que temos.", cta: "Ver imóveis",
+    frentes: ["Uma marca sóbria e clara.", "Imóveis em destaque todas as semanas.", "Anúncios por zona e tipologia.", "Pesquisa e pedido de visita."] },
+];
+const NOMES = ["Marca", "Redes", "Anúncio", "Site"];
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+
+document.getElementById("montra").innerHTML = PROJETOS.map((p, i) => {
+  const ini = esc(p.nome.charAt(0)), [c1, c2, c3] = p.paleta;
+  return `
+  <article class="proj${i % 2 ? " inv" : ""} f-${p.fonte}" aria-label="${esc(p.nome)}" style="--p1:${c1};--p2:${c2};--p3:${c3}">
+    <div class="comp" role="img" aria-label="${esc(p.nome)}: marca, Instagram, anúncio e site">
+      <div class="p-site" aria-hidden="true"><div class="barra"><i></i><i></i><i></i></div><img src="img/d-${p.img}.webp" width="1200" height="750" alt="" loading="lazy" decoding="async"><span class="etq">Site</span></div>
+      <div class="p-marca" aria-hidden="true"><p class="logo-p">${esc(p.nome)}</p><p class="lema">${esc(p.lema)}</p><div class="paleta"><i style="background:${c1}"></i><i style="background:${c2}"></i><i style="background:${c3}"></i></div><span class="etq">Marca</span></div>
+      <div class="p-feed" aria-hidden="true"><div class="tel"><div class="feed">
+        <div class="perfil"><span class="av">${ini}</span><div><b>${p.conta}</b><small>${esc(p.bio)}</small></div></div>
+        <span class="seguir">Seguir</span>
+        <div class="grelha">
+          <div class="t t-txt">${esc(p.posts[0])}</div><div class="t t-forma"><i></i></div><div class="t t-logo">${ini}</div>
+          <div class="t t-ac">${esc(p.posts[1])}</div><div class="t t-lema">${esc(p.lema)}</div><div class="t t-arco"><i></i></div>
+          <div class="t t-forma t-inv"><i></i></div><div class="t t-txt">${esc(p.posts[2])}</div><div class="t t-aspas">“</div>
+        </div></div></div><span class="etq">Redes</span></div>
+      <div class="p-story" aria-hidden="true"><div class="tel"><div class="story">
+        <div class="barras"><i></i><i></i><i></i></div>
+        <div class="perfil"><span class="av">${ini}</span><b>${p.conta}</b><small>Patrocinado</small></div>
+        <div class="arte"><i></i><span>${ini}</span></div>
+        <p class="titulo">${esc(p.anuncio)}</p><span class="botao">${esc(p.cta)}</span>
+      </div></div><span class="etq">Anúncio</span></div>
+    </div>
+    <div class="info">
+      <p class="selo">Projeto conceptual · ${esc(p.setor)}</p>
+      <h3>${esc(p.nome)}</h3>
+      <ul class="frentes">${p.frentes.map((f, k) => `<li><b>${NOMES[k]}</b><span>${esc(f)}</span></li>`).join("")}</ul>
+    </div>
+  </article>`;
+}).join("");
+</script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-trab h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.07, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-trab", start: "top 75%" } });
+    gsap.from(".cab-trab p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-trab", start: "top 70%" } });
+    gsap.from(".fecho-trab > *", { autoAlpha: 0, y: 24, stagger: 0.1, duration: 0.8, scrollTrigger: { trigger: ".fecho-trab", start: "top 80%" } });
+
+    gsap.utils.toArray(".proj").forEach((p) => {
+      const inv = p.classList.contains("inv") ? -1 : 1;
+      const q = (s) => p.querySelector(s);
+      gsap.set(p.querySelectorAll(".comp > *, .info > *"), { visibility: "visible" });
+      // As peças chegam uma a uma e encaixam: primeiro o site, depois a marca, o Instagram e o anúncio
+      gsap.timeline({ scrollTrigger: { trigger: q(".comp"), start: "top 88%", end: "top 20%", scrub: 0.8 } })
+        .fromTo(q(".p-site"), { clipPath: "inset(14% 10% 14% 10% round 24px)", scale: 0.94 }, { clipPath: "inset(0% 0% 0% 0% round 14px)", scale: 1, ease: "none" }, 0)
+        .fromTo(q(".p-site img"), { scale: 1.15 }, { scale: 1, ease: "none" }, 0)
+        .fromTo(q(".p-marca"), { yPercent: -40, xPercent: 20 * inv, rotate: 8 * inv, autoAlpha: 0 }, { yPercent: 0, xPercent: 0, rotate: -3 * inv, autoAlpha: 1, ease: "none" }, 0.15)
+        .fromTo(q(".p-feed"), { yPercent: 50, rotate: 10, autoAlpha: 0 }, { yPercent: 0, rotate: 4, autoAlpha: 1, ease: "none" }, 0.25)
+        .fromTo(q(".p-story"), { yPercent: 55, rotate: -10, autoAlpha: 0 }, { yPercent: 0, rotate: -5, autoAlpha: 1, ease: "none" }, 0.35);
+
+      const h = SplitText.create(q("h3"), { type: "words,chars", mask: "chars" });
+      gsap.timeline({ scrollTrigger: { trigger: q(".info"), start: "top 80%" } })
+        .from(q(".selo"), { autoAlpha: 0, y: 12, duration: 0.5 })
+        .from(h.chars, { yPercent: 110, stagger: 0.025, duration: 0.7, ease: "power3.out" }, 0.1)
+        .from(p.querySelectorAll(".frentes li"), { autoAlpha: 0, y: 18, stagger: 0.08, duration: 0.6 }, 0.35);
+    });
+  });
+});
+</script>
+</body>
+</html>
