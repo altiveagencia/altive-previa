@@ -3,8 +3,8 @@
 :HL["/altive-previa/site/_next/static/media/jost_latin_300_normal-s.p.1f_kw3qyzn4uj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/altive-previa/site/_next/static/media/jost_latin_400_normal-s.p.00hx68i_vv8sq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/altive-previa/site/_next/static/media/jost_latin_500_normal-s.p.150mmae14607u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/altive-previa/site/_next/static/chunks/0hh7t6l-ilfml.css","style"]
+:HL["/altive-previa/site/_next/static/chunks/0jmkhco0y-1ok.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"redes-sociais","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"servicos","h":262240,"c":"$Q2"}]]
-0:{"b":"wZ_aVldv-GqVkcKjtrL72","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"75YcSSuawohdV52mbJwJ-","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
