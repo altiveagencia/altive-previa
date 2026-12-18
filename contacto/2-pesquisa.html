@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Contacto · Opção 2: Pesquisa | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<style>
+[hidden]{display:none!important}
+.topo-claro .marca{color:var(--linho)}
+.fim-ant{min-height:45svh;display:grid;place-items:center;align-content:center;text-align:center;gap:14px;padding:0 var(--g)}
+.fim-ant p{font:500 clamp(1.8rem,4.4vw,3.2rem)/1.08 var(--serifa)}
+.fim-ant p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.fim-ant small{font:400 .8rem/1 var(--texto);color:var(--suave)}
+.btn-wa{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 10px 0 28px;border-radius:99px;font:500 1.05rem/1 var(--texto);text-decoration:none;background:var(--cafe);color:var(--linho);will-change:transform}
+.btn-wa span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--oliva);transition:transform .4s}
+.btn-wa:hover span{transform:translateX(4px)}
+.claro .btn-wa{background:var(--linho);color:var(--cafe)}
+/* Rodapé comum */
+.rodape{background:var(--cafe);color:var(--cafe-texto);padding:clamp(50px,7vw,80px) var(--g) 26px}
+.r-topo{max-width:1200px;margin:0 auto;display:grid;gap:34px;padding-bottom:40px;border-bottom:1px solid rgba(244,238,230,.14)}
+@media (min-width:800px){.r-topo{grid-template-columns:1.2fr 1fr 1fr}}
+.r-logo{font:400 2.4rem/1 var(--logo);color:var(--linho)}
+.r-logo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva-claro);margin-left:.04em}
+.r-studio{font:400 .72rem/1 var(--texto);letter-spacing:.5em;color:var(--linho);margin-top:6px}
+.r-ass{font-size:.85rem;margin-top:16px}
+.rodape ul{list-style:none;display:grid;gap:10px}
+.rodape a{color:var(--linho);text-decoration:none}.rodape a:hover{text-decoration:underline}
+.r-cont{display:grid;gap:10px;font-size:.92rem}
+.r-base{max-width:1200px;margin:0 auto;padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.8rem}
+
+#contacto{background:var(--linho);padding:clamp(70px,10vw,120px) var(--g) clamp(80px,10vw,120px)}
+.grid2{max-width:1200px;margin:0 auto;display:grid;gap:40px}
+@media (min-width:960px){.grid2{grid-template-columns:1fr 1.15fr;gap:6vw;align-items:start}.lado{position:sticky;top:100px}}
+.lado h2{font:500 clamp(2.8rem,7vw,5.6rem)/.95 var(--serifa);letter-spacing:-.03em}
+.lado h2 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.lado p{color:var(--suave);max-width:40ch;margin-top:18px}
+.fotos2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px;max-width:420px}
+.fotos2 figure{display:grid;gap:8px}
+.fotos2 .mold{overflow:hidden;border-radius:20px;aspect-ratio:4/5}
+.fotos2 img{width:100%;height:100%;object-fit:cover}
+.fotos2 figcaption{font-size:.85rem;color:var(--suave)}.fotos2 figcaption b{display:block;font:500 1.15rem/1.1 var(--serifa);color:var(--cafe)}
+.form{display:grid;gap:26px;padding:clamp(24px,4vw,40px);border-radius:28px;background:#fff;border:1px solid rgba(67,45,37,.08)}
+.campo{display:grid;gap:10px;border:0}
+.campo>label,.campo legend{font:500 1.35rem/1.1 var(--serifa);margin-bottom:4px}
+.campo small{color:var(--suave);font-size:.82rem}
+.campo input[type=text]{min-height:52px;padding:0 16px;border-radius:14px;border:1.5px solid rgba(67,45,37,.18);background:var(--linho);font:400 1rem/1 var(--texto);color:var(--cafe)}
+.campo input[type=text]:focus{outline:none;border-color:var(--oliva)}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.chip2{position:relative;cursor:pointer}
+.chip2 input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.chip2 span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid rgba(67,45,37,.2);font-size:.92rem;transition:background .3s,color .3s,border-color .3s}
+.chip2 input:checked+span{background:var(--cafe);color:var(--linho);border-color:var(--cafe)}
+.chip2 input:focus-visible+span{outline:2px solid var(--oliva);outline-offset:3px}
+.previa-msg{padding:16px 18px;border-radius:18px 18px 18px 6px;background:var(--areia);font-size:.92rem;white-space:pre-line;color:var(--cafe)}
+.previa-msg b{display:block;font:500 .72rem/1 var(--texto);letter-spacing:.1em;text-transform:uppercase;color:var(--oliva-texto);margin-bottom:8px}
+.enviar{justify-self:start}
+.priv{font-size:.8rem;color:var(--suave)}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Contacto"><a href="1-convite.html">1</a><a href="2-pesquisa.html" aria-current="page">2</a><a href="3-cartao.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-ant" aria-label="Fim das Perguntas frequentes"><p>Tem outra pergunta? <em>Responda-lhe quem faz.</em></p><small>fim das Perguntas frequentes · role para Contacto</small></section>
+  <section id="contacto" aria-labelledby="t-contacto">
+    <div class="grid2">
+      <div class="lado">
+        <h2 id="t-contacto">A sua marca <em>começa aqui.</em></h2>
+        <p>Responda a três perguntas e a mensagem fica escrita. Só tem de carregar em enviar no WhatsApp.</p>
+        <div class="fotos2">
+          <figure><div class="mold"><img class="" src="../assets/equipa/jose-480.webp" srcset="../assets/equipa/jose-480.webp 480w, ../assets/equipa/jose-800.webp 800w" sizes="(min-width:900px) 24vw, 44vw" width="480" height="600" alt="José Haroldo, de t-shirt preta e óculos, de braços cruzados" loading="lazy" decoding="async"></div><figcaption><b>José</b>Sites e anúncios</figcaption></figure>
+          <figure><div class="mold"><img class="" src="../assets/equipa/maila-480.webp" srcset="../assets/equipa/maila-480.webp 480w, ../assets/equipa/maila-800.webp 800w" sizes="(min-width:900px) 24vw, 44vw" width="480" height="600" alt="Maíla Barros, de vestido creme, a segurar um tablet" loading="lazy" decoding="async"></div><figcaption><b>Maíla</b>Redes e conteúdo</figcaption></figure>
+        </div>
+      </div>
+      <form class="form" novalidate>
+        <div class="campo"><label for="nome">Como se chama?</label><input type="text" id="nome" name="nome" autocomplete="given-name" placeholder="O seu nome"></div>
+        <div class="campo"><label for="negocio">Qual é o seu negócio e onde fica?</label><input type="text" id="negocio" name="negocio" placeholder="Ex.: clínica dentária em Almada"></div>
+        <fieldset class="campo"><legend>Em que podemos ajudar?</legend><small>Pode escolher várias.</small><div class="chips2"><label class="chip2"><input type="checkbox" name="ajuda" value="Site"><span>Site</span></label><label class="chip2"><input type="checkbox" name="ajuda" value="Redes sociais"><span>Redes sociais</span></label><label class="chip2"><input type="checkbox" name="ajuda" value="Anúncios"><span>Anúncios</span></label><label class="chip2"><input type="checkbox" name="ajuda" value="Marca"><span>Marca</span></label><label class="chip2"><input type="checkbox" name="ajuda" value="Ainda não sei"><span>Ainda não sei</span></label></div></fieldset>
+        <fieldset class="campo"><legend>Quando prefere que falemos?</legend><div class="chips2"><label class="chip2"><input type="radio" name="quando" value="De manhã"><span>De manhã</span></label><label class="chip2"><input type="radio" name="quando" value="À tarde"><span>À tarde</span></label><label class="chip2"><input type="radio" name="quando" value="Ao fim do dia"><span>Ao fim do dia</span></label><label class="chip2"><input type="radio" name="quando" value="Tanto faz" checked><span>Tanto faz</span></label></div></fieldset>
+        <div class="previa-msg" aria-live="polite"><b>A sua mensagem</b><span class="txt"></span></div>
+        <span class="magnetico enviar"><a class="btn-wa" href="https://wa.me/351962192733">Enviar no WhatsApp <span aria-hidden="true">→</span></a></span>
+        <p class="priv">Nada fica guardado neste site: a mensagem só é enviada quando carregar em enviar no seu WhatsApp. Prefere ligar? <a href="tel:+351962192733">962 192 733</a></p>
+      </form>
+    </div>
+  </section>
+  <footer class="rodape">
+    <div class="r-topo">
+      <div><p class="r-logo">altive<i></i></p><p class="r-studio">STUDIO</p><p class="r-ass">Strategy · Content · Design</p></div>
+      <nav aria-label="Rodapé"><ul><li><a href="../heros/4-ponto-camadas.html">Início</a></li><li><a href="../servicos/1-pilha.html">Serviços</a></li><li><a href="../trabalho/2-telemoveis.html">Trabalho</a></li><li><a href="../planos/2-leque.html">Planos</a></li><li><a href="../faq/2-conversa.html">Perguntas</a></li></ul></nav>
+      <div class="r-cont"><a href="https://wa.me/351962192733?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Altive%20e%20quero%20saber%20mais.">WhatsApp 962 192 733</a><p>Almada · Seixal · Lisboa · Setúbal<br>e todo o país, à distância</p></div>
+    </div>
+    <div class="r-base"><p>© 2026 Altive Studio</p><p><a href="https://www.livroreclamacoes.pt/" rel="noopener" target="_blank">Livro de Reclamações</a> · <span title="Em preparação">Política de privacidade</span></p></div>
+  </footer>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia(), reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Botões magnéticos (só com rato)
+  mm.add("(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)", () => {
+    document.querySelectorAll(".magnetico").forEach((el) => {
+      const xTo = gsap.quickTo(el, "x", { duration: .5, ease: "power3.out" }), yTo = gsap.quickTo(el, "y", { duration: .5, ease: "power3.out" });
+      const mover = (e) => { const r = el.getBoundingClientRect(); xTo((e.clientX - r.left - r.width / 2) * .3); yTo((e.clientY - r.top - r.height / 2) * .4); };
+      const sair = () => { xTo(0); yTo(0); };
+      el.addEventListener("mousemove", mover); el.addEventListener("mouseleave", sair);
+      return () => { el.removeEventListener("mousemove", mover); el.removeEventListener("mouseleave", sair); };
+    });
+  });
+  const form = document.querySelector(".form"), txt = document.querySelector(".previa-msg .txt"), btn = document.querySelector(".enviar a");
+  const montar = () => {
+    const f = new FormData(form), nome = (f.get("nome") || "").trim(), neg = (f.get("negocio") || "").trim(), ajuda = f.getAll("ajuda");
+    const m = "Olá! " + (nome ? "Sou " + nome + ". " : "") + (neg ? "Tenho " + neg + ". " : "") + "\n" + (ajuda.length ? "Gostava de ajuda com: " + ajuda.join(", ").toLowerCase() + "." : "Vi o site da Altive e quero saber mais.") + "\nMelhor altura para falarmos: " + f.get("quando").toLowerCase() + ".";
+    txt.textContent = m; btn.href = "https://wa.me/351962192733?text=" + encodeURIComponent(m);
+  };
+  form.addEventListener("input", montar); form.addEventListener("change", montar); montar();
+  form.addEventListener("submit", (e) => e.preventDefault());
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".lado h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: .08, duration: .9, ease: "power3.out", scrollTrigger: { trigger: "#contacto", start: "top 70%" } });
+    gsap.from(".lado p", { autoAlpha: 0, y: 24, duration: .8, scrollTrigger: { trigger: "#contacto", start: "top 65%" } });
+    gsap.fromTo(".fotos2 .mold", { clipPath: "inset(100% 0 0 0 round 20px)" }, { clipPath: "inset(0% 0 0 0 round 20px)", stagger: .15, duration: 1.2, ease: "power4.inOut", scrollTrigger: { trigger: ".fotos2", start: "top 85%" } });
+    gsap.from(".form > *", { autoAlpha: 0, y: 30, stagger: .08, duration: .7, ease: "power3.out", scrollTrigger: { trigger: ".form", start: "top 80%" } });
+    form.addEventListener("change", () => gsap.fromTo(".previa-msg", { scale: .98 }, { scale: 1, duration: .4, ease: "back.out(3)" }));
+  });
+  ScrollTrigger.create({ trigger: ".rodape", start: "top 40px", end: "bottom top", onToggle: (s) => document.body.classList.toggle("topo-claro", s.isActive) });
+});
+</script>
+</body>
+</html>
