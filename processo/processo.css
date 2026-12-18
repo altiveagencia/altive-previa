@@ -1,0 +1,15 @@
+/* Comum às 3 opções de Como trabalhamos (usa ../heros/base.css) */
+.marca{transition:color .35s}
+.topo-claro .marca{color:var(--linho)}
+.fim-ant{min-height:55svh;display:grid;place-items:center;align-content:center;text-align:center;gap:14px;padding:0 var(--g);background:var(--linho)}
+.fim-ant p{font:500 clamp(1.8rem,4.4vw,3.2rem)/1.08 var(--serifa)}
+.fim-ant small{font:400 .8rem/1 var(--texto);color:var(--suave)}
+#processo{background:var(--linho)}
+.cab-proc{max-width:1200px;margin:0 auto;padding:clamp(70px,10vw,120px) var(--g) clamp(50px,7vw,90px);display:grid;gap:18px}
+.cab-proc h2{font:500 clamp(2.6rem,7vw,6rem)/.98 var(--serifa);letter-spacing:-.025em}
+.cab-proc h2 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.cab-proc p{max-width:46ch;color:var(--suave)}
+.depois{min-height:45svh;display:grid;place-items:center;text-align:center;padding:80px var(--g);background:var(--areia)}
+.depois p{font:500 clamp(1.6rem,3.6vw,2.6rem)/1.1 var(--serifa)}
+.depois small{display:block;margin-top:12px;font:400 .85rem/1.4 var(--texto);color:var(--suave)}
+#processo,.tira{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}

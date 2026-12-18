@@ -5,7 +5,7 @@
 @font-face{font-family:"Jost";src:url(../fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:"Jost";src:url(../fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Jost";src:url(../fonts/jost-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
-:root{--linho:#F4EEE6;--cafe:#432D25;--areia:#E3D8C9;--oliva:#777D59;--couro:#9C6B45;--couro-fundo:#8A5D3D;--oliva-fundo:#646A48;--oliva-claro:#A3A982;--suave:#7A675C;--cafe-texto:#E6DCD0;
+:root{--linho:#F4EEE6;--cafe:#432D25;--areia:#E3D8C9;--oliva:#777D59;--couro:#9C6B45;--couro-fundo:#8A5D3D;--oliva-texto:#5F6447;--oliva-fundo:#646A48;--oliva-claro:#A3A982;--suave:#7A675C;--cafe-texto:#E6DCD0;
   --logo:"Belleza",system-ui,sans-serif;--serifa:"Cormorant Garamond",Georgia,serif;--texto:"Jost",system-ui,sans-serif;--g:clamp(20px,5vw,72px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}

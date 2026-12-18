@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Como trabalhamos · Opção 2: Escada | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="processo.css">
+<style>
+  .escada{position:relative;max-width:1200px;margin:0 auto;padding:0 var(--g) clamp(80px,10vw,140px)}
+  .fio{position:absolute;left:calc(var(--g) + 2.3rem);top:0;bottom:clamp(80px,10vw,140px);width:1px;background:rgba(67,45,37,.16)}
+  .fio b{position:absolute;inset:0;background:var(--oliva);transform:scaleY(0);transform-origin:top}
+  .degraus{list-style:none;display:grid;gap:clamp(56px,8vw,90px)}
+  .degrau{position:relative;display:grid;grid-template-columns:4.6rem 1fr;gap:18px;align-items:start}
+  .num{position:relative;display:block;font:400 4.2rem/1 var(--logo);background:var(--linho);text-align:center}
+  .contorno{color:transparent;-webkit-text-stroke:1px var(--cafe)}
+  .cheio{position:absolute;inset:0;color:var(--oliva);clip-path:inset(100% 0 0 0)}
+  .txt{display:grid;gap:10px;padding-top:.6rem}
+  .txt h3{font:500 clamp(2rem,4.4vw,3.6rem)/1 var(--serifa);letter-spacing:-.02em}
+  .txt p{color:var(--suave);max-width:44ch}
+  @media (min-width:960px){
+    .fio{display:none}
+    .degrau{grid-template-columns:9rem 1fr;margin-left:calc(var(--i) * 11%);max-width:720px}
+    .num{font-size:8rem;background:none}
+  }
+  @media (prefers-reduced-motion:reduce){.cheio{clip-path:none}.fio b{transform:none}}</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Como trabalhamos"><a href="1-contador.html">1</a><a href="2-escada.html" aria-current="page">2</a><a href="3-ciclo.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-ant" aria-label="Fim do Trabalho">
+    <p>Gostava de ter um site assim?</p><small>fim do Trabalho · role para Como trabalhamos</small>
+  </section>
+  <section id="processo" aria-labelledby="t-proc">
+    <div class="cab-proc">
+      <h2 id="t-proc">Do primeiro contacto<br><em>ao lançamento.</em></h2>
+      <p>Cinco passos simples. Fala sempre diretamente connosco e sabe, em cada momento, o que está a acontecer.</p>
+    </div>
+    <div class="escada">
+      <span class="fio" aria-hidden="true"><b></b></span>
+      <ol class="degraus">
+        <li class="degrau" style="--i:0">
+          <span class="num" aria-hidden="true"><span class="contorno">1</span><span class="cheio">1</span></span>
+          <div class="txt"><h3>Conversa</h3><p>Ouvimos o seu negócio, os seus clientes e o que quer alcançar. Uma conversa sem compromisso, para percebermos onde podemos ajudar.</p></div>
+        </li><li class="degrau" style="--i:1">
+          <span class="num" aria-hidden="true"><span class="contorno">2</span><span class="cheio">2</span></span>
+          <div class="txt"><h3>Proposta</h3><p>Recebe uma proposta clara: o que vamos fazer, em quanto tempo e quanto custa. Sem letras pequenas.</p></div>
+        </li><li class="degrau" style="--i:2">
+          <span class="num" aria-hidden="true"><span class="contorno">3</span><span class="cheio">3</span></span>
+          <div class="txt"><h3>Estratégia</h3><p>Definimos o caminho. Marca, redes, anúncios e site, cada um com o seu papel e todos a trabalhar para o mesmo objetivo.</p></div>
+        </li><li class="degrau" style="--i:3">
+          <span class="num" aria-hidden="true"><span class="contorno">4</span><span class="cheio">4</span></span>
+          <div class="txt"><h3>Criação</h3><p>Desenhamos e produzimos tudo. Vê cada etapa e nada avança sem a sua aprovação.</p></div>
+        </li><li class="degrau" style="--i:4">
+          <span class="num" aria-hidden="true"><span class="contorno">5</span><span class="cheio">5</span></span>
+          <div class="txt"><h3>Lançamento</h3><p>Pomos tudo no ar e continuamos ao seu lado: medimos, ajustamos e melhoramos.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+  <section class="depois"><div><p>A seguir: Planos</p><small>Secção 6 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  const topo = (el) => ScrollTrigger.create({ trigger: el, start: "top 40px", end: "bottom 40px", onToggle: (s) => document.body.classList.toggle("topo-claro", s.isActive) });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-proc h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.07, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-proc", start: "top 75%" } });
+    gsap.from(".cab-proc p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-proc", start: "top 70%" } });
+  });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.to(".fio b", { scaleY: 1, ease: "none", scrollTrigger: { trigger: ".degraus", start: "top 60%", end: "bottom 60%", scrub: 0.6 } });
+    gsap.utils.toArray(".degrau").forEach((d) => {
+      // O número enche-se de cor à medida que o passo sobe até ao centro do ecrã
+      gsap.to(d.querySelector(".cheio"), { clipPath: "inset(0% 0 0 0)", ease: "none", scrollTrigger: { trigger: d, start: "top 85%", end: "top 45%", scrub: 0.5 } });
+      const h = SplitText.create(d.querySelector("h3"), { type: "words,chars", mask: "chars" });
+      gsap.timeline({ scrollTrigger: { trigger: d, start: "top 75%" } })
+        .from(h.chars, { yPercent: 110, stagger: 0.03, duration: 0.7, ease: "power3.out" })
+        .from(d.querySelector("p"), { autoAlpha: 0, y: 20, duration: 0.6 }, 0.25);
+    });
+  });
+});
+</script>
+</body>
+</html>
