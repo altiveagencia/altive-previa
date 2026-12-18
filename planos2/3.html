@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Gaveta | Planos | Altive</title><link rel="icon" href="data:,"><link rel="stylesheet" href="../heros/base.css">
+<style>
+.topo-p{position:fixed;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:14px var(--g);background:rgba(244,238,230,.9);backdrop-filter:blur(10px)}
+.topo-p a{text-decoration:none;color:var(--cafe)} .marca-p{font:400 1.6rem/1 var(--logo)} .marca-p i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva);margin-left:.04em}
+.ops{display:flex;gap:6px} .ops a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(67,45,37,.2);font:500 .9rem/1 var(--texto)} .ops a[aria-current]{background:var(--cafe);color:var(--linho)}
+.cab{max-width:1200px;margin:0 auto;padding:120px var(--g) 40px;display:grid;gap:16px}
+.cab h2{font:500 clamp(2.6rem,8vw,5.6rem)/.95 var(--serifa);letter-spacing:-.025em} .cab h2 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.cab p{color:var(--suave);max-width:44ch;font-size:1.08rem}
+.vagas{justify-self:start;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:rgba(119,125,89,.14);font:500 .85rem/1 var(--texto)} .vagas i{width:8px;height:8px;border-radius:50%;background:var(--oliva)}
+.rot{font:500 .74rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase}
+.extra{color:var(--suave);font-size:.95rem;max-width:60ch} .extra b{color:var(--cafe);font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 20px;border-radius:99px;font:500 .95rem/1 var(--texto);text-decoration:none;cursor:pointer;border:1px solid currentColor;background:transparent;color:inherit}
+.btn.cheio{background:var(--cafe);color:var(--linho);border-color:var(--cafe)}
+.btn.junto{background:var(--oliva);border-color:var(--oliva);color:var(--linho)}
+.barra{position:fixed;left:50%;bottom:16px;z-index:25;translate:-50% 140%;transition:translate .5s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;gap:14px;padding:8px 8px 8px 20px;border-radius:99px;background:var(--cafe);color:var(--linho);box-shadow:0 20px 40px -20px rgba(0,0,0,.5);font-size:.92rem;white-space:nowrap}
+.barra.on{translate:-50% 0} .barra a{padding:12px 16px;border-radius:99px;background:var(--linho);color:var(--cafe);text-decoration:none;font-weight:500}
+.fim{min-height:40svh;display:grid;place-items:center;color:var(--suave);padding:60px var(--g)}
+
+.mo{max-width:1200px;margin:0 auto;padding:0 var(--g);display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(min-width:900px){.mo{grid-template-columns:repeat(4,1fr);gap:16px}}
+.t{all:unset;box-sizing:border-box;cursor:pointer;position:relative;overflow:hidden;display:grid;align-content:space-between;gap:30px;min-height:clamp(210px,52vw,320px);padding:20px;border-radius:24px;background:var(--bg);color:var(--fg);transition:transform .4s}
+.t:hover{transform:translateY(-4px)} .t:focus-visible{outline:3px solid var(--oliva);outline-offset:3px}
+.t .n{font:400 clamp(4rem,12vw,6rem)/.8 var(--logo);opacity:.12;position:absolute;right:-.05em;top:-.06em}
+.t h3{font:500 clamp(1.6rem,4.6vw,2.3rem)/1 var(--serifa)} .t .q{font-size:.8rem;color:var(--sv);margin-top:6px}
+.t .d{display:grid;gap:4px} .t .d small{font-size:.75rem;color:var(--sv)} .t .d b{font:500 clamp(1.5rem,4.4vw,2rem)/1 var(--serifa)}
+.t .seta{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--fg);color:var(--bg)}
+.mo-n{max-width:1200px;margin:16px auto 0;padding:0 var(--g);color:var(--suave);font-size:.92rem}
+dialog.gav{position:fixed;inset:auto 0 0 0;margin:0 auto;width:100%;max-width:760px;max-height:90dvh;border:0;padding:0;border-radius:28px 28px 0 0;background:var(--linho);color:var(--cafe);overflow:auto;overscroll-behavior:contain}
+dialog.gav::backdrop{background:rgba(30,20,16,.55);backdrop-filter:blur(3px)}
+.gv-cab{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px 14px;background:var(--bg);color:var(--fg)}
+.gv-cab::before{content:"";position:absolute;left:50%;top:7px;width:40px;height:4px;margin-left:-20px;border-radius:9px;background:currentColor;opacity:.35}
+.gv-cab h3{font:500 1.9rem/1 var(--serifa)} .gv-cab p{font-size:.85rem;color:var(--sv);margin-top:4px}
+.gv-x{all:unset;cursor:pointer;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:color-mix(in srgb,currentColor 15%,transparent);font-size:1.3rem;flex:none}
+.gv-x:focus-visible{outline:2px solid currentColor}
+.gv-in{display:grid;gap:12px;padding:18px 16px 28px}
+.pl{display:grid;gap:10px;padding:22px 20px;border-radius:20px;background:#fff}
+.pl.rec{outline:2px solid var(--oliva)}
+.pl .tp{display:flex;justify-content:space-between;align-items:baseline;gap:10px} .pl h4{font:500 1.7rem/1 var(--serifa)}
+.pl .pv{white-space:nowrap} .pl .pv b{font:500 1.7rem/1 var(--serifa)} .pl .pv small{font-size:.8rem;color:var(--suave)}
+.pl .se{justify-self:start;padding:5px 10px;border-radius:99px;background:var(--oliva);color:var(--linho);font:500 .62rem/1 var(--texto);letter-spacing:.12em;text-transform:uppercase}
+.pl .pa{color:var(--suave);font-size:.92rem} .pl .al{font-size:.86rem;color:var(--oliva-texto)}
+.pl ul{list-style:none;display:grid;gap:7px} .pl li{display:flex;gap:9px;font-size:.95rem} .pl li::before{content:"✓";color:var(--oliva);font-weight:600}
+.pl .ac{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.gv-in .extra{padding:4px 6px}
+@media(min-width:900px){dialog.gav{inset:0;margin:auto;border-radius:28px;max-height:86dvh}}
+
+</style></head><body>
+<header class="topo-p"><a class="marca-p" href="index.html">altive<i></i></a><nav class="ops" aria-label="Versões"><a href="1.html">1</a><a href="2.html">2</a><a href="3.html" aria-current=page>3</a></nav></header>
+<main><section aria-labelledby="t-planos"><div class="cab"><span class="rot" style="color:var(--oliva-texto)">Versão 3 · Gaveta</span>
+<h2 id="t-planos">Preços claros, <em>sem surpresas.</em></h2><p>Junte ao seu plano só o que precisa, ou tudo. No fim, envia-nos o plano pelo WhatsApp.</p>
+<span class="vagas"><i></i>Este mês temos 3 vagas para novos projetos.</span></div>
+<div class="mo"><button class="t" type="button" style="--bg:var(--cafe);--fg:var(--linho);--sv:rgba(244,238,230,.78)" data-g="0" aria-haspopup="dialog"><span class="n" aria-hidden="true">01</span>
+<span><h3>Sites</h3><p class="q">3 planos</p></span>
+<span class="d"><small>Desde</small><b>390 €</b></span><span class="seta" aria-hidden="true">↗</span></button><button class="t" type="button" style="--bg:var(--couro-fundo);--fg:var(--linho);--sv:rgba(244,238,230,.8)" data-g="1" aria-haspopup="dialog"><span class="n" aria-hidden="true">02</span>
+<span><h3>Redes sociais</h3><p class="q">3 planos</p></span>
+<span class="d"><small>Desde</small><b>190 €<small>/mês</small></b></span><span class="seta" aria-hidden="true">↗</span></button><button class="t" type="button" style="--bg:var(--oliva-fundo);--fg:var(--linho);--sv:rgba(244,238,230,.82)" data-g="2" aria-haspopup="dialog"><span class="n" aria-hidden="true">03</span>
+<span><h3>Anúncios</h3><p class="q">1 plano</p></span>
+<span class="d"><small>Por</small><b>190 €<small>/mês</small></b></span><span class="seta" aria-hidden="true">↗</span></button><button class="t" type="button" style="--bg:var(--areia);--fg:var(--cafe);--sv:var(--suave)" data-g="3" aria-haspopup="dialog"><span class="n" aria-hidden="true">04</span>
+<span><h3>Marca</h3><p class="q">2 planos</p></span>
+<span class="d"><small>Desde</small><b>290 €</b></span><span class="seta" aria-hidden="true">↗</span></button></div><p class="mo-n">Toque num serviço para ver os planos, o que inclui e juntar ao seu plano.</p><template id="g0"><div class="gv-cab" style="--bg:var(--cafe);--fg:var(--linho);--sv:rgba(244,238,230,.78)"><div><h3>Sites</h3><p>Pagamento único. Pronto em 7 a 14 dias.</p></div><button class="gv-x" type="button" aria-label="Fechar">×</button></div>
+<div class="gv-in"><article class="pl">
+<div class="tp"><h4>Essencial</h4><span class="pv"><b>390 €</b></span></div><p class="pa">Para quem precisa de existir no Google.</p>
+<ul><li>1 página completa</li><li>WhatsApp, mapa e ficha do Google</li><li>Livro de Reclamações e RGPD</li><li>Pronto em 7 dias</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="sites" data-n="Essencial">Juntar ao plano</button><a class="btn" href="../site/planos/sites/essencial/">Saber mais</a></div></article><article class="pl rec"><span class="se">Recomendado</span>
+<div class="tp"><h4>Completo</h4><span class="pv"><b>690 €</b></span></div><p class="pa">Para a maioria dos negócios.</p><p class="al">ou 59 €/mês durante 12 meses, sem entrada</p>
+<ul><li>Até 5 páginas</li><li>Marcações online</li><li>SEO por serviço e por zona</li><li>Pronto em 7 dias</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="sites" data-n="Completo">Juntar ao plano</button><a class="btn" href="../site/planos/sites/completo/">Saber mais</a></div></article><article class="pl">
+<div class="tp"><h4>Premium</h4><span class="pv"><b>1 190 €</b></span></div><p class="pa">Para clínicas e alojamento local.</p>
+<ul><li>Até 10 páginas, design exclusivo</li><li>Português e inglês</li><li>SEO por serviço, zona e conteúdos</li><li>Pronto em 14 dias</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="sites" data-n="Premium">Juntar ao plano</button><a class="btn" href="../site/planos/sites/premium/">Saber mais</a></div></article><p class="extra"><b>Manutenção 25 €/mês</b>: alojamento, domínio .pt, cópias de segurança e até 30 minutos de alterações por mês.</p></div></template><template id="g1"><div class="gv-cab" style="--bg:var(--couro-fundo);--fg:var(--linho);--sv:rgba(244,238,230,.8)"><div><h3>Redes sociais</h3><p>Instagram e Facebook. Mensalidade.</p></div><button class="gv-x" type="button" aria-label="Fechar">×</button></div>
+<div class="gv-in"><article class="pl">
+<div class="tp"><h4>Presença</h4><span class="pv"><b>190 €</b><small>/mês</small></span></div><p class="pa">Para manter o perfil vivo e cuidado.</p>
+<ul><li>8 publicações por mês</li><li>1 Reel por mês</li><li>Stories 3 vezes por semana</li><li>Calendário mensal aprovado por si</li><li>Relatório mensal simples</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="redes" data-n="Presença">Juntar ao plano</button><a class="btn" href="../site/planos/redes/presenca/">Saber mais</a></div></article><article class="pl rec"><span class="se">Recomendado</span>
+<div class="tp"><h4>Crescimento</h4><span class="pv"><b>290 €</b><small>/mês</small></span></div><p class="pa">Para ganhar seguidores e clientes.</p>
+<ul><li>12 publicações por mês</li><li>4 Reels por mês</li><li>Stories 5 vezes por semana</li><li>Comentários e mensagens nos dias úteis</li><li>Relatório mensal</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="redes" data-n="Crescimento">Juntar ao plano</button><a class="btn" href="../site/planos/redes/crescimento/">Saber mais</a></div></article><article class="pl">
+<div class="tp"><h4>Destaque</h4><span class="pv"><b>450 €</b><small>/mês</small></span></div><p class="pa">Para ser a referência na sua zona.</p>
+<ul><li>20 publicações por mês</li><li>8 Reels por mês</li><li>Stories todos os dias</li><li>Comentários e mensagens todos os dias</li><li>Relatório e conversa mensal</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="redes" data-n="Destaque">Juntar ao plano</button><a class="btn" href="../site/planos/redes/destaque/">Saber mais</a></div></article></div></template><template id="g2"><div class="gv-cab" style="--bg:var(--oliva-fundo);--fg:var(--linho);--sv:rgba(244,238,230,.82)"><div><h3>Anúncios</h3><p>Instagram e Facebook (Meta Ads).</p></div><button class="gv-x" type="button" aria-label="Fechar">×</button></div>
+<div class="gv-in"><article class="pl rec">
+<div class="tp"><h4>Meta Ads</h4><span class="pv"><b>190 €</b><small>/mês</small></span></div><p class="pa">Para chegar a quem ainda não o conhece.</p><p class="al">Sem taxa de preparação</p>
+<ul><li>Até 2 campanhas ativas</li><li>4 anúncios novos por mês</li><li>Ajustes todas as semanas</li><li>Relatório mensal com custo por contacto</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="anuncios" data-n="Meta Ads">Juntar ao plano</button><a class="btn" href="../site/planos/anuncios/meta-ads/">Saber mais</a></div></article><p class="extra">O investimento em anúncios é pago à parte, diretamente à Meta. Recomendamos começar a partir de 5 €/dia.</p></div></template><template id="g3"><div class="gv-cab" style="--bg:var(--areia);--fg:var(--cafe);--sv:var(--suave)"><div><h3>Marca</h3><p>Pagamento único.</p></div><button class="gv-x" type="button" aria-label="Fechar">×</button></div>
+<div class="gv-in"><article class="pl">
+<div class="tp"><h4>Logótipo</h4><span class="pv"><small>Desde </small><b>290 €</b></span></div><p class="pa">Para começar com uma marca própria.</p>
+<ul><li>2 propostas de logótipo</li><li>Paleta de cores</li><li>Tipografia</li><li>Ficheiros para impressão e digital</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="marca" data-n="Logótipo">Juntar ao plano</button><a class="btn" href="../site/planos/marca/logotipo/">Saber mais</a></div></article><article class="pl rec"><span class="se">Recomendado</span>
+<div class="tp"><h4>Identidade</h4><span class="pv"><small>Desde </small><b>590 €</b></span></div><p class="pa">Para uma marca coerente em todo o lado.</p>
+<ul><li>Tudo o que inclui o Logótipo</li><li>Manual de marca simples</li><li>Perfil e capa das redes sociais</li><li>Cartão de visita</li></ul><div class="ac"><button type="button" class="btn cheio" data-junta data-g="marca" data-n="Identidade">Juntar ao plano</button><a class="btn" href="../site/planos/marca/identidade/">Saber mais</a></div></article><p class="extra"><b>Rebranding</b>: sob proposta, depois de uma primeira conversa.</p></div></template><dialog class="gav" aria-label="Planos"></dialog></section><p class="fim">Aqui seguem o questionário "Descubra o plano certo em 4 perguntas" e o resto do site.</p></main>
+<div class="barra" role="status" aria-live="polite"><span class="b-t"></span><a href="#">Ver o meu plano</a></div>
+<script src="../vendor/gsap.min.js"></script><script src="../vendor/ScrollTrigger.min.js"></script>
+<script>gsap.registerPlugin(ScrollTrigger);const mov=matchMedia("(prefers-reduced-motion: no-preference)").matches;
+// "Juntar ao plano": um plano por serviço, como no site
+const escolha={};function juntar(b){const g=b.dataset.g,n=b.dataset.n;escolha[g]=escolha[g]===n?undefined:n;
+document.querySelectorAll('[data-junta]').forEach(x=>{const on=escolha[x.dataset.g]===x.dataset.n;x.classList.toggle('junto',on);x.textContent=on?'✓ No seu plano':'Juntar ao plano'});
+const k=Object.values(escolha).filter(Boolean).length;const bar=document.querySelector('.barra');bar.classList.toggle('on',k>0);bar.querySelector('.b-t').textContent=k+(k===1?' serviço':' serviços')+' no seu plano'}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-junta]');if(b){e.preventDefault();juntar(b)}});
+if(mov)gsap.from('.cab > *',{y:30,autoAlpha:0,stagger:.1,duration:.8,ease:'power3.out'});
+const dlg=document.querySelector('.gav');
+function abrir(i){dlg.innerHTML=document.getElementById('g'+i).innerHTML;dlg.setAttribute('aria-label','Planos de '+dlg.querySelector('h3').textContent);
+dlg.querySelectorAll('[data-junta]').forEach(x=>{const on=escolha[x.dataset.g]===x.dataset.n;x.classList.toggle('junto',on);if(on)x.textContent='✓ No seu plano'});
+dlg.showModal();document.documentElement.style.overflow='hidden';dlg.querySelector('.gv-x').addEventListener('click',fechar);
+if(mov){const pc=matchMedia('(min-width:900px)').matches;gsap.fromTo(dlg,pc?{y:40,autoAlpha:0}:{yPercent:100},pc?{y:0,autoAlpha:1,duration:.45,ease:'power3.out'}:{yPercent:0,duration:.5,ease:'power3.out'});
+gsap.from(dlg.querySelectorAll('.pl,.extra'),{y:30,autoAlpha:0,stagger:.07,duration:.5,delay:.15,ease:'power3.out'})}}
+function fechar(){const fim=()=>{dlg.close();document.documentElement.style.overflow=''};if(!mov)return fim();
+const pc=matchMedia('(min-width:900px)').matches;gsap.to(dlg,pc?{y:30,autoAlpha:0,duration:.3,onComplete:()=>{gsap.set(dlg,{clearProps:'all'});fim()}}:{yPercent:100,duration:.35,ease:'power2.in',onComplete:()=>{gsap.set(dlg,{clearProps:'all'});fim()}})}
+dlg.addEventListener('cancel',e=>{e.preventDefault();fechar()});dlg.addEventListener('click',e=>{if(e.target===dlg)fechar()});
+document.querySelectorAll('.t').forEach(t=>t.addEventListener('click',()=>abrir(t.dataset.g)));
+if(mov)gsap.from('.t',{y:60,autoAlpha:0,stagger:.1,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'.mo',start:'top 85%'}});</script></body></html>
