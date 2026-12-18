@@ -1,9 +1,9 @@
-:HL["/altive-previa/site/_next/static/chunks/369jx2btzj64o.css","style"]
+:HL["/altive-previa/site/_next/static/chunks/2yt5w9k95q3pd.css","style"]
 :HL["/altive-previa/site/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/altive-previa/site/_next/static/media/belleza_latin_400_normal-s.p.1j6cr_om-fpzn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/altive-previa/site/_next/static/chunks/016d_l8ziyp2m.css","style"]
+:HL["/altive-previa/site/_next/static/chunks/0e91pc49vxo2c.css","style"]
 :HL["/altive-previa/site/_next/static/chunks/2fu765z17v7x4.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"trafego-pago","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"servicos","h":262240,"c":"$Q2"}]]
-0:{"b":"fq23Q9eKG2LmqXvOGxnrv","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"Kz7U3W2IQ-iapdtKwCdxF","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
