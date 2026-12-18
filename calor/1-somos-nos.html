@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Calor · Opção 1: Somos nós | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="calor.css">
+<style>
+  .nos{background:var(--linho);padding:clamp(90px,12vw,160px) var(--g);overflow:hidden}
+  .nos-in{max-width:1180px;margin:0 auto;display:grid;gap:clamp(40px,6vw,80px);align-items:center}
+  .fotos{position:relative;aspect-ratio:1/1.02;max-width:560px;width:100%;justify-self:center}
+  .foto{position:absolute;width:58%;border-radius:22px;overflow:hidden;box-shadow:0 40px 70px -35px rgba(67,45,37,.55)}
+  .foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+  .foto figcaption{position:absolute;left:12px;bottom:12px;padding:8px 13px;border-radius:99px;background:rgba(244,238,230,.92);font:500 .82rem/1 var(--texto);color:var(--cafe)}
+  .f-jose{left:0;top:0;rotate:-4deg}
+  .f-maila{right:0;bottom:0;rotate:3deg}
+  .ponto{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;background:var(--oliva);box-shadow:0 0 0 8px rgba(119,125,89,.18)}
+  .txt-nos{display:grid;gap:22px;max-width:520px}
+  .txt-nos .rot{font:500 .75rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--oliva-texto)}
+  .txt-nos h2{font:500 clamp(2.6rem,6.4vw,5rem)/.98 var(--serifa);letter-spacing:-.025em}
+  .txt-nos h2 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+  .txt-nos p{color:var(--suave);font-size:1.1rem}
+  .assina{font:italic 400 clamp(1.6rem,3vw,2.1rem)/1 var(--serifa);color:var(--cafe)}
+  .assina i{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:var(--oliva);margin:0 .2em;vertical-align:middle}
+  .linha{display:flex;flex-wrap:wrap;gap:10px}
+  .linha a{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:99px;background:var(--cafe);color:var(--linho);text-decoration:none;font:500 .95rem/1 var(--texto)}
+  @media (min-width:900px){.nos-in{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções"><a href="1-somos-nos.html" aria-current="page">1</a><a href="2-ritmo.html">2</a><a href="3-notas.html">3</a></nav>
+</header>
+<main>
+  <section class="stub escuro" aria-label="Fim da abertura">
+    <span class="rot">fim da abertura</span>
+    <h2>Marca, redes, anúncios e site.<br><em>Pensados juntos.</em></h2>
+    <p>Logo a seguir, antes do manifesto, entra a apresentação de quem está do outro lado.</p>
+  </section>
+
+  <section class="nos" aria-labelledby="t-nos">
+    <div class="nos-in">
+      <div class="fotos esconder">
+        <figure class="foto f-jose"><img src="../assets/equipa/jose-800.webp" width="800" height="1000" alt="José Haroldo, de t-shirt preta e óculos, sentado à mesa de braços cruzados"><figcaption>José</figcaption></figure>
+        <figure class="foto f-maila"><img src="../assets/equipa/maila-800.webp" width="800" height="1000" alt="Maíla Barros, de vestido creme, a segurar um tablet"><figcaption>Maíla</figcaption></figure>
+        <span class="ponto" aria-hidden="true"></span>
+      </div>
+      <div class="txt-nos">
+        <span class="rot esconder">Quem está do outro lado</span>
+        <h2 id="t-nos">Somos o José<br><em>e a Maíla.</em></h2>
+        <p class="esconder">Não há intermediários: quem atende o seu WhatsApp é quem desenha o seu site, cria os seus conteúdos e gere os seus anúncios.</p>
+        <p class="assina esconder">José <i></i> Maíla</p>
+        <div class="linha esconder"><a href="#">Falar connosco <span aria-hidden="true">→</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stub escuro" aria-label="Manifesto"><span class="rot">a seguir</span><h2>Entre ser bom e escolhido,<br><em>há pontos por ligar.</em></h2></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.set(".esconder", { visibility: "visible" });
+    const h = SplitText.create(".txt-nos h2", { type: "words", mask: "words" });
+    // As duas fotografias aproximam-se e o ponto liga-as; depois entra o texto
+    gsap.timeline({ scrollTrigger: { trigger: ".nos", start: "top 75%", end: "center 55%", scrub: 0.8 } })
+      .from(".f-jose", { xPercent: -30, yPercent: 15, rotate: -14, autoAlpha: 0, ease: "none" }, 0)
+      .from(".f-maila", { xPercent: 30, yPercent: -10, rotate: 14, autoAlpha: 0, ease: "none" }, 0.1)
+      .from(".foto img", { scale: 1.2, ease: "none" }, 0)
+      .from(".ponto", { scale: 0, ease: "back.out(3)" }, 0.6);
+    gsap.timeline({ scrollTrigger: { trigger: ".txt-nos", start: "top 75%" } })
+      .from(".txt-nos .rot", { autoAlpha: 0, y: 12, duration: 0.5 })
+      .from(h.words, { yPercent: 110, stagger: 0.08, duration: 0.9, ease: "power3.out" }, 0.1)
+      .from(".txt-nos p, .linha", { autoAlpha: 0, y: 20, stagger: 0.12, duration: 0.7 }, 0.5);
+    // Paralaxe suave: as fotografias movem-se em sentidos opostos
+    gsap.to(".f-jose", { yPercent: -8, ease: "none", scrollTrigger: { trigger: ".nos", start: "top bottom", end: "bottom top", scrub: true } });
+    gsap.to(".f-maila", { yPercent: 8, ease: "none", scrollTrigger: { trigger: ".nos", start: "top bottom", end: "bottom top", scrub: true } });
+  });
+});
+</script>
+</body>
+</html>

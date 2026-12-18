@@ -1,0 +1,18 @@
+/* Comum às 3 opções de "calor e ritmo" (usa ../heros/base.css) */
+.stub{min-height:70svh;display:grid;place-items:center;align-content:center;text-align:center;gap:14px;padding:110px var(--g)}
+.stub .rot{font:500 .75rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.stub h2{font:500 clamp(2.4rem,7vw,5.2rem)/1 var(--serifa);letter-spacing:-.02em}
+.stub h2 em{font-style:italic;font-weight:400}
+.stub p{max-width:46ch;opacity:.85}
+.escuro{background:var(--cafe);color:var(--linho)}
+.escuro h2 em{color:var(--oliva-claro)}
+.claro{background:var(--linho);color:var(--cafe)}
+.claro h2 em{color:var(--oliva-texto)}
+.areia{background:var(--areia);color:var(--cafe)}
+.areia h2 em{color:var(--oliva-texto)}
+.oliva{background:var(--oliva-fundo);color:var(--linho)}
+.oliva h2 em{color:#E9EBD9}
+.nota-topo{position:relative;z-index:2;max-width:720px;margin:0 auto;padding:120px var(--g) 40px;text-align:center}
+.nota-topo h1{font:500 clamp(2.2rem,6vw,3.8rem)/1.02 var(--serifa)}
+.nota-topo p{color:var(--suave);margin-top:14px}
+@media (prefers-reduced-motion:no-preference){.esconder{visibility:hidden}}

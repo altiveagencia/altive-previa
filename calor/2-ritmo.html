@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Calor · Opção 2: Ritmo de cores | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="calor.css">
+<style>
+  /* O fundo da página muda suavemente de cor a cada secção (as secções são transparentes) */
+  body{transition:none}
+  .fundo{position:fixed;inset:0;z-index:-1;background:var(--cafe)}
+  .sec{min-height:100svh;display:grid;place-items:center;align-content:center;text-align:center;gap:14px;padding:110px calc(var(--g) + 26px)}
+  .sec .rot{font:500 .75rem/1 var(--texto);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+  .sec h2{font:500 clamp(2.4rem,7vw,5.4rem)/1 var(--serifa);letter-spacing:-.02em}
+  .sec h2 em{font-style:italic;font-weight:400;opacity:.75}
+  .sec p{max-width:44ch;opacity:.85}
+  /* Mapa lateral: mostra o ritmo das secções */
+  .mapa{position:fixed;right:max(10px,1.4vw);top:50%;translate:0 -50%;z-index:40;display:grid;gap:7px;padding:10px 7px;border-radius:99px;background:rgba(255,255,255,.14);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .mapa i{width:12px;height:22px;border-radius:99px;box-shadow:0 0 0 1px rgba(0,0,0,.12);transition:scale .3s,box-shadow .3s}
+  .mapa i.on{scale:1 1.5;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(0,0,0,.25)}
+  .comparar{padding:120px var(--g) 100px;background:var(--linho);color:var(--cafe);position:relative}
+  .comparar h2{font:500 clamp(2rem,5vw,3.4rem)/1.05 var(--serifa);text-align:center}
+  .faixas{max-width:760px;margin:40px auto 0;display:grid;gap:22px}
+  .faixa{display:grid;gap:8px}
+  .faixa b{font:500 .8rem/1 var(--texto);letter-spacing:.1em;text-transform:uppercase;color:var(--suave)}
+  .faixa div{display:flex;height:54px;border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px rgba(67,45,37,.12)}
+  @media (max-width:699px){.faixa span{font-size:0!important}}
+  .faixa span{flex:1;display:grid;place-items:end center;padding-bottom:6px;font:500 .55rem/1 var(--texto);letter-spacing:.04em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="fundo" aria-hidden="true"></div>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções"><a href="1-somos-nos.html">1</a><a href="2-ritmo.html" aria-current="page">2</a><a href="3-notas.html">3</a></nav>
+</header>
+<nav class="mapa" aria-hidden="true"></nav>
+<main id="secs">
+  <section class="sec" data-cor="#432D25" data-tinta="#F4EEE6"><span class="rot">1 · Abertura</span><h2>Ser bom não chega.<br><em>É preciso ser visto.</em></h2><p>Role devagar: o fundo da página muda de cor ao passar de secção, como capítulos de uma revista.</p></section>
+  <section class="sec" data-cor="#2F201A" data-tinta="#F4EEE6"><span class="rot">2 · Manifesto</span><h2>Entre ser bom e escolhido,<br><em>há pontos por ligar.</em></h2></section>
+  <section class="sec" data-cor="#F4EEE6" data-tinta="#432D25"><span class="rot">3 · Serviços</span><h2>Marca, redes,<br><em>anúncios e site.</em></h2></section>
+  <section class="sec" data-cor="#E3D8C9" data-tinta="#432D25"><span class="rot">4 · Trabalho</span><h2>Veja antes<br><em>de decidir.</em></h2></section>
+  <section class="sec" data-cor="#646A48" data-tinta="#F4EEE6"><span class="rot">5 · Como trabalhamos</span><h2>Do primeiro contacto<br><em>ao lançamento.</em></h2><p>O verde oliva, hoje quase só nos pormenores, ganha uma secção inteira.</p></section>
+  <section class="sec" data-cor="#F4EEE6" data-tinta="#432D25"><span class="rot">6 · Planos</span><h2>Preços claros,<br><em>sem surpresas.</em></h2></section>
+  <section class="sec" data-cor="#8A5D3D" data-tinta="#F4EEE6"><span class="rot">7 · Porquê a Altive</span><h2>Os pontos<br><em>juntam-se.</em></h2><p>O couro da paleta, que ainda não usamos, dá um tom quente e diferente a esta secção.</p></section>
+  <section class="sec" data-cor="#E3D8C9" data-tinta="#432D25"><span class="rot">8 · Perguntas</span><h2>Pergunte<br><em>à vontade.</em></h2></section>
+  <section class="sec" data-cor="#432D25" data-tinta="#F4EEE6"><span class="rot">9 · Contacto</span><h2>Vamos ligar<br><em>os seus pontos?</em></h2></section>
+</main>
+<section class="comparar" aria-labelledby="t-comp">
+  <h2 id="t-comp">O ritmo do site, de cima a baixo</h2>
+  <div class="faixas" id="faixas"></div>
+</section>
+<script>
+const secs = [...document.querySelectorAll(".sec")];
+const NOMES = ["Abertura","Manifesto","Serviços","Trabalho","Processo","Planos","Porquê","Perguntas","Contacto"];
+const HOJE = ["#432D25","#432D25","#F4EEE6","#F4EEE6","#E3D8C9","#F4EEE6","#432D25","#F4EEE6","#E3D8C9"];
+const claro = (h) => { const n = parseInt(h.slice(1), 16); return ((n >> 16) * 299 + ((n >> 8) & 255) * 587 + (n & 255) * 114) / 1000 > 140; };
+document.querySelector(".mapa").innerHTML = secs.map((s) => `<i style="background:${s.dataset.cor}"></i>`).join("");
+const faixa = (titulo, cores) => `<div class="faixa"><b>${titulo}</b><div>${cores.map((c, i) => `<span style="background:${c};color:${claro(c) ? "#432D25" : "#F4EEE6"}">${NOMES[i]}</span>`).join("")}</div></div>`;
+document.getElementById("faixas").innerHTML = faixa("Hoje", HOJE) + faixa("Proposta", secs.map((s) => s.dataset.cor));
+</script>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const fundo = document.querySelector(".fundo"), marcas = [...document.querySelectorAll(".mapa i")];
+const mudar = (i) => {
+  const s = secs[i];
+  gsap.to(fundo, { backgroundColor: s.dataset.cor, duration: matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 0.8, ease: "power2.out", overwrite: true });
+  gsap.to("body", { color: s.dataset.tinta, duration: 0.6, overwrite: true });
+  document.querySelector(".topo").style.color = s.dataset.tinta;
+  marcas.forEach((m, k) => m.classList.toggle("on", k === i));
+};
+secs.forEach((s, i) => ScrollTrigger.create({ trigger: s, start: "top 55%", end: "bottom 55%", onToggle: (st) => st.isActive && mudar(i) }));
+mudar(0);
+gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+  secs.forEach((s) => gsap.from(s.children, { autoAlpha: 0, y: 30, stagger: 0.1, duration: 0.8, scrollTrigger: { trigger: s, start: "top 65%" } }));
+});
+</script>
+</body>
+</html>
