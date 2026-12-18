@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Porquê a Altive · Opção 2: Mosaico | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="porque.css">
+<style>
+  .mosaico{max-width:1200px;margin:0 auto;padding:0 var(--g) clamp(70px,9vw,120px);display:grid;gap:14px;grid-template-columns:1fr}
+  @media (min-width:700px){.mosaico{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:1000px){.mosaico{grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(250px,auto)}
+    .t1{grid-column:span 4}.t2{grid-column:span 2;grid-row:span 2}.t3{grid-column:span 2}.t4{grid-column:span 2}.t5{grid-column:span 3}.t6{grid-column:span 3}}
+  .tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:26px;border-radius:26px;background:#fff;border:1px solid rgba(67,45,37,.08);overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .tile:hover{transform:translateY(-4px)}
+  .tile h3{font:500 clamp(1.7rem,2.6vw,2.2rem)/1.05 var(--serifa);letter-spacing:-.015em}
+  .tile p{color:var(--suave);font-size:.95rem;max-width:40ch;margin-top:8px}
+  .tile.escuro{background:var(--cafe);color:var(--linho)}.tile.escuro p{color:var(--cafe-texto)}
+  .tile.areia{background:var(--areia);border-color:transparent}
+  .ilus{position:relative;min-height:120px}
+  /* 1 — tudo num só lugar */
+  .juntar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .chip{padding:9px 14px;border-radius:99px;border:1px solid rgba(244,238,230,.3);font:500 .85rem/1 var(--texto);color:var(--cafe-texto)}
+  .centro-pt{width:54px;height:54px;border-radius:50%;background:var(--oliva-claro);margin-left:auto;flex:none}
+  /* 2 — conversa */
+  .conversa{display:grid;gap:10px;align-content:end;min-height:260px}
+  .bolha{max-width:85%;padding:11px 14px;border-radius:18px;font-size:.9rem;line-height:1.4}
+  .bolha.cli{background:var(--linho);border-bottom-left-radius:6px}
+  .bolha.alt{background:var(--oliva-fundo);color:var(--linho);justify-self:end;border-bottom-right-radius:6px}
+  .bolha small{display:block;font-size:.72rem;opacity:.7;margin-top:4px}
+  .escrever{justify-self:end;display:flex;gap:4px;padding:12px 14px;border-radius:18px;background:var(--areia)}
+  .escrever i{width:6px;height:6px;border-radius:50%;background:var(--suave);animation:pulo 1s infinite}
+  .escrever i:nth-child(2){animation-delay:.15s}.escrever i:nth-child(3){animation-delay:.3s}
+  @keyframes pulo{0%,60%,100%{transform:none;opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+  /* 3 — 7 dias */
+  .dias{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;align-items:end}
+  .dia{display:grid;justify-items:center;gap:8px;font:400 .72rem/1 var(--texto);color:var(--suave)}
+  .dia b{display:block;width:100%;aspect-ratio:1;max-width:30px;border-radius:50%;border:1.5px solid rgba(67,45,37,.25)}
+  .dia.on b{background:var(--cafe);border-color:var(--cafe)}
+  .dia.ar b{background:var(--oliva);border-color:var(--oliva)}
+  .tile .no-ar{font:500 .8rem/1 var(--texto);color:var(--oliva-texto);margin-top:12px}
+  /* 4 — preço */
+  .tile .preco-g{max-width:none;margin:0;color:var(--cafe);font:400 clamp(3.6rem,7vw,5rem)/1 var(--logo);letter-spacing:-.02em}
+  .preco-g small{font:400 .95rem/1 var(--texto);color:var(--suave);letter-spacing:0;margin-right:6px}
+  /* 5 — mapa */
+  .mapa{position:relative;height:200px}
+  .mapa svg{position:absolute;inset:0;width:100%;height:100%}
+  .rio{fill:none;stroke:rgba(119,125,89,.35);stroke-width:14;stroke-linecap:round}
+  .local{position:absolute;display:flex;align-items:center;gap:8px;font:500 .85rem/1 var(--texto);transform:translate(-7px,-7px)}
+  .local i{width:14px;height:14px;border-radius:50%;background:var(--cafe);box-shadow:0 0 0 0 rgba(119,125,89,.5)}
+  .local.on i{animation:onda 2s ease-out infinite}
+  @keyframes onda{to{box-shadow:0 0 0 14px rgba(119,125,89,0)}}
+  .dist{position:absolute;right:0;bottom:0;font-size:.8rem;color:var(--suave);max-width:15ch;text-align:right}
+  /* 6 — aprovações */
+  .checks{list-style:none;display:grid;gap:10px}
+  .checks li{display:flex;align-items:center;gap:12px;font-size:.95rem}
+  .checks b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid rgba(67,45,37,.3);font-size:.75rem;color:transparent;transition:background .4s,color .4s,border-color .4s}
+  .checks li.ok b{background:var(--oliva-fundo);border-color:var(--oliva-fundo);color:var(--linho)}
+  .remate{text-align:center;padding:0 var(--g) clamp(80px,10vw,130px);display:grid;gap:22px;justify-items:center}
+  .remate p{font:500 clamp(1.7rem,4vw,3rem)/1.1 var(--serifa)}
+  .remate p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+  @media (prefers-reduced-motion:reduce){.escrever i,.local.on i{animation:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Porquê a Altive"><a href="1-pontos.html">1</a><a href="2-mosaico.html" aria-current="page">2</a><a href="3-carta.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-ant" aria-label="Fim de Planos">
+    <p>Preços claros, <em>sem surpresas.</em></p><small>fim de Planos · role para Porquê a Altive</small>
+  </section>
+  <section id="porque" aria-labelledby="t-porque">
+    <div class="cab-porque">
+      <h2 id="t-porque">Porquê <em>a Altive?</em></h2>
+      <p>Seis razões simples para confiar o seu negócio a uma equipa pequena, próxima e dedicada.</p>
+    </div>
+    <div class="mosaico">
+      <article class="tile t1 escuro">
+        <div><h3>Tudo num só lugar</h3><p>Marca, redes, anúncios e site feitos pela mesma equipa. Nada se perde entre fornecedores.</p></div>
+        <div class="ilus juntar" aria-hidden="true"><span class="chip">Marca</span><span class="chip">Redes sociais</span><span class="chip">Anúncios</span><span class="chip">Site</span><span class="centro-pt"></span></div>
+      </article>
+      <article class="tile t2 areia">
+        <div><h3>Fala com quem faz</h3><p>Sem intermediários. Fala diretamente com o José e a Maíla, pelo WhatsApp.</p></div>
+        <div class="ilus conversa" aria-hidden="true">
+          <div class="bolha cli">Olá! Podemos trocar a foto do topo do site?</div>
+          <div class="escrever"><i></i><i></i><i></i></div>
+          <div class="bolha alt">Claro! Envie-nos a foto e tratamos disso.<small>Maíla · Altive</small></div>
+        </div>
+      </article>
+      <article class="tile t3">
+        <div><h3>Site em 7 dias</h3><p>Essencial e Completo em 7 dias. Premium em 14.</p></div>
+        <div aria-hidden="true"><div class="dias"><span class="dia"><b></b>1</span><span class="dia"><b></b>2</span><span class="dia"><b></b>3</span><span class="dia"><b></b>4</span><span class="dia"><b></b>5</span><span class="dia"><b></b>6</span><span class="dia"><b></b>7</span></div><p class="no-ar">● O seu site no ar</p></div>
+      </article>
+      <article class="tile t4">
+        <div><h3>Preço à vista</h3><p>Todos os preços publicados. E pode começar o site sem entrada.</p></div>
+        <p class="preco-g"><small>desde</small><span class="cont" data-v="390">390</span>&nbsp;€</p>
+      </article>
+      <article class="tile t5">
+        <div><h3>Perto de si</h3><p>Reuniões presenciais na Margem Sul e em Lisboa. No resto do país, tratamos de tudo à distância.</p></div>
+        <div class="ilus mapa" aria-hidden="true">
+          <svg viewBox="0 0 400 200" preserveAspectRatio="none"><path class="rio" d="M10,60 C90,40 150,80 220,62 S330,40 395,70"/></svg>
+          <span class="local" style="left:38%;top:22%"><i></i>Lisboa</span>
+          <span class="local" style="left:30%;top:52%"><i></i>Almada</span>
+          <span class="local" style="left:52%;top:60%"><i></i>Seixal</span>
+          <span class="local" style="left:62%;top:88%"><i></i>Setúbal</span>
+          <span class="dist">e todo o país, à distância</span>
+        </div>
+      </article>
+      <article class="tile t6 escuro">
+        <div><h3>Nada avança sem si</h3><p>Vê e aprova cada etapa antes de seguirmos para a próxima.</p></div>
+        <ul class="checks" aria-hidden="true"><li><b>✓</b>Proposta aprovada</li><li><b>✓</b>Estratégia aprovada</li><li><b>✓</b>Design aprovado</li><li><b>✓</b>Pronto para lançar</li></ul>
+      </article>
+    </div>
+    <div class="remate"><p>Estamos a começar. <em>Por isso, cada cliente conta.</em></p><a class="cta-porque" href="https://wa.me/351962192733?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Altive%20e%20quero%20saber%20mais.">Falar connosco <span aria-hidden="true">→</span></a></div>
+  </section>
+  <section class="depois"><div><p>A seguir: Perguntas frequentes</p><small>Secção 8 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  const st = (el, start = "top 78%") => ({ trigger: el, start });
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-porque h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.08, duration: 0.9, ease: "power3.out", scrollTrigger: st(".cab-porque", "top 75%") });
+    gsap.from(".cab-porque p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: st(".cab-porque", "top 70%") });
+    gsap.set(".tile", { autoAlpha: 0 });
+    // Os azulejos abrem-se como janelas, um a um
+    ScrollTrigger.batch(".tile", { start: "top 88%", once: true, onEnter: (els) => gsap.fromTo(els, { clipPath: "inset(12% 12% 12% 12% round 26px)", autoAlpha: 0, y: 40 }, { clipPath: "inset(0% 0% 0% 0% round 26px)", autoAlpha: 1, y: 0, duration: 1, stagger: .12, ease: "power3.out", clearProps: "clipPath" }) });
+    // 1: os quatro serviços entram no ponto
+    gsap.timeline({ scrollTrigger: st(".t1", "top 60%") })
+      .from(".t1 .chip", { x: (i) => -30 - i * 10, autoAlpha: 0, stagger: .1, duration: .6, ease: "power3.out" })
+      .to(".t1 .chip", { x: (i, el) => { const c = document.querySelector(".centro-pt").getBoundingClientRect(), r = el.getBoundingClientRect(); return c.left - r.left; }, scale: .2, autoAlpha: 0, stagger: .1, duration: .7, ease: "power3.in" }, "+=.5")
+      .fromTo(".centro-pt", { scale: .6 }, { scale: 1.15, duration: .3, ease: "power2.out" }, "-=.2").to(".centro-pt", { scale: 1, duration: .4, ease: "back.out(3)" })
+      .set(".t1 .chip", { x: 0, scale: 1 }).to(".t1 .chip", { autoAlpha: 1, duration: .5, stagger: .06 }, "+=.4");
+    // 2: a conversa acontece
+    gsap.set([".t2 .bolha.alt", ".t2 .escrever"], { autoAlpha: 0 });
+    gsap.timeline({ scrollTrigger: st(".t2", "top 60%") })
+      .from(".t2 .bolha.cli", { autoAlpha: 0, y: 20, duration: .5 })
+      .to(".t2 .escrever", { autoAlpha: 1, duration: .3 }, "+=.3")
+      .to(".t2 .escrever", { autoAlpha: 0, height: 0, padding: 0, duration: .3 }, "+=1.2")
+      .fromTo(".t2 .bolha.alt", { autoAlpha: 0, y: 20, scale: .95 }, { autoAlpha: 1, y: 0, scale: 1, duration: .5, ease: "back.out(2)" });
+    // 3: os 7 dias enchem-se e o último fica oliva
+    const dias = gsap.utils.toArray(".dia");
+    gsap.set(".no-ar", { autoAlpha: 0 });
+    gsap.timeline({ scrollTrigger: st(".t3", "top 70%") })
+      .add(dias.map((d, i) => gsap.delayedCall(i * .18, () => d.classList.add(i === 6 ? "ar" : "on"))))
+      .to(".no-ar", { autoAlpha: 1, duration: .4 }, 1.3);
+    // 4: o preço conta até ao valor real
+    const c = document.querySelector(".cont"), o = { v: 0 };
+    gsap.to(o, { v: 390, duration: 1.4, ease: "power2.out", scrollTrigger: st(".t4", "top 70%"), onUpdate: () => (c.textContent = Math.round(o.v)) });
+    // 5: os locais acendem-se
+    const locais = gsap.utils.toArray(".local");
+    gsap.fromTo(".rio", { strokeDasharray: 520, strokeDashoffset: 520 }, { strokeDashoffset: 0, duration: 1.4, ease: "power2.inOut", scrollTrigger: st(".t5", "top 70%") });
+    gsap.from(locais, { autoAlpha: 0, scale: 0, stagger: .15, duration: .5, ease: "back.out(3)", scrollTrigger: st(".t5", "top 70%"), onComplete: () => locais.forEach((l) => l.classList.add("on")) });
+    gsap.from(".dist", { autoAlpha: 0, duration: .6, delay: .8, scrollTrigger: st(".t5", "top 70%") });
+    // 6: as aprovações marcam-se uma a uma
+    const ch = gsap.utils.toArray(".checks li");
+    ScrollTrigger.create({ ...st(".t6", "top 65%"), once: true, onEnter: () => ch.forEach((li, i) => gsap.delayedCall(.3 + i * .35, () => li.classList.add("ok"))) });
+    gsap.from(".remate > *", { autoAlpha: 0, y: 30, stagger: .12, duration: .8, scrollTrigger: st(".remate", "top 85%") });
+  });
+  mm.add("(prefers-reduced-motion: reduce)", () => {
+    document.querySelectorAll(".dia").forEach((d, i) => d.classList.add(i === 6 ? "ar" : "on"));
+    document.querySelectorAll(".checks li").forEach((li) => li.classList.add("ok"));
+  });
+});
+</script>
+</body>
+</html>

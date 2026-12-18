@@ -1,0 +1,18 @@
+/* Comum às 3 opções de Porquê a Altive (usa ../heros/base.css) */
+.marca{transition:color .35s}
+.topo-claro .marca{color:var(--linho)}
+.fim-ant{min-height:50svh;display:grid;place-items:center;align-content:center;text-align:center;gap:14px;padding:0 var(--g);background:var(--linho)}
+.fim-ant p{font:500 clamp(1.8rem,4.4vw,3.2rem)/1.08 var(--serifa)}
+.fim-ant p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.fim-ant small{font:400 .8rem/1 var(--texto);color:var(--suave)}
+#porque{background:var(--linho)}
+.cab-porque{max-width:1200px;margin:0 auto;padding:clamp(70px,10vw,120px) var(--g) clamp(40px,6vw,70px);display:grid;gap:18px}
+.cab-porque h2{font:500 clamp(2.6rem,7vw,6rem)/.98 var(--serifa);letter-spacing:-.025em}
+.cab-porque h2 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.cab-porque p{max-width:48ch;color:var(--suave)}
+.cta-porque{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 10px 0 26px;border-radius:99px;font:500 1rem/1 var(--texto);text-decoration:none;background:var(--cafe);color:var(--linho)}
+.cta-porque span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--oliva);color:var(--linho);transition:transform .4s}
+.cta-porque:hover span{transform:translateX(4px)}
+.depois{min-height:45svh;display:grid;place-items:center;text-align:center;padding:80px var(--g);background:var(--areia)}
+.depois p{font:500 clamp(1.6rem,3.6vw,2.6rem)/1.1 var(--serifa)}
+.depois small{display:block;margin-top:12px;font:400 .85rem/1.4 var(--texto);color:var(--suave)}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Porquê a Altive · Opção 1: Os pontos juntam-se | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="porque.css">
+<style>
+  .palco{background:var(--cafe);color:var(--linho)}
+  .palco-in{position:relative;height:100svh;display:grid;grid-template-rows:auto 1fr;gap:10px;padding:90px var(--g) 30px;overflow:hidden}
+  .textos{position:relative;min-height:9.5rem;max-width:560px}
+  .fase{position:absolute;inset:0 0 auto 0;display:grid;gap:10px}
+  .fase .rot{font:500 .75rem/1 var(--texto);letter-spacing:.12em;text-transform:uppercase;color:var(--oliva-claro)}
+  .fase h3{font:500 clamp(2rem,5vw,3.6rem)/1.02 var(--serifa);letter-spacing:-.02em}
+  .fase h3 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+  .fase p{color:var(--cafe-texto);max-width:42ch}
+  .cena{position:relative;width:100%;height:100%;min-height:300px}
+  .cena svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .fio{fill:none;stroke:rgba(244,238,230,.35);stroke-width:1.2;stroke-dasharray:4 6}
+  .no{position:absolute;left:0;top:0;display:grid;justify-items:center;gap:10px;will-change:transform}
+  .no i{display:block;width:26px;height:26px;border-radius:50%;background:var(--linho)}
+  .no span{font:500 .85rem/1 var(--texto);color:var(--cafe-texto);white-space:nowrap}
+  .no small{font:400 .72rem/1 var(--texto);color:rgba(230,220,208,.6);margin-top:-4px}
+  .logo-final{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:400 clamp(3.6rem,13vw,9rem)/1 var(--logo);color:var(--linho);display:flex;align-items:baseline;white-space:nowrap}
+  .logo-final .ponto-f{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:var(--oliva-claro);margin-left:.04em}
+  /* Razões */
+  .razoes{max-width:1200px;margin:0 auto;padding:clamp(70px,9vw,120px) var(--g) clamp(60px,8vw,100px);display:grid;gap:0;list-style:none;counter-reset:r}
+  .razao{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;padding:28px 0;border-top:1px solid rgba(67,45,37,.14);align-items:baseline}
+  .razao:last-child{border-bottom:1px solid rgba(67,45,37,.14)}
+  .razao .pt{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--cafe);transform:translateY(-3px);transition:background .5s,border-color .5s}
+  .razao.on .pt{background:var(--oliva);border-color:var(--oliva)}
+  .razao h3{font:500 clamp(1.7rem,3.4vw,2.6rem)/1.05 var(--serifa);letter-spacing:-.015em}
+  .razao p{grid-column:2;color:var(--suave);max-width:52ch}
+  @media (min-width:900px){
+    .palco-in{grid-template-columns:minmax(320px,1fr) 1.3fr;grid-template-rows:1fr;align-items:center;padding:100px 6vw 40px}
+    .razao{grid-template-columns:auto 1fr 1.1fr;column-gap:30px}.razao p{grid-column:3}
+  }
+  .remate{text-align:center;padding:0 var(--g) clamp(80px,10vw,130px);display:grid;gap:22px;justify-items:center}
+  .remate p{font:500 clamp(1.7rem,4vw,3rem)/1.1 var(--serifa)}
+  .remate p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+  @media (prefers-reduced-motion:reduce){
+    .palco-in{height:auto;display:grid;gap:40px}.cena{display:none}
+    .textos{min-height:0;display:grid;gap:36px}.fase{position:static}
+  }
+</style>
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a>
+  <nav class="opcoes" aria-label="Opções da secção Porquê a Altive"><a href="1-pontos.html" aria-current="page">1</a><a href="2-mosaico.html">2</a><a href="3-carta.html">3</a></nav>
+</header>
+<main>
+  <section class="fim-ant" aria-label="Fim de Planos">
+    <p>Preços claros, <em>sem surpresas.</em></p><small>fim de Planos · role para Porquê a Altive</small>
+  </section>
+  <section id="porque" aria-labelledby="t-porque">
+    <div class="cab-porque">
+      <h2 id="t-porque">Porquê <em>a Altive?</em></h2>
+      <p>Porque o seu negócio não precisa de mais um fornecedor. Precisa de alguém que ligue os pontos.</p>
+    </div>
+    <div class="palco" data-escuro>
+      <div class="palco-in">
+        <div class="textos">
+          <div class="fase f1"><span class="rot">Sem a Altive</span><h3>Quatro fornecedores, <em>quatro conversas.</em></h3><p>Um faz o logótipo, outro o site, outro as redes, outro os anúncios. Cada um puxa para o seu lado e ninguém vê o todo.</p></div>
+          <div class="fase f2"><span class="rot">Com a Altive</span><h3>Uma equipa, <em>um só plano.</em></h3><p>Marca, redes, anúncios e site pensados juntos, pelas mesmas pessoas, a puxar para o mesmo objetivo: mais clientes para si.</p></div>
+        </div>
+        <div class="cena" aria-hidden="true">
+          <svg><path class="fio"/><path class="fio"/><path class="fio"/><path class="fio"/><path class="fio"/><path class="fio"/></svg>
+          <div class="no" data-k="0"><i></i><span>Marca</span><small>fornecedor 1</small></div>
+          <div class="no" data-k="1"><i></i><span>Redes sociais</span><small>fornecedor 2</small></div>
+          <div class="no" data-k="2"><i></i><span>Anúncios</span><small>fornecedor 3</small></div>
+          <div class="no" data-k="3"><i></i><span>Site</span><small>fornecedor 4</small></div>
+          <div class="logo-final"><span class="letras">altive</span><i class="ponto-f"></i></div>
+        </div>
+      </div>
+    </div>
+    <ol class="razoes">
+      <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Tudo num só lugar</h3><p>Marca, redes, anúncios e site feitos pela mesma equipa. Nada se perde entre fornecedores.</p></li>
+      <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Fala com quem faz</h3><p>Sem intermediários. Fala diretamente com o José e a Maíla, pelo WhatsApp.</p></li>
+      <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Site em 7 dias</h3><p>Os planos Essencial e Completo ficam prontos em 7 dias. O Premium, em 14.</p></li>
+      <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Preço à vista</h3><p>Todos os preços estão publicados, desde 390 €. E pode começar o site sem entrada.</p></li>
+      <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Perto de si</h3><p>Reuniões presenciais em Almada, Seixal, Lisboa e Setúbal. No resto do país, tratamos de tudo à distância.</p></li>
+      <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Nada avança sem si</h3><p>Vê e aprova cada etapa antes de seguirmos para a próxima.</p></li>
+    </ol>
+    <div class="remate"><p>Estamos a começar. <em>Por isso, cada cliente conta.</em></p><a class="cta-porque" href="https://wa.me/351962192733?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Altive%20e%20quero%20saber%20mais.">Falar connosco <span aria-hidden="true">→</span></a></div>
+  </section>
+  <section class="depois"><div><p>A seguir: Perguntas frequentes</p><small>Secção 8 · em construção</small></div></section>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script src="../vendor/ScrollTrigger.min.js"></script>
+<script src="../vendor/SplitText.min.js"></script>
+<script>
+document.fonts.ready.then(() => {
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+  ScrollTrigger.config({ ignoreMobileResize: true });
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    const t = SplitText.create(".cab-porque h2", { type: "words", mask: "words" });
+    gsap.from(t.words, { yPercent: 110, stagger: 0.08, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: ".cab-porque", start: "top 75%" } });
+    gsap.from(".cab-porque p", { autoAlpha: 0, y: 24, duration: 0.8, scrollTrigger: { trigger: ".cab-porque", start: "top 70%" } });
+
+    // Assinatura: quatro pontos soltos (quatro fornecedores) juntam-se no ponto do logótipo
+    const cena = document.querySelector(".cena"), nos = gsap.utils.toArray(".no"), fios = gsap.utils.toArray(".fio");
+    const pos = [[.18, .22], [.8, .16], [.14, .78], [.84, .74]];
+    let W, H;
+    const medir = () => { W = cena.clientWidth; H = cena.clientHeight; };
+    const fio = (a, b) => { const r = (n) => { const m = gsap.getProperty(n, "x") + 13, k = gsap.getProperty(n, "y") + 13; return [m, k]; };
+      const [x1, y1] = r(a), [x2, y2] = r(b), cx = (x1 + x2) / 2 + (y2 - y1) * .25, cy = (y1 + y2) / 2 - (x2 - x1) * .25; return `M${x1},${y1} Q${cx},${cy} ${x2},${y2}`; };
+    const pares = [[0, 1], [1, 3], [3, 2], [2, 0], [0, 3], [1, 2]];
+    const ligar = () => pares.forEach(([a, b], i) => fios[i].setAttribute("d", fio(nos[a], nos[b])));
+    const logo = document.querySelector(".logo-final"), letras = logo.querySelector(".letras"), pf = logo.querySelector(".ponto-f");
+    const alvo = () => { const rc = cena.getBoundingClientRect(), rp = pf.getBoundingClientRect(); return [rp.left - rc.left + rp.width / 2 - 13, rp.top - rc.top + rp.height / 2 - 13]; };
+    medir();
+    gsap.set(nos, { x: (i) => pos[i][0] * W - 13, y: (i) => pos[i][1] * H - 13 });
+    gsap.set(".f2", { autoAlpha: 0, y: 30 }); gsap.set(letras, { autoAlpha: 0, x: -20 }); gsap.set(pf, { autoAlpha: 0 });
+    ligar();
+    // Deriva lenta dos pontos soltos (a desordem)
+    const deriva = nos.map((n, i) => gsap.to(n, { x: "+=" + (i % 2 ? -14 : 14), y: "+=" + (i < 2 ? 10 : -10), duration: 2.4 + i * .3, ease: "sine.inOut", yoyo: true, repeat: -1, onUpdate: ligar }));
+    const tl = gsap.timeline({ scrollTrigger: { trigger: ".palco", start: "top top", end: "+=180%", scrub: 0.8, pin: ".palco-in", invalidateOnRefresh: true,
+      onEnter: () => deriva.forEach((d) => d.pause()), onLeaveBack: () => deriva.forEach((d) => d.resume()),
+      onRefresh: () => { medir(); } } });
+    tl.to(fios, { autoAlpha: 0, duration: .5 }, 0.3)
+      .to(".no span, .no small", { autoAlpha: 0, duration: .3 }, 0.3)
+      .to(nos, { x: () => alvo()[0], y: () => alvo()[1], scale: .55, duration: 1, ease: "power3.inOut", stagger: .06, onUpdate: ligar }, 0.4)
+      .to(".f1", { autoAlpha: 0, y: -30, duration: .4 }, 0.9)
+      .to(".f2", { autoAlpha: 1, y: 0, duration: .5 }, 1.2)
+      .set(pf, { autoAlpha: 1 }, 1.55).to(nos, { autoAlpha: 0, duration: .05 }, 1.55)
+      .to(letras, { autoAlpha: 1, x: 0, duration: .6, ease: "power3.out" }, 1.6)
+      .fromTo(pf, { scale: 1.6 }, { scale: 1, duration: .5, ease: "back.out(3)" }, 1.6)
+      .to({}, { duration: .4 });
+
+    // Razões: cada ponto acende-se quando a linha chega
+    gsap.utils.toArray(".razao").forEach((r) => {
+      gsap.from(r.querySelectorAll("h3,p"), { autoAlpha: 0, y: 26, stagger: .08, duration: .8, ease: "power3.out", scrollTrigger: { trigger: r, start: "top 85%" } });
+      ScrollTrigger.create({ trigger: r, start: "top 70%", onEnter: () => r.classList.add("on"), onLeaveBack: () => r.classList.remove("on") });
+    });
+    gsap.from(".remate > *", { autoAlpha: 0, y: 30, stagger: .12, duration: .8, scrollTrigger: { trigger: ".remate", start: "top 85%" } });
+  });
+  mm.add("(prefers-reduced-motion: reduce)", () => document.querySelectorAll(".razao").forEach((r) => r.classList.add("on")));
+  // Logo claro enquanto o fundo café está atrás do topo (termina onde começam as razões, já depois do pin)
+  ScrollTrigger.create({ trigger: ".palco", start: "top 40px", endTrigger: ".razoes", end: "top 40px", onToggle: (s) => document.body.classList.toggle("topo-claro", s.isActive) });
+});
+</script>
+</body>
+</html>
