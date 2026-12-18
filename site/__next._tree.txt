@@ -3,6 +3,6 @@
 :HL["/altive-previa/site/_next/static/media/jost_latin_300_normal-s.p.1f_kw3qyzn4uj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/altive-previa/site/_next/static/media/jost_latin_400_normal-s.p.00hx68i_vv8sq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/altive-previa/site/_next/static/media/jost_latin_500_normal-s.p.150mmae14607u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/altive-previa/site/_next/static/chunks/3gl57rw3egh7v.css","style"]
+:HL["/altive-previa/site/_next/static/chunks/3f151q2vqe_lj.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"Fc_2s0QI3pAcvWFoCt89F","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WAlmkX9ev0csvt6o9k3WX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
