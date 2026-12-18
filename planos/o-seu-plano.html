@@ -63,7 +63,7 @@ main.op{max-width:1100px;margin:0 auto;padding:clamp(100px,12vw,140px) var(--g) 
       <p class="r-tit">Total</p>
       <div class="r-tot"><div><span>Pagamento único</span><strong id="t-unico">0&nbsp;€</strong></div><div><span>Por mês</span><strong id="t-mes">0&nbsp;€</strong></div></div>
       <div class="r-nota"><p>Com site, a manutenção (25 €/mês) já está somada.</p><p>Anúncios: o investimento é pago à parte, diretamente à Meta.</p><p>Arranque em 2027: 20 % de desconto para os primeiros 5 clientes.</p><p>Prévia: IVA a confirmar.</p></div>
-      <a class="btn-plano r-cta" href="https://wa.me/"><span class="pt" aria-hidden="true"></span>Enviar pelo WhatsApp</a>
+      <a class="btn-plano r-cta" href="https://wa.me/351962192733"><span class="pt" aria-hidden="true"></span>Enviar pelo WhatsApp</a>
     </aside>
   </div>
 </main>
@@ -99,7 +99,7 @@ const desenhar = (animar) => {
   if (animar && !reduz) gsap.from(linhasEl.children, { autoAlpha: 0, y: 30, stagger: .08, duration: .7, ease: "power3.out" });
   gsap.to(atual, { u, m, duration: reduz ? 0 : .8, ease: "power2.out", onUpdate: () => { tU.textContent = eur(atual.u); tM.textContent = eur(atual.m); } });
   cta.setAttribute("aria-disabled", !linhas.length);
-  cta.href = "https://wa.me/?text=" + encodeURIComponent("Olá! Montei este plano no site da Altive:\n" + msg.join("\n") + "\n\nTotal: " + [u ? eur(u) + " de pagamento único" : "", m ? eur(m) + "/mês" : ""].filter(Boolean).join(" e ") + ".\nPodem falar comigo?");
+  cta.href = "https://wa.me/351962192733?text=" + encodeURIComponent("Olá! Montei este plano no site da Altive:\n" + msg.join("\n") + "\n\nTotal: " + [u ? eur(u) + " de pagamento único" : "", m ? eur(m) + "/mês" : ""].filter(Boolean).join(" e ") + ".\nPodem falar comigo?");
 };
 document.fonts.ready.then(() => {
   desenhar(true);

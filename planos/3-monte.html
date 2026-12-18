@@ -69,7 +69,7 @@
       <ul class="r-lista"><li class="vazio">Escolha ao lado o que precisa.</li></ul>
       <div class="r-tot"><div><span>Pagamento único</span><strong id="t-unico">0&nbsp;€</strong></div><div><span>Por mês</span><strong id="t-mes">0&nbsp;€</strong></div></div>
       <p class="r-nota">Com site, a manutenção (25 €/mês) já está somada. Anúncios: o investimento é pago à parte à Meta.</p>
-      <a class="btn-plano r-cta" href="https://wa.me/"><span class="pt" aria-hidden="true"></span>Enviar este plano no WhatsApp</a>
+      <a class="btn-plano r-cta" href="https://wa.me/351962192733"><span class="pt" aria-hidden="true"></span>Enviar este plano no WhatsApp</a>
     </aside>
   </div>
   <a class="barra-mob" href="#resumo" aria-hidden="true" tabindex="-1"><span><b id="b-unico">0&nbsp;€</b> único</span><span><b id="b-mes">0&nbsp;€</b>/mês</span><span class="ver">Ver plano</span></a>
@@ -112,7 +112,7 @@ document.fonts.ready.then(() => {
     if (!reduz) gsap.from(lista.children, { autoAlpha: 0, x: 12, stagger: 0.04, duration: 0.35 });
     gsap.to(atual, { u, m, duration: reduz ? 0 : 0.7, ease: "power2.out", onUpdate: () => { tU.textContent = bU.textContent = eur(atual.u); tM.textContent = bM.textContent = eur(atual.m); } });
     const txt = "Olá! Montei este plano no site da Altive:\n" + (linhas.length ? linhas.map(([a, b]) => "• " + a + ": " + b).join("\n") : "• Ainda não escolhi, quero ajuda") + "\nPodem falar comigo?";
-    cta.href = "https://wa.me/?text=" + encodeURIComponent(txt);
+    cta.href = "https://wa.me/351962192733?text=" + encodeURIComponent(txt);
   };
   form.addEventListener("change", atualizar); semEnt.addEventListener("change", atualizar); atualizar();
   mm.add("(prefers-reduced-motion: no-preference)", () => {
