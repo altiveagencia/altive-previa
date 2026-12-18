@@ -38,6 +38,23 @@
     .palco-in{grid-template-columns:minmax(320px,1fr) 1.3fr;grid-template-rows:1fr;align-items:center;padding:100px 6vw 40px}
     .razao{grid-template-columns:auto 1fr 1.1fr;column-gap:30px}.razao p{grid-column:3}
   }
+  /* Quem faz: fotos reais da equipa */
+  .equipa{max-width:1200px;margin:0 auto;padding:0 var(--g) clamp(70px,9vw,120px);display:grid;gap:clamp(30px,4vw,50px)}
+  .eq-cab{display:grid;gap:12px;max-width:620px}
+  .eq-cab h3{font:500 clamp(2.2rem,5vw,4rem)/1 var(--serifa);letter-spacing:-.02em}
+  .eq-cab h3 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+  .eq-cab p{color:var(--suave)}
+  .pessoas{display:grid;gap:18px;grid-template-columns:1fr 1fr}
+  .pessoa{display:grid;gap:14px}
+  .pessoa:nth-child(2){margin-top:clamp(30px,8vw,110px)}
+  .moldura{position:relative;overflow:hidden;border-radius:24px;aspect-ratio:4/5;background:var(--areia)}
+  .moldura img{width:100%;height:118%;object-fit:cover;will-change:transform}
+  .pessoa h4{font:500 clamp(1.5rem,3vw,2.2rem)/1 var(--serifa)}
+  .pessoa p{color:var(--suave);font-size:.95rem;margin-top:6px}
+  .pessoa .papel{display:inline-flex;align-items:center;gap:8px;font:500 .72rem/1 var(--texto);letter-spacing:.1em;text-transform:uppercase;color:var(--oliva-texto);margin-top:10px}
+  .pessoa .papel::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--oliva)}
+  @media (min-width:900px){.equipa{grid-template-columns:1fr 1.5fr;align-items:center;gap:6vw}.pessoas{gap:28px}}
+  @media (max-width:420px){.pessoa p{display:none}}
   .remate{text-align:center;padding:0 var(--g) clamp(80px,10vw,130px);display:grid;gap:22px;justify-items:center}
   .remate p{font:500 clamp(1.7rem,4vw,3rem)/1.1 var(--serifa)}
   .remate p em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
@@ -85,9 +102,16 @@
       <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Perto de si</h3><p>Reuniões presenciais em Almada, Seixal, Lisboa e Setúbal. No resto do país, tratamos de tudo à distância.</p></li>
       <li class="razao"><i class="pt" aria-hidden="true"></i><h3>Nada avança sem si</h3><p>Vê e aprova cada etapa antes de seguirmos para a próxima.</p></li>
     </ol>
+    <div class="equipa" aria-labelledby="t-equipa">
+      <div class="eq-cab"><h3 id="t-equipa">Quem faz, <em>fala consigo.</em></h3><p>Somos o José e a Maíla. Não há intermediários: quem atende o seu WhatsApp é quem desenha o seu site, cria os seus conteúdos e gere os seus anúncios.</p></div>
+      <div class="pessoas">
+        <figure class="pessoa"><div class="moldura"><img src="../assets/equipa/jose-480.webp" srcset="../assets/equipa/jose-480.webp 480w, ../assets/equipa/jose-800.webp 800w" sizes="(min-width:900px) 28vw, 45vw" width="480" height="600" alt="José Haroldo, de t-shirt preta e óculos, sentado à mesa de braços cruzados" loading="lazy" decoding="async"></div><figcaption><h4>José Haroldo</h4><span class="papel">Sites e anúncios</span><p>Trata da parte técnica para não ter de pensar nisso.</p></figcaption></figure>
+        <figure class="pessoa"><div class="moldura"><img src="../assets/equipa/maila-480.webp" srcset="../assets/equipa/maila-480.webp 480w, ../assets/equipa/maila-800.webp 800w" sizes="(min-width:900px) 28vw, 45vw" width="480" height="600" alt="Maíla Barros, de vestido creme, a segurar um tablet" loading="lazy" decoding="async"></div><figcaption><h4>Maíla Barros</h4><span class="papel">Redes sociais e conteúdo</span><p>Dá voz e imagem ao seu negócio nas redes.</p></figcaption></figure>
+      </div>
+    </div>
     <div class="remate"><p>Estamos a começar. <em>Por isso, cada cliente conta.</em></p><a class="cta-porque" href="https://wa.me/351962192733?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Altive%20e%20quero%20saber%20mais.">Falar connosco <span aria-hidden="true">→</span></a></div>
   </section>
-  <section class="depois"><div><p>A seguir: Perguntas frequentes</p><small>Secção 8 · em construção</small></div></section>
+  <section class="depois"><div><p>A seguir: <a href="../faq/index.html">Perguntas frequentes</a></p><small>Secção 8 · 3 opções</small></div></section>
 </main>
 <script src="../vendor/gsap.min.js"></script>
 <script src="../vendor/ScrollTrigger.min.js"></script>
@@ -137,6 +161,13 @@ document.fonts.ready.then(() => {
       gsap.from(r.querySelectorAll("h3,p"), { autoAlpha: 0, y: 26, stagger: .08, duration: .8, ease: "power3.out", scrollTrigger: { trigger: r, start: "top 85%" } });
       ScrollTrigger.create({ trigger: r, start: "top 70%", onEnter: () => r.classList.add("on"), onLeaveBack: () => r.classList.remove("on") });
     });
+    // Equipa: as fotos abrem-se como uma cortina e deslizam devagar dentro da moldura
+    gsap.utils.toArray(".pessoa").forEach((p, i) => {
+      gsap.fromTo(p.querySelector(".moldura"), { clipPath: "inset(100% 0% 0% 0% round 24px)" }, { clipPath: "inset(0% 0% 0% 0% round 24px)", duration: 1.3, delay: i * .15, ease: "power4.inOut", scrollTrigger: { trigger: ".pessoas", start: "top 80%" } });
+      gsap.fromTo(p.querySelector("img"), { yPercent: -12 }, { yPercent: 0, ease: "none", scrollTrigger: { trigger: p, start: "top bottom", end: "bottom top", scrub: true } });
+      gsap.from(p.querySelectorAll("figcaption > *"), { autoAlpha: 0, y: 20, stagger: .08, duration: .7, delay: .6 + i * .15, scrollTrigger: { trigger: ".pessoas", start: "top 80%" } });
+    });
+    gsap.from(".eq-cab > *", { autoAlpha: 0, y: 28, stagger: .1, duration: .8, ease: "power3.out", scrollTrigger: { trigger: ".equipa", start: "top 80%" } });
     gsap.from(".remate > *", { autoAlpha: 0, y: 30, stagger: .12, duration: .8, scrollTrigger: { trigger: ".remate", start: "top 85%" } });
   });
   mm.add("(prefers-reduced-motion: reduce)", () => document.querySelectorAll(".razao").forEach((r) => r.classList.add("on")));
