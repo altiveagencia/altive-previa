@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Altive · 3 opções de letra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,50;1,9..144,300..600,50&family=Manrope:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Belleza";src:url(../fonts/belleza-latin-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Jost";src:url(../fonts/jost-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+
+:root{--linho:#F4EEE6;--cafe:#432D25;--areia:#E3D8C9;--oliva:#777D59;--oliva-fundo:#646A48;--oliva-claro:#B9BE97;--suave:#6f5a50;--g:clamp(20px,5vw,64px)}
+/* Opção 0 — a atual */
+body[data-o="0"]{--t:"Cormorant Garamond",serif;--tx:"Jost",sans-serif;--tw:500;--tem:400;--tls:-.02em;--tsz:1;--txw:300;--rotw:500}
+/* Opção 1 — Editorial quente */
+body[data-o="1"]{--t:"Fraunces",serif;--tx:"Manrope",sans-serif;--tw:400;--tem:300;--tls:-.02em;--tsz:1;--txw:400;--rotw:600}
+/* Opção 2 — Agência contemporânea */
+body[data-o="2"]{--t:"Instrument Serif",serif;--tx:"Inter Tight",sans-serif;--tw:400;--tem:400;--tls:-.015em;--tsz:1.04;--txw:400;--rotw:500}
+/* Opção 3 — Confiante e próxima */
+body[data-o="3"]{--t:"Bricolage Grotesque",sans-serif;--tx:"DM Sans",sans-serif;--tw:600;--tem:400;--tls:-.04em;--tsz:.82;--txw:400;--rotw:500}
+
+*{margin:0;box-sizing:border-box}
+body{font:var(--txw) 1.06rem/1.6 var(--tx);color:var(--cafe);background:var(--linho);padding-bottom:120px;-webkit-font-smoothing:antialiased}
+.t{font-family:var(--t);font-weight:var(--tw);letter-spacing:var(--tls);line-height:1;text-wrap:balance}
+.t em{font-style:italic;font-weight:var(--tem)}
+body[data-o="1"] .t{font-variation-settings:"SOFT" 50,"opsz" 120}
+body[data-o="3"] .t em{font-style:normal;font-weight:400}
+.rot{font:var(--rotw) .74rem/1.2 var(--tx);letter-spacing:.14em;text-transform:uppercase;color:var(--oliva)}
+.cta{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 10px 0 26px;border-radius:99px;font:500 1rem/1 var(--tx);text-decoration:none;background:var(--cafe);color:var(--linho)}
+.cta span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--oliva);color:var(--linho)}
+section{padding:clamp(70px,10vw,120px) var(--g)}
+.in{max-width:1100px;margin:0 auto}
+
+/* Explicação da opção */
+.info{position:sticky;top:0;z-index:5;background:rgba(244,238,230,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(67,45,37,.12);padding:14px var(--g)}
+.info .in{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.info b{font:600 1rem/1.3 system-ui,sans-serif}
+.info span{font:400 .85rem/1.4 system-ui,sans-serif;color:var(--suave)}
+.logo{font:400 1.6rem/1 "Belleza",sans-serif;display:inline-flex;align-items:baseline;gap:1px;color:var(--linho)}
+.logo i{width:.2em;height:.2em;border-radius:50%;background:var(--oliva)}
+
+/* 1. Remate da abertura */
+.hero{background:var(--cafe);color:var(--linho);text-align:center;min-height:86svh;display:grid;align-content:center;justify-items:center;gap:22px;position:relative}
+.hero .logo{position:absolute;left:var(--g);top:24px}
+.hero h1{font-size:calc(clamp(2.3rem,7.6vw,6.2rem) * var(--tsz));max-width:16ch}
+.hero h1 em{color:var(--oliva-claro);display:block}
+.hero p{max-width:40ch;color:#e9dfd3}
+.hero .cta{background:var(--linho);color:var(--cafe)}
+
+/* 2. Serviços */
+.serv h2{font-size:calc(clamp(2.4rem,7vw,5.6rem) * var(--tsz));margin:14px 0 18px}
+.serv h2 em{color:var(--oliva)}
+.serv .lead{max-width:48ch;color:var(--suave)}
+.cartoes{display:grid;gap:14px;margin-top:40px}
+@media(min-width:800px){.cartoes{grid-template-columns:1fr 1fr}}
+.cartao{border-radius:22px;padding:30px;display:grid;gap:12px;min-height:260px;align-content:end}
+.cartao.c1{background:var(--cafe);color:var(--linho)}
+.cartao.c2{background:#8A5D3D;color:var(--linho)}
+.cartao .verbo{font-size:calc(clamp(2.6rem,6vw,4rem) * var(--tsz))}
+.cartao .verbo em{color:#F1DCC6}
+.cartao p{color:#efe6db;max-width:36ch}
+
+/* 3. Processo */
+.proc{background:var(--oliva-fundo);color:var(--linho)}
+.proc h2{font-size:calc(clamp(2.2rem,6vw,4.6rem) * var(--tsz));margin-bottom:40px}
+.proc h2 em{color:#e4e6cf}
+.passos{display:grid;gap:30px}
+@media(min-width:800px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passo .n{font-size:calc(4.2rem * var(--tsz));color:#d7dabf;display:block;margin-bottom:10px;font-variant-numeric:lining-nums}
+.passo h3{font-size:calc(1.9rem * var(--tsz));margin-bottom:8px}
+.passo p{color:#eef0e1;font-size:.98rem}
+.proc .rot{color:#e4e6cf}
+
+/* 4. Avaliação e conversa */
+.voz{background:var(--areia)}
+.voz .in{display:grid;gap:50px}
+@media(min-width:900px){.voz .in{grid-template-columns:1.1fr .9fr;align-items:center}}
+blockquote .t{font-size:calc(clamp(1.8rem,4.4vw,3rem) * var(--tsz));line-height:1.12}
+blockquote footer{margin-top:16px;font-size:.9rem;color:var(--suave)}
+.chat{display:grid;gap:10px;background:var(--linho);border-radius:22px;padding:22px}
+.bolha{max-width:85%;padding:12px 16px;border-radius:18px;font-size:.95rem;line-height:1.45}
+.bolha.eu{justify-self:end;background:var(--cafe);color:var(--linho);border-bottom-right-radius:6px}
+.bolha.nos{background:#fff;border-bottom-left-radius:6px}
+.bolha small{display:block;font-size:.72rem;opacity:.7;margin-bottom:2px}
+
+/* 5. Números e letra pequena */
+.fim{text-align:center}
+.fim h2{font-size:calc(clamp(2.2rem,6vw,4.4rem) * var(--tsz));margin:14px 0 18px}
+.fim h2 em{color:var(--oliva)}
+.preco{display:flex;justify-content:center;gap:40px;margin:30px 0;flex-wrap:wrap}
+.preco div{display:grid;gap:4px}
+.preco .t{font-size:calc(3.4rem * var(--tsz));font-variant-numeric:lining-nums}
+.preco small{font-size:.8rem;color:var(--suave)}
+.miudo{font-size:.82rem;color:var(--suave);max-width:52ch;margin:0 auto 26px}
+
+/* Seletor */
+.sel{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:10;display:flex;gap:6px;padding:6px;border-radius:99px;background:rgba(36,25,20,.92);backdrop-filter:blur(10px);box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.sel button{border:0;border-radius:99px;min-height:46px;padding:0 16px;background:transparent;color:#e9dfd3;font:500 .9rem/1 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.sel button[aria-pressed="true"]{background:var(--linho);color:var(--cafe)}
+@media(max-width:420px){.sel button{padding:0 12px;font-size:.84rem}}
+</style>
+</head>
+<body data-o="0">
+
+<div class="info"><div class="in"><b id="nome"></b><span id="desc"></span></div></div>
+
+<section class="hero">
+  <span class="logo">altive<i></i></span>
+  <h1 class="t">Marca, redes, anúncios e site. <em>Pensados juntos, para vender.</em></h1>
+  <p>Uma equipa e uma estratégia, do primeiro post ao cliente que chega até si.</p>
+  <a class="cta" href="#">Quero ser visto <span>→</span></a>
+</section>
+
+<section class="serv"><div class="in">
+  <p class="rot">Serviços</p>
+  <h2 class="t">Quatro frentes. <em>Uma só estratégia.</em></h2>
+  <p class="lead">Pode contratar um serviço ou juntar vários. Em qualquer caso, tudo trabalha para o mesmo objetivo: trazer-lhe clientes.</p>
+  <div class="cartoes">
+    <article class="cartao c1"><p class="rot" style="color:#d7dabf">Sites</p><p class="verbo t"><em>Converte.</em></p><p>Sites rápidos e bonitos, pensados primeiro para o telemóvel e feitos para trazer contactos.</p></article>
+    <article class="cartao c2"><p class="rot" style="color:#F1DCC6">Redes sociais</p><p class="verbo t"><em>Envolve.</em></p><p>Tratamos das suas redes do princípio ao fim, para que possa concentrar-se no que faz melhor.</p></article>
+  </div>
+</div></section>
+
+<section class="proc"><div class="in">
+  <p class="rot">Como trabalhamos</p>
+  <h2 class="t">Um só plano, <em>em cinco passos.</em></h2>
+  <div class="passos">
+    <div class="passo"><span class="n t">01</span><h3 class="t">Conversa</h3><p>Ouvimos o seu negócio, os seus clientes e o que já tentou.</p></div>
+    <div class="passo"><span class="n t">02</span><h3 class="t">Proposta</h3><p>Uma proposta clara, com o que fazemos, os prazos e o preço.</p></div>
+    <div class="passo"><span class="n t">03</span><h3 class="t">Estratégia</h3><p>Definimos o que fazer primeiro, para quem e com que objetivo.</p></div>
+  </div>
+</div></section>
+
+<section class="voz"><div class="in">
+  <blockquote><p class="t">“Finalmente uma agência que responde no próprio dia e explica tudo sem complicar.”</p><footer>Texto de exemplo · Restaurante · Almada</footer></blockquote>
+  <div class="chat">
+    <div class="bolha eu">Quanto tempo demora a fazer o meu site?</div>
+    <div class="bolha nos"><small>Maylla · Altive</small>Os planos Essencial e Completo ficam prontos em 7 dias, depois de termos os textos e as fotos do seu negócio.</div>
+  </div>
+</div></section>
+
+<section class="fim"><div class="in">
+  <p class="rot">Fale connosco</p>
+  <h2 class="t">Tem outra pergunta? <em>Responde-lhe quem faz.</em></h2>
+  <div class="preco"><div><span class="t">2021</span><small>a trabalhar desde</small></div><div><span class="t">7 dias</span><small>para um site Essencial</small></div><div><span class="t">5</span><small>sites no portefólio</small></div></div>
+  <p class="miudo">Letra pequena: notas legais, legendas e etiquetas também mudam com a fonte do texto. Almada · Seixal · Lisboa · Setúbal.</p>
+  <a class="cta" href="#">Falar no WhatsApp <span>→</span></a>
+</div></section>
+
+<nav class="sel" aria-label="Escolher a letra">
+  <button type="button" data-o="0" aria-pressed="true">Atual</button>
+  <button type="button" data-o="1" aria-pressed="false">1 · Editorial</button>
+  <button type="button" data-o="2" aria-pressed="false">2 · Agência</button>
+  <button type="button" data-o="3" aria-pressed="false">3 · Confiante</button>
+</nav>
+
+<script>
+const OP = {
+  0: ["Atual · Cormorant Garamond + Jost", "Clássica e delicada. Muito elegante em tamanho grande, mas fina e um pouco frágil nos tamanhos médios; lembra clínica de estética ou casamento."],
+  1: ["1 · Editorial quente · Fraunces + Manrope", "Serifa moderna com curvas suaves e mais corpo. Continua premium, mas mais calorosa, legível e com personalidade própria. A mais próxima do que já têm."],
+  2: ["2 · Agência contemporânea · Instrument Serif + Inter Tight", "A combinação mais vista nos sites premiados de estúdios criativos: serifa condensada e itálico marcante, texto moderno e direto."],
+  3: ["3 · Confiante e próxima · Bricolage Grotesque + DM Sans", "Sem serifa nos títulos, com carácter e peso. Fala de resultados e proximidade, menos luxo. Muda mais a cara da marca."],
+};
+const b = document.body, nome = document.getElementById("nome"), desc = document.getElementById("desc");
+const pôr = (o) => { b.dataset.o = o; nome.textContent = OP[o][0]; desc.textContent = OP[o][1];
+  document.querySelectorAll(".sel button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.o === o))); };
+document.querySelectorAll(".sel button").forEach((x) => x.addEventListener("click", () => pôr(x.dataset.o)));
+pôr(new URLSearchParams(location.search).get("o") || "0");
+</script>
+</body>
+</html>
