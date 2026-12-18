@@ -15,7 +15,25 @@
 .cab-bloco p{grid-column:2;color:var(--suave);margin-top:6px}
 .cab-bloco::after{content:"";grid-column:1/-1;height:1px;margin-top:20px;background:rgba(67,45,37,.15);transform-origin:left;transform:scaleX(var(--linha,1))}
 .cartao{will-change:transform}
-@media (min-width:900px){.palco-in{min-height:100svh;display:grid;align-content:center;padding:80px 0 40px}}</style>
+@media (min-width:900px){.palco-in{min-height:100svh;display:grid;align-content:center;padding:80px 0 40px}}
+.escolher.on{background:var(--oliva-fundo);border-color:var(--oliva-fundo);color:var(--linho)}
+.cartao.rec .escolher.on{background:var(--oliva-claro);border-color:var(--oliva-claro);color:var(--cafe)}
+.escolher.on .pt{background:var(--linho)}
+.cartao{transition:box-shadow .4s}
+.cartao.escolhido{box-shadow:0 0 0 2px var(--oliva),0 18px 40px rgba(67,45,37,.12)}
+.fecho{max-width:860px;margin:clamp(60px,8vw,100px) auto 0;padding:0 var(--g);text-align:center;display:grid;gap:14px;justify-items:center}
+.f-tit{font:500 clamp(2rem,4.6vw,3.4rem)/1.05 var(--serifa);letter-spacing:-.02em}
+.f-tit em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.f-txt{color:var(--suave);max-width:46ch}
+.f-acoes{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:center;margin-top:8px}
+.f-ver{padding:0 28px;background:var(--cafe);color:var(--linho)}
+.f-ajuda{font-size:.92rem;color:var(--suave)}
+.barra-plano{position:fixed;left:50%;bottom:16px;z-index:40;display:flex;align-items:center;gap:16px;width:max-content;max-width:calc(100% - 24px);padding:10px 10px 10px 20px;border-radius:99px;background:var(--cafe);color:var(--cafe-texto);font-size:.88rem;text-decoration:none;box-shadow:0 12px 34px rgba(67,45,37,.28);transform:translate(-50%,160%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.barra-plano.on{transform:translate(-50%,0)}
+.barra-plano b{font:400 1.1rem/1 var(--logo);color:var(--linho)}
+.bp-t{color:var(--linho);white-space:nowrap}
+.bp-ver{padding:11px 16px;border-radius:99px;background:var(--linho);color:var(--cafe);font-weight:500;white-space:nowrap}
+@media (max-width:420px){.bp-n{display:none}.barra-plano{gap:12px}}</style>
 </head>
 <body>
 <header class="topo">
@@ -29,70 +47,73 @@
   <section id="planos" aria-labelledby="t-planos">
     <div class="cab-planos">
       <h2 id="t-planos">Preços claros,<br><em>sem surpresas.</em></h2>
-      <p>Escolha só o que precisa, ou junte tudo. Em qualquer plano fala sempre connosco, diretamente.</p>
+      <p>Junte ao seu plano só o que precisa, ou tudo. No fim, envia-nos o plano pelo WhatsApp.</p>
     </div>
   <div class="bloco" data-grupo="sites">
-    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">01</span><h3 class="t-bloco">Sites</h3><p>Pagamento único. Pronto em 7 a 14 dias.</p></div><div class="grelha"><article class="cartao">
+    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">01</span><h3 class="t-bloco">Sites</h3><p>Pagamento único. Pronto em 7 a 14 dias.</p></div><div class="grelha"><article class="cartao" data-g="sites" data-p="Essencial">
   <h3>Essencial</h3><p class="para">Para quem precisa de existir no Google.</p>
   <p class="valor"><span class="num" data-v="390">390 €</span></p>
   <ul><li>1 página completa</li><li>WhatsApp, mapa e ficha do Google</li><li>Livro de Reclamações e RGPD</li><li>Pronto em 7 dias</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Essencial%20(Sites).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article>
-<article class="cartao rec">
+<article class="cartao rec" data-g="sites" data-p="Completo">
   <span class="selo">Recomendado</span><h3>Completo</h3><p class="para">Para a maioria dos negócios.</p>
   <p class="valor"><span class="num" data-v="690">690 €</span></p><p class="alt">ou 59 €/mês durante 12 meses, sem entrada</p>
   <ul><li>Até 5 páginas</li><li>Marcações online</li><li>SEO por serviço e por zona</li><li>Pronto em 7 dias</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Completo%20(Sites).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article>
-<article class="cartao">
+<article class="cartao" data-g="sites" data-p="Premium">
   <h3>Premium</h3><p class="para">Para clínicas e alojamento local.</p>
   <p class="valor"><span class="num" data-v="1190">1 190 €</span></p>
   <ul><li>Até 10 páginas, design exclusivo</li><li>Português e inglês</li><li>SEO por serviço, zona e conteúdos</li><li>Pronto em 14 dias</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Premium%20(Sites).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article></div><p class="extras"><strong>Manutenção 25 €/mês</strong>: alojamento, domínio .pt, cópias de segurança e até 30 minutos de alterações por mês.</p></div></div>
   </div>
   <div class="bloco" data-grupo="redes">
-    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">02</span><h3 class="t-bloco">Redes sociais</h3><p>Instagram e Facebook. Mensalidade.</p></div><div class="grelha"><article class="cartao">
+    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">02</span><h3 class="t-bloco">Redes sociais</h3><p>Instagram e Facebook. Mensalidade.</p></div><div class="grelha"><article class="cartao" data-g="redes" data-p="Presença">
   <h3>Presença</h3><p class="para">Para manter o perfil vivo e cuidado.</p>
   <p class="valor"><span class="num" data-v="190">190 €</span><small>/mês</small></p>
   <ul><li>8 publicações por mês</li><li>1 Reel por mês</li><li>Stories 3 vezes por semana</li><li>Calendário mensal aprovado por si</li><li>Relatório mensal simples</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Presen%C3%A7a%20(Redes%20sociais).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article>
-<article class="cartao rec">
+<article class="cartao rec" data-g="redes" data-p="Crescimento">
   <span class="selo">Recomendado</span><h3>Crescimento</h3><p class="para">Para ganhar seguidores e clientes.</p>
   <p class="valor"><span class="num" data-v="290">290 €</span><small>/mês</small></p>
   <ul><li>12 publicações por mês</li><li>4 Reels por mês</li><li>Stories 5 vezes por semana</li><li>Comentários e mensagens nos dias úteis</li><li>Relatório mensal</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Crescimento%20(Redes%20sociais).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article>
-<article class="cartao">
+<article class="cartao" data-g="redes" data-p="Destaque">
   <h3>Destaque</h3><p class="para">Para ser a referência na sua zona.</p>
   <p class="valor"><span class="num" data-v="450">450 €</span><small>/mês</small></p>
   <ul><li>20 publicações por mês</li><li>8 Reels por mês</li><li>Stories todos os dias</li><li>Comentários e mensagens todos os dias</li><li>Relatório e conversa mensal</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Destaque%20(Redes%20sociais).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article></div></div></div>
   </div>
   <div class="bloco" data-grupo="anuncios">
-    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">03</span><h3 class="t-bloco">Anúncios</h3><p>Instagram e Facebook (Meta Ads).</p></div><div class="grelha um"><article class="cartao rec">
+    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">03</span><h3 class="t-bloco">Anúncios</h3><p>Instagram e Facebook (Meta Ads).</p></div><div class="grelha um"><article class="cartao rec" data-g="anuncios" data-p="Meta Ads">
   <h3>Meta Ads</h3><p class="para">Para chegar a quem ainda não o conhece.</p>
   <p class="valor"><span class="num" data-v="190">190 €</span><small>/mês</small></p><p class="alt">Sem taxa de preparação</p>
   <ul><li>Até 2 campanhas ativas</li><li>4 anúncios novos por mês</li><li>Ajustes todas as semanas</li><li>Relatório mensal com custo por contacto</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Meta%20Ads%20(An%C3%BAncios).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article></div><p class="extras">O investimento em anúncios é pago à parte, diretamente à Meta. Recomendamos começar a partir de 5 €/dia.</p></div></div>
   </div>
   <div class="bloco" data-grupo="marca">
-    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">04</span><h3 class="t-bloco">Marca</h3><p>Pagamento único.</p></div><div class="grelha dois"><article class="cartao">
+    <div class="palco"><div class="palco-in"><div class="cab-bloco"><span class="idx">04</span><h3 class="t-bloco">Marca</h3><p>Pagamento único.</p></div><div class="grelha dois"><article class="cartao" data-g="marca" data-p="Logótipo">
   <h3>Logótipo</h3><p class="para">Para começar com uma marca própria.</p>
   <p class="valor"><small>desde</small><span class="num" data-v="290">290 €</span></p>
   <ul><li>2 propostas de logótipo</li><li>Paleta de cores</li><li>Tipografia</li><li>Ficheiros para impressão e digital</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Log%C3%B3tipo%20(Marca).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article>
-<article class="cartao rec">
+<article class="cartao rec" data-g="marca" data-p="Identidade">
   <span class="selo">Recomendado</span><h3>Identidade</h3><p class="para">Para uma marca coerente em todo o lado.</p>
   <p class="valor"><small>desde</small><span class="num" data-v="590">590 €</span></p>
   <ul><li>Tudo o que inclui o Logótipo</li><li>Manual de marca simples</li><li>Perfil e capa das redes sociais</li><li>Cartão de visita</li></ul>
-  <a class="btn-plano" href="https://wa.me/?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Identidade%20(Marca).%20Podem%20dizer-me%20mais%3F"><span class="pt" aria-hidden="true"></span>Quero este</a>
+  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
 </article></div><p class="extras"><strong>Rebranding</strong>: sob proposta, depois de uma primeira conversa.</p></div></div>
   </div>
+  <div class="fecho"><p class="f-tit">Já escolheu? <em>Veja o seu plano.</em></p><p class="f-txt">Junte o que precisa: site, redes, anúncios e marca. No fim, envia-nos tudo pelo WhatsApp e respondemos no mesmo dia.</p>
+    <div class="f-acoes"><a class="btn-plano f-ver" href="o-seu-plano.html"><span class="pt" aria-hidden="true"></span>Ver o meu plano</a><a class="f-ajuda" href="https://wa.me/?text=Ol%C3%A1!%20Ainda%20n%C3%A3o%20sei%20que%20plano%20escolher.%20Podem%20ajudar-me%3F">Não sabe o que escolher? Fale connosco</a></div></div>
+  <a class="barra-plano" href="o-seu-plano.html" aria-live="polite"><span class="bp-n"><b>0</b> no plano</span><span class="bp-t"></span><span class="bp-ver">Ver plano</span></a>
   <div class="lancamento"><div><p>Arranque em 2027: <em>20 % de desconto</em> para os primeiros 5 clientes.</p><small>Em troca, pedimos autorização para mostrar o trabalho e, se gostar, uma avaliação verdadeira no Google.</small></div></div>
 <p class="nota-iva">Prévia: IVA a confirmar. As condições completas seguem na proposta.</p>
   </section>
@@ -139,6 +160,39 @@ document.fonts.ready.then(() => {
   mm.add("(max-width: 899px) and (prefers-reduced-motion: no-preference)", () => {
     gsap.utils.toArray(".cartao").forEach((c, i) => gsap.from(c, { autoAlpha: 0, y: 70, rotate: i % 2 ? 3 : -3, duration: 0.9, ease: "power3.out", scrollTrigger: { trigger: c, start: "top 88%" } }));
   });
+  // Plano combinado: um plano por serviço, guardado na sessão e passado à página O seu plano
+  const D = [{"id":"sites","nome":"Sites","planos":[{"n":"Essencial","v":390,"un":"","desde":false,"itens":["1 página completa","WhatsApp, mapa e ficha do Google","Livro de Reclamações e RGPD","Pronto em 7 dias"]},{"n":"Completo","v":690,"un":"","desde":false,"itens":["Até 5 páginas","Marcações online","SEO por serviço e por zona","Pronto em 7 dias"]},{"n":"Premium","v":1190,"un":"","desde":false,"itens":["Até 10 páginas, design exclusivo","Português e inglês","SEO por serviço, zona e conteúdos","Pronto em 14 dias"]}]},{"id":"redes","nome":"Redes sociais","planos":[{"n":"Presença","v":190,"un":"/mês","desde":false,"itens":["8 publicações por mês","1 Reel por mês","Stories 3 vezes por semana","Calendário mensal aprovado por si","Relatório mensal simples"]},{"n":"Crescimento","v":290,"un":"/mês","desde":false,"itens":["12 publicações por mês","4 Reels por mês","Stories 5 vezes por semana","Comentários e mensagens nos dias úteis","Relatório mensal"]},{"n":"Destaque","v":450,"un":"/mês","desde":false,"itens":["20 publicações por mês","8 Reels por mês","Stories todos os dias","Comentários e mensagens todos os dias","Relatório e conversa mensal"]}]},{"id":"anuncios","nome":"Anúncios","planos":[{"n":"Meta Ads","v":190,"un":"/mês","desde":false,"itens":["Até 2 campanhas ativas","4 anúncios novos por mês","Ajustes todas as semanas","Relatório mensal com custo por contacto"]}]},{"id":"marca","nome":"Marca","planos":[{"n":"Logótipo","v":290,"un":"","desde":true,"itens":["2 propostas de logótipo","Paleta de cores","Tipografia","Ficheiros para impressão e digital"]},{"n":"Identidade","v":590,"un":"","desde":true,"itens":["Tudo o que inclui o Logótipo","Manual de marca simples","Perfil e capa das redes sociais","Cartão de visita"]}]}], chave = "altive-plano";
+  let plano = {}; try { plano = JSON.parse(sessionStorage.getItem(chave)) || {}; } catch (e) {}
+  const barra = document.querySelector(".barra-plano"), bpN = barra.querySelector(".bp-n b"), bpT = barra.querySelector(".bp-t");
+  const preco = (g, n) => D.find((x) => x.id === g).planos.find((p) => p.n === n);
+  const url = () => "o-seu-plano.html?" + new URLSearchParams(plano).toString();
+  const pintar = () => {
+    document.querySelectorAll(".cartao[data-g]").forEach((c) => {
+      const on = plano[c.dataset.g] === c.dataset.p, b = c.querySelector(".escolher");
+      c.classList.toggle("escolhido", on); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
+      b.querySelector(".lbl").textContent = on ? "No seu plano ✓" : "Juntar ao plano";
+    });
+    let u = 0, m = 0; const ks = Object.keys(plano);
+    ks.forEach((g) => { const p = preco(g, plano[g]); if (p.un) m += p.v; else u += p.v; });
+    if (plano.sites) m += 25;
+    bpN.textContent = ks.length;
+    bpT.textContent = [u ? eur(u) : "", m ? eur(m) + "/mês" : ""].filter(Boolean).join(" + ");
+    barra.classList.toggle("on", ks.length > 0);
+    barra.href = url(); document.querySelector(".f-ver").href = url();
+    sessionStorage.setItem(chave, JSON.stringify(plano));
+  };
+  document.querySelectorAll(".escolher").forEach((b) => b.addEventListener("click", () => {
+    const c = b.closest(".cartao"), g = c.dataset.g, n = c.dataset.p;
+    if (plano[g] === n) delete plano[g]; else plano[g] = n;
+    pintar();
+    if (plano[g] && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      gsap.fromTo(c, { scale: .97 }, { scale: 1, duration: .5, ease: "back.out(3)" });
+      barra.animate({ scale: [1.06, 1] }, { duration: 420, delay: 100, easing: "ease-out" }); // propriedade scale própria: não mexe no transform da barra
+    }
+  }));
+  pintar();
+  // A barra recolhe quando o convite final está à vista
+  ScrollTrigger.create({ trigger: ".fecho", start: "top 85%", end: "bottom top", onToggle: (st) => barra.style.visibility = st.isActive ? "hidden" : "" });
 });
 </script>
 </body>

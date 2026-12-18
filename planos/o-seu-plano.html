@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>O seu plano | Altive Studio</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../heros/base.css">
+<link rel="stylesheet" href="planos.css">
+<style>
+main.op{max-width:1100px;margin:0 auto;padding:clamp(100px,12vw,140px) var(--g) 90px}
+.cab{display:grid;gap:14px;margin-bottom:clamp(30px,5vw,50px)}
+.voltar{font-size:.9rem;color:var(--suave);text-decoration:none;width:max-content}
+.voltar:hover{color:var(--cafe)}
+.cab h1{font:500 clamp(2.8rem,8vw,5.6rem)/.95 var(--serifa);letter-spacing:-.025em}
+.cab h1 em{font-style:italic;font-weight:400;color:var(--oliva-texto)}
+.cab p{color:var(--suave);max-width:48ch}
+.corpo{display:grid;gap:24px}
+@media (min-width:960px){.corpo{grid-template-columns:1.45fr 1fr;align-items:start}.resumo{position:sticky;top:90px}}
+.linhas{display:grid;gap:14px}
+.linha{display:grid;gap:12px;padding:24px 26px;border-radius:22px;background:#fff;border:1px solid rgba(67,45,37,.08)}
+.l-top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap}
+.l-grupo{font:500 .75rem/1 var(--texto);letter-spacing:.1em;text-transform:uppercase;color:var(--oliva-texto)}
+.l-nome{font:500 1.9rem/1 var(--serifa);margin-top:6px}
+.l-preco{font:400 1.6rem/1 var(--logo);white-space:nowrap}
+.l-preco small{font:400 .82rem/1 var(--texto);color:var(--suave)}
+.linha ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.linha li{padding:7px 12px;border-radius:99px;background:var(--linho);font-size:.85rem}
+.l-acoes{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.remover{border:0;background:none;color:var(--suave);font:400 .88rem/1 var(--texto);text-decoration:underline;cursor:pointer;min-height:44px}
+.remover:hover{color:var(--cafe)}
+.sem-entrada{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--areia);font-size:.88rem;cursor:pointer;max-width:420px}
+.sem-entrada input{margin-top:3px;accent-color:var(--cafe);width:18px;height:18px;flex:none}
+.vazio{display:grid;gap:16px;justify-items:start;padding:34px 28px;border-radius:22px;background:#fff}
+.vazio p{font:500 1.8rem/1.1 var(--serifa)}
+.falta{display:grid;gap:10px;padding:22px 26px;border-radius:22px;border:1.5px dashed rgba(67,45,37,.2)}
+.falta p{font-size:.92rem;color:var(--suave)}
+.falta div{display:flex;flex-wrap:wrap;gap:8px}
+.falta a{padding:9px 14px;border-radius:99px;background:var(--areia);font-size:.88rem;text-decoration:none}
+.resumo{display:grid;gap:16px;padding:28px;border-radius:24px;background:var(--cafe);color:var(--linho)}
+.r-tit{font:500 1.8rem/1 var(--serifa)}
+.r-tot{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.r-tot span{display:block;font-size:.8rem;color:var(--cafe-texto);margin-bottom:6px}
+.r-tot strong{font:400 clamp(2rem,4vw,2.6rem)/1 var(--logo);font-weight:400}
+.r-nota{font-size:.8rem;color:var(--cafe-texto);display:grid;gap:6px}
+.resumo .r-cta{background:var(--linho);color:var(--cafe);border-color:var(--linho)}
+.resumo .r-cta:hover{background:var(--areia)}
+.resumo .r-cta[aria-disabled=true]{opacity:.45;pointer-events:none}
+</style>
+</head>
+<body>
+<header class="topo"><a class="marca" href="index.html" aria-label="Voltar às opções">altive<i></i></a></header>
+<main class="op">
+  <div class="cab">
+    <a class="voltar" href="2-leque.html#planos">← Voltar aos planos</a>
+    <h1>O seu <em>plano.</em></h1>
+    <p>Confirme o que escolheu. Ao enviar, abre o WhatsApp com tudo já escrito; respondemos no mesmo dia, sem compromisso.</p>
+  </div>
+  <div class="corpo">
+    <div class="linhas" aria-live="polite"></div>
+    <aside class="resumo">
+      <p class="r-tit">Total</p>
+      <div class="r-tot"><div><span>Pagamento único</span><strong id="t-unico">0&nbsp;€</strong></div><div><span>Por mês</span><strong id="t-mes">0&nbsp;€</strong></div></div>
+      <div class="r-nota"><p>Com site, a manutenção (25 €/mês) já está somada.</p><p>Anúncios: o investimento é pago à parte, diretamente à Meta.</p><p>Arranque em 2027: 20 % de desconto para os primeiros 5 clientes.</p><p>Prévia: IVA a confirmar.</p></div>
+      <a class="btn-plano r-cta" href="https://wa.me/"><span class="pt" aria-hidden="true"></span>Enviar pelo WhatsApp</a>
+    </aside>
+  </div>
+</main>
+<script src="../vendor/gsap.min.js"></script>
+<script>
+const eur = (v) => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, "\u202f") + "\u00a0€";
+const D = [{"id":"sites","nome":"Sites","planos":[{"n":"Essencial","v":390,"un":"","desde":false,"itens":["1 página completa","WhatsApp, mapa e ficha do Google","Livro de Reclamações e RGPD","Pronto em 7 dias"]},{"n":"Completo","v":690,"un":"","desde":false,"itens":["Até 5 páginas","Marcações online","SEO por serviço e por zona","Pronto em 7 dias"]},{"n":"Premium","v":1190,"un":"","desde":false,"itens":["Até 10 páginas, design exclusivo","Português e inglês","SEO por serviço, zona e conteúdos","Pronto em 14 dias"]}]},{"id":"redes","nome":"Redes sociais","planos":[{"n":"Presença","v":190,"un":"/mês","desde":false,"itens":["8 publicações por mês","1 Reel por mês","Stories 3 vezes por semana","Calendário mensal aprovado por si","Relatório mensal simples"]},{"n":"Crescimento","v":290,"un":"/mês","desde":false,"itens":["12 publicações por mês","4 Reels por mês","Stories 5 vezes por semana","Comentários e mensagens nos dias úteis","Relatório mensal"]},{"n":"Destaque","v":450,"un":"/mês","desde":false,"itens":["20 publicações por mês","8 Reels por mês","Stories todos os dias","Comentários e mensagens todos os dias","Relatório e conversa mensal"]}]},{"id":"anuncios","nome":"Anúncios","planos":[{"n":"Meta Ads","v":190,"un":"/mês","desde":false,"itens":["Até 2 campanhas ativas","4 anúncios novos por mês","Ajustes todas as semanas","Relatório mensal com custo por contacto"]}]},{"id":"marca","nome":"Marca","planos":[{"n":"Logótipo","v":290,"un":"","desde":true,"itens":["2 propostas de logótipo","Paleta de cores","Tipografia","Ficheiros para impressão e digital"]},{"n":"Identidade","v":590,"un":"","desde":true,"itens":["Tudo o que inclui o Logótipo","Manual de marca simples","Perfil e capa das redes sociais","Cartão de visita"]}]}], chave = "altive-plano", reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const q = new URLSearchParams(location.search); let plano = {};
+if ([...q.keys()].length) q.forEach((v, k) => { if (D.some((g) => g.id === k && g.planos.some((p) => p.n === v))) plano[k] = v; });
+else { try { plano = JSON.parse(sessionStorage.getItem(chave)) || {}; } catch (e) {} }
+let semEntrada = false; const atual = { u: 0, m: 0 };
+const linhasEl = document.querySelector(".linhas"), cta = document.querySelector(".r-cta");
+const tU = document.getElementById("t-unico"), tM = document.getElementById("t-mes");
+const desenhar = (animar) => {
+  sessionStorage.setItem(chave, JSON.stringify(plano));
+  history.replaceState(null, "", "?" + new URLSearchParams(plano).toString());
+  const linhas = [], msg = []; let u = 0, m = 0;
+  D.forEach((g) => { const n = plano[g.id]; if (!n) return; const p = g.planos.find((x) => x.n === n);
+    let preco = (p.desde ? "<small>desde </small>" : "") + eur(p.v) + (p.un ? "<small>/mês</small>" : ""), extra = "";
+    if (g.id === "sites") {
+      if (n === "Completo") extra = '<label class="sem-entrada"><input type="checkbox" class="se"' + (semEntrada ? " checked" : "") + '> <span>Prefiro sem entrada: 59 €/mês durante 12 meses, já com a manutenção</span></label>';
+      if (n === "Completo" && semEntrada) { m += 59; preco = eur(59) + "<small>/mês × 12</small>"; msg.push("• Site Completo, sem entrada: 59 €/mês durante 12 meses"); }
+      else { u += p.v; m += 25; msg.push("• Site " + n + ": " + eur(p.v) + " + manutenção 25 €/mês"); }
+    } else { if (p.un) m += p.v; else u += p.v; msg.push("• " + g.nome + ", " + n + ": " + (p.desde ? "desde " : "") + eur(p.v) + (p.un ? "/mês" : "")); }
+    linhas.push('<article class="linha" data-g="' + g.id + '"><div class="l-top"><div><p class="l-grupo">' + g.nome + '</p><h2 class="l-nome">' + n + '</h2></div><p class="l-preco">' + preco + '</p></div><ul>' + p.itens.map((i) => "<li>" + i + "</li>").join("") + '</ul><div class="l-acoes">' + extra + '<button type="button" class="remover">Remover</button></div></article>');
+  });
+  const faltam = D.filter((g) => !plano[g.id]);
+  if (!linhas.length) linhasEl.innerHTML = '<div class="vazio"><p>Ainda não juntou nada ao seu plano.</p><a class="btn-plano" style="padding:0 24px" href="2-leque.html#planos"><span class="pt"></span>Ver os planos</a></div>';
+  else linhasEl.innerHTML = linhas.join("") + (faltam.length ? '<div class="falta"><p>Quer juntar mais alguma coisa?</p><div>' + faltam.map((g) => '<a href="2-leque.html#planos">+ ' + g.nome + "</a>").join("") + "</div></div>" : "");
+  linhasEl.querySelectorAll(".remover").forEach((b) => b.addEventListener("click", () => { const el = b.closest(".linha"); const fim = () => { delete plano[el.dataset.g]; desenhar(false); };
+    reduz ? fim() : gsap.to(el, { autoAlpha: 0, x: -30, height: 0, padding: 0, marginTop: -14, duration: .4, ease: "power2.in", onComplete: fim }); }));
+  const se = linhasEl.querySelector(".se"); if (se) se.addEventListener("change", () => { semEntrada = se.checked; desenhar(false); });
+  if (animar && !reduz) gsap.from(linhasEl.children, { autoAlpha: 0, y: 30, stagger: .08, duration: .7, ease: "power3.out" });
+  gsap.to(atual, { u, m, duration: reduz ? 0 : .8, ease: "power2.out", onUpdate: () => { tU.textContent = eur(atual.u); tM.textContent = eur(atual.m); } });
+  cta.setAttribute("aria-disabled", !linhas.length);
+  cta.href = "https://wa.me/?text=" + encodeURIComponent("Olá! Montei este plano no site da Altive:\n" + msg.join("\n") + "\n\nTotal: " + [u ? eur(u) + " de pagamento único" : "", m ? eur(m) + "/mês" : ""].filter(Boolean).join(" e ") + ".\nPodem falar comigo?");
+};
+document.fonts.ready.then(() => {
+  desenhar(true);
+  if (!reduz) { gsap.from(".cab > *", { autoAlpha: 0, y: 24, stagger: .08, duration: .8, ease: "power3.out" }); gsap.from(".resumo", { autoAlpha: 0, y: 40, duration: .9, delay: .2, ease: "power3.out" }); }
+});
+</script>
+</body>
+</html>
