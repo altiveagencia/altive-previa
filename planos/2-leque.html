@@ -16,6 +16,8 @@
 .cab-bloco::after{content:"";grid-column:1/-1;height:1px;margin-top:20px;background:rgba(67,45,37,.15);transform-origin:left;transform:scaleX(var(--linha,1))}
 .cartao{will-change:transform}
 @media (min-width:900px){.palco-in{min-height:100svh;display:grid;align-content:center;padding:80px 0 40px}}
+.duplo{display:grid;grid-template-columns:1fr 1.25fr;gap:8px;margin-top:6px}.duplo .btn-plano{margin:0;padding:0 10px;font-size:.92rem}
+.saber{background:none}.cartao.rec .saber{background:none;color:var(--linho);border-color:rgba(244,238,230,.5)}.cartao.rec .saber:hover{background:rgba(244,238,230,.1)}
 .escolher.on{background:var(--oliva-fundo);border-color:var(--oliva-fundo);color:var(--linho)}
 .cartao.rec .escolher.on{background:var(--oliva-claro);border-color:var(--oliva-claro);color:var(--cafe)}
 .escolher.on .pt{background:var(--linho)}
@@ -33,7 +35,41 @@
 .barra-plano b{font:400 1.1rem/1 var(--logo);color:var(--linho)}
 .bp-t{color:var(--linho);white-space:nowrap}
 .bp-ver{padding:11px 16px;border-radius:99px;background:var(--linho);color:var(--cafe);font-weight:500;white-space:nowrap}
-@media (max-width:420px){.bp-n{display:none}.barra-plano{gap:12px}}</style>
+@media (max-width:420px){.bp-n{display:none}.barra-plano{gap:12px}}
+[hidden]{display:none!important}
+.quiz{max-width:860px;margin:clamp(50px,7vw,80px) auto 0;padding:clamp(26px,4vw,44px);border-radius:28px;background:var(--cafe);color:var(--linho);scroll-margin-top:90px}
+@media (max-width:899px){.quiz{margin-left:var(--g);margin-right:var(--g)}}
+.q-cab{display:grid;gap:10px;margin-bottom:26px}
+.q-rot{font:500 .75rem/1 var(--texto);letter-spacing:.12em;text-transform:uppercase;color:var(--oliva-claro)}
+.quiz h3{font:500 clamp(2rem,4.4vw,3rem)/1.02 var(--serifa);letter-spacing:-.02em}
+.quiz h3 em{font-style:italic;font-weight:400;color:var(--oliva-claro)}
+.q-prog{font-size:.85rem;color:var(--cafe-texto)}
+.q-barra{height:3px;border-radius:3px;background:rgba(244,238,230,.15);overflow:hidden}
+.q-barra i{display:block;height:100%;width:100%;background:var(--oliva-claro);transform-origin:left;transform:scaleX(.25)}
+.q-passo{border:0;display:grid;gap:16px}
+.q-passo legend{font:500 clamp(1.5rem,3vw,2rem)/1.1 var(--serifa);margin-bottom:16px}
+.q-ops{display:grid;gap:10px}
+@media (min-width:640px){.q-ops{grid-template-columns:1fr 1fr}}
+.q-op{position:relative;cursor:pointer}
+.q-op input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.q-op span{display:flex;align-items:center;min-height:56px;padding:12px 18px;border-radius:16px;border:1px solid rgba(244,238,230,.25);font-size:1rem;transition:background .3s,border-color .3s,color .3s}
+.q-op:hover span{border-color:var(--oliva-claro)}
+.q-op input:checked+span{background:var(--linho);color:var(--cafe);border-color:var(--linho)}
+.q-op input:focus-visible+span{outline:2px solid var(--oliva-claro);outline-offset:3px}
+.q-tras,.q-reiniciar{justify-self:start;border:0;background:none;color:var(--cafe-texto);font:400 .9rem/1 var(--texto);min-height:44px;cursor:pointer;text-decoration:underline}
+.q-fim{display:grid;gap:16px}
+.q-sug{list-style:none;display:grid;gap:10px}
+.q-sug li{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 18px;border-radius:16px;background:rgba(244,238,230,.08)}
+.q-sug b{font:500 1.35rem/1.1 var(--serifa);font-weight:500}
+.q-sug small{display:block;font-size:.8rem;color:var(--cafe-texto)}
+.q-sug .pr{font:400 1.15rem/1.2 var(--logo);white-space:nowrap}
+.q-sug a{color:var(--oliva-claro);font-size:.85rem}
+.q-nota{font-size:.88rem;color:var(--cafe-texto)}
+.q-acoes{display:flex;flex-wrap:wrap;gap:10px}
+.quiz .q-wa{background:var(--linho);color:var(--cafe);border-color:var(--linho);padding:0 24px}
+.quiz .q-wa:hover{background:var(--areia)}
+.q-juntar{min-height:50px;padding:0 20px;border-radius:99px;border:1px solid rgba(244,238,230,.4);background:none;color:var(--linho);font:500 .95rem/1 var(--texto);cursor:pointer}
+.q-juntar:hover{border-color:var(--linho)}</style>
 </head>
 <body>
 <header class="topo">
@@ -54,19 +90,19 @@
   <h3>Essencial</h3><p class="para">Para quem precisa de existir no Google.</p>
   <p class="valor"><span class="num" data-v="390">390 €</span></p>
   <ul><li>1 página completa</li><li>WhatsApp, mapa e ficha do Google</li><li>Livro de Reclamações e RGPD</li><li>Pronto em 7 dias</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-sites-essencial.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article>
 <article class="cartao rec" data-g="sites" data-p="Completo">
   <span class="selo">Recomendado</span><h3>Completo</h3><p class="para">Para a maioria dos negócios.</p>
   <p class="valor"><span class="num" data-v="690">690 €</span></p><p class="alt">ou 59 €/mês durante 12 meses, sem entrada</p>
   <ul><li>Até 5 páginas</li><li>Marcações online</li><li>SEO por serviço e por zona</li><li>Pronto em 7 dias</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-sites-completo.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article>
 <article class="cartao" data-g="sites" data-p="Premium">
   <h3>Premium</h3><p class="para">Para clínicas e alojamento local.</p>
   <p class="valor"><span class="num" data-v="1190">1 190 €</span></p>
   <ul><li>Até 10 páginas, design exclusivo</li><li>Português e inglês</li><li>SEO por serviço, zona e conteúdos</li><li>Pronto em 14 dias</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-sites-premium.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article></div><p class="extras"><strong>Manutenção 25 €/mês</strong>: alojamento, domínio .pt, cópias de segurança e até 30 minutos de alterações por mês.</p></div></div>
   </div>
   <div class="bloco" data-grupo="redes">
@@ -74,19 +110,19 @@
   <h3>Presença</h3><p class="para">Para manter o perfil vivo e cuidado.</p>
   <p class="valor"><span class="num" data-v="190">190 €</span><small>/mês</small></p>
   <ul><li>8 publicações por mês</li><li>1 Reel por mês</li><li>Stories 3 vezes por semana</li><li>Calendário mensal aprovado por si</li><li>Relatório mensal simples</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-redes-presenca.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article>
 <article class="cartao rec" data-g="redes" data-p="Crescimento">
   <span class="selo">Recomendado</span><h3>Crescimento</h3><p class="para">Para ganhar seguidores e clientes.</p>
   <p class="valor"><span class="num" data-v="290">290 €</span><small>/mês</small></p>
   <ul><li>12 publicações por mês</li><li>4 Reels por mês</li><li>Stories 5 vezes por semana</li><li>Comentários e mensagens nos dias úteis</li><li>Relatório mensal</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-redes-crescimento.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article>
 <article class="cartao" data-g="redes" data-p="Destaque">
   <h3>Destaque</h3><p class="para">Para ser a referência na sua zona.</p>
   <p class="valor"><span class="num" data-v="450">450 €</span><small>/mês</small></p>
   <ul><li>20 publicações por mês</li><li>8 Reels por mês</li><li>Stories todos os dias</li><li>Comentários e mensagens todos os dias</li><li>Relatório e conversa mensal</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-redes-destaque.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article></div></div></div>
   </div>
   <div class="bloco" data-grupo="anuncios">
@@ -94,7 +130,7 @@
   <h3>Meta Ads</h3><p class="para">Para chegar a quem ainda não o conhece.</p>
   <p class="valor"><span class="num" data-v="190">190 €</span><small>/mês</small></p><p class="alt">Sem taxa de preparação</p>
   <ul><li>Até 2 campanhas ativas</li><li>4 anúncios novos por mês</li><li>Ajustes todas as semanas</li><li>Relatório mensal com custo por contacto</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-anuncios-meta-ads.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article></div><p class="extras">O investimento em anúncios é pago à parte, diretamente à Meta. Recomendamos começar a partir de 5 €/dia.</p></div></div>
   </div>
   <div class="bloco" data-grupo="marca">
@@ -102,17 +138,33 @@
   <h3>Logótipo</h3><p class="para">Para começar com uma marca própria.</p>
   <p class="valor"><small>desde</small><span class="num" data-v="290">290 €</span></p>
   <ul><li>2 propostas de logótipo</li><li>Paleta de cores</li><li>Tipografia</li><li>Ficheiros para impressão e digital</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-marca-logotipo.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article>
 <article class="cartao rec" data-g="marca" data-p="Identidade">
   <span class="selo">Recomendado</span><h3>Identidade</h3><p class="para">Para uma marca coerente em todo o lado.</p>
   <p class="valor"><small>desde</small><span class="num" data-v="590">590 €</span></p>
   <ul><li>Tudo o que inclui o Logótipo</li><li>Manual de marca simples</li><li>Perfil e capa das redes sociais</li><li>Cartão de visita</li></ul>
-  <button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button>
+  <div class="duplo"><a class="btn-plano saber" href="plano-marca-identidade.html">Saber mais</a><button type="button" class="btn-plano escolher" aria-pressed="false"><span class="pt" aria-hidden="true"></span><span class="lbl">Juntar ao plano</span></button></div>
 </article></div><p class="extras"><strong>Rebranding</strong>: sob proposta, depois de uma primeira conversa.</p></div></div>
   </div>
   <div class="fecho"><p class="f-tit">Já escolheu? <em>Veja o seu plano.</em></p><p class="f-txt">Junte o que precisa: site, redes, anúncios e marca. No fim, envia-nos tudo pelo WhatsApp e respondemos no mesmo dia.</p>
-    <div class="f-acoes"><a class="btn-plano f-ver" href="o-seu-plano.html"><span class="pt" aria-hidden="true"></span>Ver o meu plano</a><a class="f-ajuda" href="https://wa.me/351962192733?text=Ol%C3%A1!%20Ainda%20n%C3%A3o%20sei%20que%20plano%20escolher.%20Podem%20ajudar-me%3F">Não sabe o que escolher? Fale connosco</a></div></div>
+    <div class="f-acoes"><a class="btn-plano f-ver" href="o-seu-plano.html"><span class="pt" aria-hidden="true"></span>Ver o meu plano</a><a class="f-ajuda" href="#questionario">Não sabe o que escolher? Responda a 4 perguntas</a></div></div>
+  <section class="quiz" id="questionario" aria-labelledby="t-quiz">
+    <div class="q-cab"><p class="q-rot">Não sabe o que escolher?</p><h3 id="t-quiz">4 perguntas, <em>30 segundos.</em></h3><p class="q-prog" aria-live="polite"><span class="q-k">1</span> de 4</p><div class="q-barra" aria-hidden="true"><i></i></div></div>
+    <form class="q-passos">
+      <fieldset class="q-passo" data-k="0"><legend>Qual é o seu negócio?</legend><div class="q-ops"><label class="q-op"><input type="radio" name="negocio" value="Saúde (clínica, dentista, ótica)"><span>Saúde (clínica, dentista, ótica)</span></label><label class="q-op"><input type="radio" name="negocio" value="Restauração"><span>Restauração</span></label><label class="q-op"><input type="radio" name="negocio" value="Alojamento local"><span>Alojamento local</span></label><label class="q-op"><input type="radio" name="negocio" value="Comércio ou serviços"><span>Comércio ou serviços</span></label><label class="q-op"><input type="radio" name="negocio" value="Outro"><span>Outro</span></label></div></fieldset>
+      <fieldset class="q-passo" data-k="1" hidden><legend>Já tem site?</legend><div class="q-ops"><label class="q-op"><input type="radio" name="site" value="Não tenho"><span>Não tenho</span></label><label class="q-op"><input type="radio" name="site" value="Tenho, mas está desatualizado"><span>Tenho, mas está desatualizado</span></label><label class="q-op"><input type="radio" name="site" value="Tenho e estou satisfeito"><span>Tenho e estou satisfeito</span></label></div><button type="button" class="q-tras">← Voltar</button></fieldset>
+      <fieldset class="q-passo" data-k="2" hidden><legend>E as redes sociais?</legend><div class="q-ops"><label class="q-op"><input type="radio" name="redes" value="Não tenho ou estão paradas"><span>Não tenho ou estão paradas</span></label><label class="q-op"><input type="radio" name="redes" value="Publico de vez em quando"><span>Publico de vez em quando</span></label><label class="q-op"><input type="radio" name="redes" value="Estão ativas"><span>Estão ativas</span></label></div><button type="button" class="q-tras">← Voltar</button></fieldset>
+      <fieldset class="q-passo" data-k="3" hidden><legend>O que mais precisa agora?</legend><div class="q-ops"><label class="q-op"><input type="radio" name="objetivo" value="Ser encontrado no Google"><span>Ser encontrado no Google</span></label><label class="q-op"><input type="radio" name="objetivo" value="Mais presença nas redes"><span>Mais presença nas redes</span></label><label class="q-op"><input type="radio" name="objetivo" value="Mais contactos, já"><span>Mais contactos, já</span></label><label class="q-op"><input type="radio" name="objetivo" value="Uma marca nova ou renovada"><span>Uma marca nova ou renovada</span></label></div><button type="button" class="q-tras">← Voltar</button></fieldset>
+      <div class="q-fim" hidden>
+        <p class="q-rot">A nossa sugestão</p>
+        <ul class="q-sug"></ul>
+        <p class="q-nota">É só um ponto de partida: confirmamos tudo consigo na conversa, sem compromisso.</p>
+        <div class="q-acoes"><a class="btn-plano q-wa" href="https://wa.me/351962192733"><span class="pt" aria-hidden="true"></span>Enviar respostas pelo WhatsApp</a><button type="button" class="q-juntar">Juntar a sugestão ao meu plano</button></div>
+        <button type="button" class="q-reiniciar">Recomeçar</button>
+      </div>
+    </form>
+  </section>
   <a class="barra-plano" href="o-seu-plano.html" aria-live="polite"><span class="bp-n"><b>0</b> no plano</span><span class="bp-t"></span><span class="bp-ver">Ver plano</span></a>
   <div class="lancamento"><div><p>Arranque em 2027: <em>20 % de desconto</em> para os primeiros 5 clientes.</p><small>Em troca, pedimos autorização para mostrar o trabalho e, se gostar, uma avaliação verdadeira no Google.</small></div></div>
 <p class="nota-iva">Prévia: IVA a confirmar. As condições completas seguem na proposta.</p>
@@ -192,7 +244,44 @@ document.fonts.ready.then(() => {
   }));
   pintar();
   // A barra recolhe quando o convite final está à vista
-  ScrollTrigger.create({ trigger: ".fecho", start: "top 85%", end: "bottom top", onToggle: (st) => barra.style.visibility = st.isActive ? "hidden" : "" });
+  ScrollTrigger.create({ trigger: ".fecho", start: "top 85%", endTrigger: "#questionario", end: "bottom top", onToggle: (st) => barra.style.visibility = st.isActive ? "hidden" : "" });
+  // Questionário rápido: 4 perguntas, sugestão de planos e envio das respostas pelo WhatsApp
+  const qForm = document.querySelector(".q-passos"), qPassos = [...qForm.querySelectorAll(".q-passo")], qFim = qForm.querySelector(".q-fim");
+  const qBarra = document.querySelector(".q-barra i"), qN = qPassos.length, qReduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const PAG = {"sites:Essencial":"plano-sites-essencial.html","sites:Completo":"plano-sites-completo.html","sites:Premium":"plano-sites-premium.html","redes:Presença":"plano-redes-presenca.html","redes:Crescimento":"plano-redes-crescimento.html","redes:Destaque":"plano-redes-destaque.html","anuncios:Meta Ads":"plano-anuncios-meta-ads.html","marca:Logótipo":"plano-marca-logotipo.html","marca:Identidade":"plano-marca-identidade.html"};
+  let qAtual = 0, sugestao = {};
+  const mostrarPasso = (de, para) => {
+    const ir = () => { de.hidden = true; para.hidden = false; if (!qReduz) gsap.fromTo(para, { autoAlpha: 0, x: 40 }, { autoAlpha: 1, x: 0, duration: .45, ease: "power3.out" }); const f = para.querySelector("input,a,button"); f && f.focus({ preventScroll: true }); };
+    qReduz ? ir() : gsap.to(de, { autoAlpha: 0, x: -40, duration: .25, ease: "power2.in", onComplete: () => { gsap.set(de, { clearProps: "all" }); ir(); } });
+  };
+  const qProg = document.querySelector(".q-prog");
+  const progresso = (k) => { qProg.textContent = Math.min(k + 1, qN) + " de " + qN; gsap.to(qBarra, { scaleX: (k + 1) / qN, duration: .5, ease: "power2.out" }); };
+  const sugerir = (r) => {
+    const s = {};
+    if (r.site !== "Tenho e estou satisfeito") s.sites = r.negocio.startsWith("Alojamento") ? "Premium" : (r.negocio.startsWith("Comércio") || r.negocio === "Outro") && r.objetivo !== "Mais contactos, já" ? "Essencial" : "Completo";
+    if (r.objetivo === "Mais presença nas redes") s.redes = r.redes === "Estão ativas" ? "Destaque" : "Crescimento";
+    else if (r.redes !== "Estão ativas") s.redes = "Presença";
+    if (r.objetivo === "Mais contactos, já") s.anuncios = "Meta Ads";
+    if (r.objetivo === "Uma marca nova ou renovada") s.marca = "Identidade";
+    return s;
+  };
+  const resultado = () => {
+    const r = Object.fromEntries(new FormData(qForm)); sugestao = sugerir(r);
+    const linhas = Object.entries(sugestao).map(([g, n]) => { const gr = D.find((x) => x.id === g), p = gr.planos.find((x) => x.n === n);
+      return { g, n, html: "<li><span><small>" + ({ sites: "Site", redes: "Redes sociais", anuncios: "Anúncios", marca: "Marca" })[g] + "</small><b>" + n + "</b> <a href='" + PAG[g + ":" + n] + "'>saber mais</a></span><span class='pr'>" + (g === "marca" ? "desde " : "") + eur(p.v) + (p.un || "") + "</span></li>", txt: "• " + ({ sites: "Site", redes: "Redes sociais", anuncios: "Anúncios", marca: "Marca" })[g] + ": " + n }; });
+    qFim.querySelector(".q-sug").innerHTML = linhas.length ? linhas.map((l) => l.html).join("") : "<li><span><b>Uma conversa rápida</b><small>Pelo que nos disse, o melhor é falarmos primeiro.</small></span></li>";
+    const msg = "Olá! Respondi ao questionário no site da Altive:\n• Negócio: " + r.negocio + "\n• Site: " + r.site + "\n• Redes sociais: " + r.redes + "\n• Preciso de: " + r.objetivo + (linhas.length ? "\n\nSugestão do site:\n" + linhas.map((l) => l.txt).join("\n") : "") + "\n\nPodem ajudar-me?";
+    qFim.querySelector(".q-wa").href = "https://wa.me/351962192733?text=" + encodeURIComponent(msg);
+    qFim.querySelector(".q-juntar").hidden = !linhas.length;
+    qProg.textContent = "Pronto!"; gsap.to(qBarra, { scaleX: 1, duration: .5 });
+    if (!qReduz) gsap.from(qFim.querySelectorAll(".q-sug li"), { autoAlpha: 0, y: 20, stagger: .1, duration: .5, delay: .3, ease: "power3.out" });
+  };
+  qPassos.forEach((p, k) => {
+    p.addEventListener("change", () => setTimeout(() => { qAtual = k + 1; if (k < qN - 1) { progresso(k + 1); mostrarPasso(p, qPassos[k + 1]); } else { resultado(); mostrarPasso(p, qFim); } }, 220));
+    const t = p.querySelector(".q-tras"); if (t) t.addEventListener("click", () => { progresso(k - 1); mostrarPasso(p, qPassos[k - 1]); });
+  });
+  qFim.querySelector(".q-juntar").addEventListener("click", (e) => { Object.assign(plano, sugestao); pintar(); e.currentTarget.textContent = "Juntado ao seu plano ✓"; });
+  qFim.querySelector(".q-reiniciar").addEventListener("click", () => { qForm.reset(); qFim.querySelector(".q-juntar").textContent = "Juntar a sugestão ao meu plano"; progresso(0); mostrarPasso(qFim, qPassos[0]); });
 });
 </script>
 </body>

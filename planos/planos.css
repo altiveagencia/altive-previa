@@ -1,4 +1,5 @@
 /* Comum às 3 opções de Planos (usa ../heros/base.css) */
+[hidden]{display:none!important}
 .marca{transition:color .35s}
 .topo-claro .marca{color:var(--linho)}
 #planos,.cartao,.resumo{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
