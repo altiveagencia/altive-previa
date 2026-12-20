@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/altive-previa/site/_next/static/chunks/23ph_xbtx894g.js"
+3:"/altive-previa/site/_next/static/chunks/0apn02st9om4x.js"
+4:I[14212,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:"/altive-previa/site/_next/static/chunks/369_2b6ywhipw.js"
+8:I[73248,["$2","$3","$7"],"default"]
+9:I[46204,["$2","$3"],"default"]
+a:I[96230,["$2","$3"],"default"]
+b:I[33731,["$2","$3"],"default"]
+c:I[67698,["$2","$3"],"default"]
+10:"/altive-previa/site/_next/static/chunks/3_o98nl1indx1.js"
+11:I[92333,["$2","$3","$10"],"default"]
+12:I[97367,["$2","$3"],"OutletBoundary"]
+13:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+18:"MetadataBoundary"
+19:I[97367,["$2","$3"],"$18"]
+1b:I[68027,["$2","$3"],"default",1]
+:HL["/altive-previa/site/_next/static/chunks/0q56vcfs59fnl.css","style"]
+:HL["/altive-previa/site/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/altive-previa/site/_next/static/media/belleza_latin_400_normal-s.p.1j6cr_om-fpzn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/altive-previa/site/_next/static/chunks/3j90q-m9m-4-k.css","style"]
+:HL["/altive-previa/site/_next/static/chunks/2fu765z17v7x4.css","style"]
+e:X
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"variante":"b"}],[["$","link","0",{"rel":"stylesheet","href":"/altive-previa/site/_next/static/chunks/3j90q-m9m-4-k.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/altive-previa/site/_next/static/chunks/3_o98nl1indx1.js","async":true,"nonce":"$undefined"}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":"teste-servicos-b","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+0:{"P":null,"c":["","teste-servicos-b",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/altive-previa/site/_next/static/chunks/0q56vcfs59fnl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/altive-previa/site/_next/static/chunks/23ph_xbtx894g.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/altive-previa/site/_next/static/chunks/0apn02st9om4x.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-PT","className":"_8H_-a_variable GNY9YG_variable HpfMTG_variable a-carregar","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L8",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/altive-previa/site/_next/static/chunks/2fu765z17v7x4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L9",null,{}],["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[["$","link","0",{"rel":"stylesheet","href":"/altive-previa/site/_next/static/chunks/0q56vcfs59fnl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"TlFftIMhjH_3F4PhNg-Yi"}
+e:C
+17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F4EEE6"}]]
+1c:I[27201,["$2","$3"],"IconMark"]
+14:null
+1a:[["$","title","0",{"children":"Teste Serviços B | Altive Studio"}],["$","meta","1",{"name":"description","content":"Marca, redes sociais, anúncios no Instagram e Facebook e sites, pensados juntos para vender. Altive Studio, em Almada, perto de si no Seixal, em Lisboa e em Setúbal."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Altive Studio · Marca, redes, anúncios e site. Pensados juntos, para vender."}],["$","meta","4",{"property":"og:description","content":"Uma equipa e uma estratégia, do primeiro post ao cliente que chega até si."}],["$","meta","5",{"property":"og:url","content":"https://altiveagencia.github.io/altive-previa/site/"}],["$","meta","6",{"property":"og:site_name","content":"Altive Studio"}],["$","meta","7",{"property":"og:locale","content":"pt_PT"}],["$","meta","8",{"property":"og:image","content":"https://altiveagencia.github.io/altive-previa/site/og.png"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Altive Studio · Marca, redes, anúncios e site. Pensados juntos, para vender."}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Altive Studio · Marca, redes, anúncios e site. Pensados juntos, para vender."}],["$","meta","15",{"name":"twitter:description","content":"Uma equipa e uma estratégia, do primeiro post ao cliente que chega até si."}],["$","meta","16",{"name":"twitter:image","content":"https://altiveagencia.github.io/altive-previa/site/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Altive Studio · Marca, redes, anúncios e site. Pensados juntos, para vender."}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/altive-previa/site/icon.svg?icon.3ko1xa_th_8bj.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1c","21",{}]]
