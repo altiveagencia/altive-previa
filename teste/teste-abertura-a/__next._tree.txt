@@ -2,4 +2,4 @@
 :HL["/altive-previa/teste/_next/static/media/belleza_latin_400_normal-s.p.1j6cr_om-fpzn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"teste-abertura-a","h":64,"c":"$Q2"}]]
-0:{"b":"Z_VuEL2NIo4anLShrhJf_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"AfuWSpqEmyGOrg3V636Br","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
