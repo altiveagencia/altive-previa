@@ -1,8 +1,0 @@
-:HL["/altive-previa/teste/_next/static/chunks/3aglj1grxjiaq.css","style"]
-:HL["/altive-previa/teste/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/altive-previa/teste/_next/static/media/belleza_latin_400_normal-s.p.1j6cr_om-fpzn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/altive-previa/teste/_next/static/chunks/43-_p6ktfhair.css","style"]
-:HL["/altive-previa/teste/_next/static/chunks/2fu765z17v7x4.css","style"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"teste-precos-a","h":96,"c":"$Q2"}]]
-0:{"b":"Gq_RdFNo40BfWB8yYZjIl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
