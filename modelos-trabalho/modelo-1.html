@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Modelo 1 · Palco — Trabalho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Modelo 1: um projeto de cada vez em ecrã inteiro; o seguinte sobe por cima do anterior */
+.palco { position: relative; }
+.peca { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.peca-in { height: 100%; display: grid; grid-template-columns: minmax(260px, 1fr) 2.1fr; align-items: center; gap: clamp(24px, 4vw, 70px);
+  padding: clamp(70px, 10vh, 110px) clamp(20px, 5vw, 80px) 90px; transform-origin: 50% 0; }
+.peca.claro { color: #1d1612; } .peca:not(.claro) { color: #f4eee6; }
+.n { font-size: 13px; letter-spacing: .2em; opacity: .7; margin-bottom: 18px; }
+.peca h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.8rem, 5.4vw, 5.4rem); line-height: .95; }
+.setor { margin-top: 16px; font-size: 1.05rem; opacity: .85; }
+.setor b { font-weight: 600; color: var(--c); }
+.peca .botao { margin-top: 32px; }
+.peca .botao:hover { background: var(--c); border-color: var(--c); color: #111; }
+.ecras { position: relative; }
+.ecras .pc { width: 100%; }
+.ecras .tel { position: absolute; width: 20%; right: -3%; bottom: -10%; }
+@media (max-width: 899px) {
+  .peca-in { grid-template-columns: 1fr; grid-template-rows: auto 1fr; align-items: start; gap: 18px; padding: 70px 22px 80px; }
+  .peca h3 { font-size: clamp(2.3rem, 10vw, 3.2rem); }
+  .setor { margin-top: 8px; font-size: .95rem; }
+  .peca .botao { margin-top: 16px; padding: 11px 18px; font-size: 14px; }
+  .ecras { height: 100%; display: flex; justify-content: center; align-items: start; }
+  .ecras .pc { display: none; }
+  .ecras .tel { position: static; width: auto; height: min(100%, 560px); aspect-ratio: 396 / 858; }
+  .ecras .tel .filme { aspect-ratio: auto; height: 100%; }
+  .n { margin-bottom: 8px; }
+}
+</style>
+</head>
+<body>
+<header class="cab"><p class="rot">Trabalho real</p><h2>Negócios que já <em>pusemos a ser vistos.</em></h2>
+<p>Cinco projetos, um de cada vez. Role para passar ao seguinte.</p></header>
+<section class="palco" id="palco"></section>
+<p class="fim">Gostou do que viu? O próximo pode ser o seu.</p>
+<script src="base.js"></script>
+<script>
+document.getElementById("palco").innerHTML = PROJ.map((p, i) => `
+<article class="peca${p.claro ? " claro" : ""}" style="background:${p.fundo};--c:${p.cor}">
+  <div class="peca-in">
+    <div class="info">
+      <p class="n">${String(i + 1).padStart(2, "0")} / 05</p>
+      <h3>${p.nome}</h3>
+      <p class="setor"><b>${p.setor}</b> · ${p.local}</p>
+      <a class="botao" href="#">Ver o projeto →</a>
+    </div>
+    <div class="ecras"><div class="pc">${filme(p.id, "pc")}</div><div class="tel">${filme(p.id, "tel")}</div></div>
+  </div>
+</article>`).join("");
+aviso(1);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+  const pecas = gsap.utils.toArray(".peca");
+  pecas.forEach((p, i) => {
+    const dentro = p.querySelector(".peca-in");
+    // O projeto que sai recua e escurece enquanto o seguinte sobe
+    if (i < pecas.length - 1) gsap.to(dentro, { scale: .9, autoAlpha: .3, ease: "none",
+      scrollTrigger: { trigger: pecas[i + 1], start: "top bottom", end: "top top", scrub: true } });
+    // O que entra: título e ecrãs chegam com atraso
+    gsap.from(p.querySelectorAll(".info > *"), { y: 40, autoAlpha: 0, stagger: .08, duration: .9, ease: "power3.out",
+      scrollTrigger: { trigger: p, start: "top 55%" } });
+    gsap.from(p.querySelector(".ecras"), { y: 80, rotate: i % 2 ? -2 : 2, duration: 1.2, ease: "power3.out",
+      scrollTrigger: { trigger: p, start: "top 70%" } });
+  });
+});
+</script>
+</body>
+</html>

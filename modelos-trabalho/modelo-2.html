@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Modelo 2 · Lista — Trabalho</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<style>
+/* Modelo 2: lista de nomes à esquerda; o ecrã fica parado à direita e troca de site ao rolar */
+.zona { display: grid; grid-template-columns: 1fr 1.45fr; gap: clamp(30px, 5vw, 90px); padding: 0 clamp(20px, 5vw, 80px); max-width: 1500px; margin: 0 auto; }
+.nomes { list-style: none; padding: 30vh 0 40vh; }
+.nomes li { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; opacity: .25; transition: opacity .5s; }
+.nomes li.ativo { opacity: 1; }
+.nomes .n { font-size: 13px; letter-spacing: .2em; color: var(--oliva); }
+.nomes h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.6rem, 4.6vw, 4.8rem); line-height: .95; margin-top: 10px; }
+.nomes .setor { margin-top: 12px; font-size: 1.05rem; color: #6E5B50; }
+.nomes .botao { margin-top: 26px; align-self: start; }
+.nomes .botao:hover { background: var(--cafe); color: var(--linho); }
+.fixo { position: sticky; top: 0; height: 100vh; display: flex; align-items: center; }
+.monitor { position: relative; width: 100%; }
+.camada { position: absolute; inset: 0; clip-path: inset(100% 0 0 0); transition: clip-path .9s cubic-bezier(.7,0,.2,1); }
+.camada.on { clip-path: inset(0 0 0 0); }
+.camada:first-child { position: relative; }
+.monitor .pc { box-shadow: 0 50px 90px -40px rgba(67,45,37,.7); }
+.monitor .tel { position: absolute; width: 21%; right: -4%; bottom: -12%; }
+.fundo { position: absolute; inset: -8% -6%; border-radius: 28px; z-index: -1; transition: background .9s; }
+/* Telemóvel: ecrã parado em cima, nomes passam por baixo */
+@media (max-width: 899px) {
+  .zona { grid-template-columns: 1fr; padding: 0; }
+  .fixo { grid-row: 1; height: auto; top: 0; z-index: 2; padding: 14px 0 16px; justify-content: center; background: linear-gradient(var(--linho) 88%, transparent); }
+  .monitor { width: min(50vw, 200px); }
+  .monitor .pc { display: none; }
+  .monitor .tel { position: static; width: 100%; }
+  .fundo { inset: 6% -30%; }
+  .nomes { padding: 6vh 22px 30vh; }
+  .nomes li { min-height: 46vh; text-align: center; align-items: center; }
+  .nomes .botao { align-self: center; margin-top: 16px; padding: 11px 18px; font-size: 14px; }
+}
+@media (max-width: 899px) and (max-height: 760px) { .monitor { width: min(42vw, 165px); } }
+</style>
+</head>
+<body>
+<header class="cab"><p class="rot">Trabalho real</p><h2>Negócios que já <em>pusemos a ser vistos.</em></h2>
+<p>Role pela lista: o ecrã mostra o site de cada cliente.</p></header>
+<section class="zona">
+  <ol class="nomes" id="nomes"></ol>
+  <div class="fixo"><div class="monitor" id="monitor"><div class="fundo" id="fundo"></div></div></div>
+</section>
+<p class="fim">Gostou do que viu? O próximo pode ser o seu.</p>
+<script src="base.js"></script>
+<script>
+const nomes = document.getElementById("nomes"), mon = document.getElementById("monitor"), fundo = document.getElementById("fundo");
+nomes.innerHTML = PROJ.map((p, i) => `<li data-i="${i}"><p class="n">${String(i + 1).padStart(2, "0")} / 05</p><h3>${p.nome}</h3>
+  <p class="setor">${p.setor} · ${p.local}</p><a class="botao" href="#">Ver o projeto →</a></li>`).join("");
+mon.insertAdjacentHTML("beforeend", PROJ.map((p, i) => `<div class="camada${i ? "" : " on"}"><div class="pc">${filme(p.id, "pc")}</div><div class="tel">${filme(p.id, "tel")}</div></div>`).join(""));
+// A primeira camada dá a altura; as outras ficam por cima
+const camadas = [...mon.querySelectorAll(".camada")];
+camadas[0].style.position = "relative";
+const tons = PROJ.map((p) => p.fundo);
+let atual = -1;
+function mostrar(i) {
+  if (i === atual) return; atual = i;
+  camadas.forEach((c, k) => { c.classList.toggle("on", k <= i); c.style.zIndex = k; });
+  nomes.querySelectorAll("li").forEach((li, k) => li.classList.toggle("ativo", k === i));
+  fundo.style.background = tons[i];
+}
+mostrar(0);
+const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && mostrar(+e.target.dataset.i)), { rootMargin: matchMedia("(max-width: 899px)").matches ? "-72% 0px -20% 0px" : "-45% 0px -45% 0px" });
+nomes.querySelectorAll("li").forEach((li) => io.observe(li));
+aviso(2);
+</script>
+</body>
+</html>
