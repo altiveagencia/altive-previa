@@ -71,11 +71,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://altiveagencia.github.io/altive-previa/site/trabalho/barbearia/</loc>
-<changefreq>yearly</changefreq>
-<priority>0.7</priority>
-</url>
-<url>
 <loc>https://altiveagencia.github.io/altive-previa/site/trabalho/iphone/</loc>
 <changefreq>yearly</changefreq>
 <priority>0.7</priority>
@@ -87,6 +82,11 @@
 </url>
 <url>
 <loc>https://altiveagencia.github.io/altive-previa/site/trabalho/voltagem/</loc>
+<changefreq>yearly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://altiveagencia.github.io/altive-previa/site/trabalho/barbearia/</loc>
 <changefreq>yearly</changefreq>
 <priority>0.7</priority>
 </url>
