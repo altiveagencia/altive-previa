@@ -2,4 +2,4 @@
 :HL["/altive-previa/site/_next/static/media/belleza_latin_400_normal-s.p.1j6cr_om-fpzn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"privacidade","h":64,"c":"$Q2"}]]
-0:{"b":"wKjQ8JYH9VfP1V6EDTNRV","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"TqLjyDf3N4853d-todSjK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
