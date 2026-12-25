@@ -14,7 +14,7 @@ f:"/altive-previa/site/_next/static/chunks/22xhytcko05wl.js"
 b:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Lc","p":false,"v":null}}]]
 9:[["children",{"s":{"n":"slug","t":"d","k":"marca","s":[]},"h":131584,"d":{"r":"$La","p":false,"v":"$8"},"c":"$Qb"}]]
 6:[["children",{"s":"servicos","h":262656,"d":{"r":"$L7","p":false,"v":"$8"},"c":"$Q9"}]]
-0:{"P":null,"c":["","servicos","marca",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","style","0",{"nonce":"$undefined","precedence":"next","href":"/altive-previa/site/_next/static/chunks/3xi2544x75844.css","children":"$2"}],"$L3","$L4"],"$L5"]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":"$Ld","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"s7xXJEXLeWuv7sxfMqioA"}
+0:{"P":null,"c":["","servicos","marca",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","style","0",{"nonce":"$undefined","precedence":"next","href":"/altive-previa/site/_next/static/chunks/3xi2544x75844.css","children":"$2"}],"$L3","$L4"],"$L5"]}],"p":false,"v":null},"c":"$Q6"},"h":{"r":"$Ld","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wKjQ8JYH9VfP1V6EDTNRV"}
 12:I[14212,["$e","$f"],"default"]
 13:I[39756,["$e","$f"],"default"]
 14:I[37457,["$e","$f"],"default"]
